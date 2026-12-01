@@ -1,0 +1,100 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Every integer substitution matrix has p-th power I modulo p up to size C(p,2)+2, and one size further iff p | a_2 a_p"
+  description: >-
+    For every prime p and every integer sequence a_2, a_3, ..., let J be the partial Bell
+    substitution matrix with entries J(i, j) = B_{i,j}(1, a_2, a_3, ...), and let J_n be its
+    leading n x n block. Set d = C(p, 2) + 2 = p(p - 1)/2 + 2. This Lean 4 + Mathlib
+    formalization proves that J_d^p = I_d (mod p), that J_{d+1}^p agrees with I_{d+1} modulo p
+    outside entry (d, 1), and that J_{d+1}^p = I_{d+1} (mod p) if and only if p divides
+    a_2 a_p, with exact corner residue h! (-1/2)^h a_2^{h+1} a_p^h (mod p) for odd p = 2h + 1
+    and 2 a_3 + 3 a_2^2 = a_2 (mod 2) for p = 2. It also proves the unitriangular exp/log
+    p-integrality criterion, the exact p-adic pole threshold d for general Julia series and the
+    Stirling iterative logarithm of e^x - 1, and the Stirling cutoff S_n^p = I_n (mod p) iff
+    n <= d. Companion paper and verification archive:
+    https://mathdiscoveries.org/results/every-integer-substitution-matrix-has-p-th-power
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT", "math.CO", "math.AC"]
+  msc2020: ["11B73", "05A18", "13F25", "15B36"]
+
+sources:
+  - title: "Every integer substitution matrix has p-th power I modulo p up to size C(p,2)+2, and one size further iff p | a_2 a_p"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/every-integer-substitution-matrix-has-p-th-power"
+    type: paper
+    location: "https://mathdiscoveries.org/results/every-integer-substitution-matrix-has-p-th-power"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All 6 of 6 main results and all 6 of 6 abstract claims (14 compared theorems) proved in pure-kernel Lean 4 + Mathlib (0 sorry, 0 native_decide, standard axioms only)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "AI systems."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems"
+  notes: "Checked via EveryIntegerSubstitutionMatrixHasPThPower/Verify.lean (zero sorry, zero native_decide, standard axioms only). Independent kernel verification is recorded in Palomar's mechanical verification report. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "EveryIntegerSubstitutionMatrixHasPThPower"
+  theorems:
+    - name: "substMatrix_pow_prime_eq_one"
+      informal: "C1 (A). For every prime p and every integer sequence (a_k), J_d^p = I_d (mod p) with d = C(p,2)+2."
+    - name: "substMatrix_succ_pow_prime_off_corner"
+      informal: "C2 (B), shape. For every prime p and every integer sequence, J_{d+1}^p agrees with I_{d+1} modulo p outside entry (d, 1)."
+    - name: "substMatrix_succ_pow_prime_eq_one_iff"
+      informal: "C2 (B). For every prime p and every integer sequence, J_{d+1}^p = I_{d+1} (mod p) iff p | a_2 a_p."
+    - name: "substMatrix_succ_pow_prime_corner_odd"
+      informal: "C3 (B'), odd p = 2h+1. (J^p)(d, 1) = h! (-1/2)^h a_2^{h+1} a_p^h (mod p)."
+    - name: "substMatrix_four_sq_corner"
+      informal: "C3 (B'), p = 2 over Z. (J^2)(3, 1) = 2 a_3 + 3 a_2^2."
+    - name: "substMatrix_four_sq_corner_mod_two"
+      informal: "C3 (B'), p = 2 mod 2. (J^2)(3, 1) = a_2 (mod 2)."
+    - name: "stirlingMatrix_pow_prime_eq_one_iff"
+      informal: "C5 (Stirling cutoff). For every prime p and n >= 1, S_n^p = I_n (mod p) iff n <= d."
+    - name: "orderOf_stirlingMatrix"
+      informal: "C5 (Stirling order, 3 <= n <= d). The multiplicative order of S_n modulo p is p."
+    - name: "orderOf_stirlingMatrix_of_le_two"
+      informal: "C5 (Stirling order, n in {1, 2}). The multiplicative order of S_n modulo p is 1."
+    - name: "stirlingMatrix_succ_pow_prime_corner_odd"
+      informal: "C5 (Stirling corner, odd p = 2h+1). (S^p)(d, 1) = h! (-1/2)^h != 0 (mod p)."
+    - name: "stirlingMatrix_four_sq_corner_mod_two"
+      informal: "C5 (Stirling corner, p = 2). (S^2)(3, 1) = 1 (mod 2)."
+    - name: "unitriangular_pow_eq_one_iff_matrixLog"
+      informal: "C0 (exp/log criterion). For lower unitriangular U in M_n(Z) and m >= 0, U^{p^{m+1}} = I_n (mod p) iff p^m log U has p-integral entries."
+    - name: "juliaSeries_coeff_padic"
+      informal: "C4 (Julia series). Unique Julia series v of f with v_m in Z_(p) for 2 <= m < d, p v_d = (J^p)(d, 1) (mod p Z_(p)), and v_d in Z_(p) iff p | a_2 a_p (else nu_p(v_d) = -1)."
+    - name: "stirling_iterativeLog_padic"
+      informal: "C6 (Stirling iterative logarithm). Unique v in x^2 Q[[x]] with v(e^x - 1) = e^x v(x) and v_2 = 1; it is the Julia series of e^x - 1, begins x^2/2 - x^3/12 + x^4/48, and has first p-adic pole at d with nu_p(v_d) = -1."

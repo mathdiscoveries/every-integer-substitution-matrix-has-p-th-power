@@ -1,0 +1,31 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Every integer substitution matrix has p-th power I modulo p up to size C(p,2)+2, and one size further iff p | a_2 a_p",
+  "description": "Lean 4 + Mathlib formalization (every-integer-substitution-matrix-has-p-th-power; zero sorry, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "partial Bell polynomials",
+    "Stirling numbers",
+    "Hurwitz series",
+    "finite fields"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/every-integer-substitution-matrix-has-p-th-power",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

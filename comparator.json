@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one",
+    "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner",
+    "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff",
+    "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd",
+    "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner",
+    "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two",
+    "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff",
+    "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix",
+    "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two",
+    "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd",
+    "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two",
+    "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog",
+    "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+    "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

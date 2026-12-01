@@ -1,0 +1,327 @@
+{
+  "schema_version": 2,
+  "target": "EveryIntegerSubstitutionMatrixHasPThPower",
+  "sources_sha256": "4a8037068b37b5180fd851e558e7708b525b872ca2ccd177eded01ee877ba3e2",
+  "spec_sha256": "85fe36d69199bc7a23d1585cf34621126cbad00996a140efc6271fea9efc91d0",
+  "packet_sha256": "2fddef945c5ba01c092247393b76ee46fa7a09710bc101030abdf24a4d369d5a",
+  "spec_author": {
+    "model": "gemini-4-neon-xhigh",
+    "family": "google"
+  },
+  "auditors": [
+    {
+      "seat": "lean-auditor-blind",
+      "model": "claude-opus-5-5",
+      "family": "anthropic",
+      "verdict": "PASS",
+      "blocking_reds": 0
+    }
+  ],
+  "external_hypotheses": [],
+  "footgun_signoffs": [
+    {
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+      "justification": "The only division is (p * v_d - c) / p in Q with p prime, so p != 0 and the zero-divisor convention is never reached; IsPIntegral p ((x - c)/p) is precisely x = c mod p Z_(p), the congruence of C4(b). The 1/... inside substSeries and vectorFieldFlow is covered by their own sign-offs."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog",
+      "justification": "Division (-1)^(k+1) / k in Q with k ranging over Finset.Ico 1 n, so k >= 1 and the divisor is never 0; this is the honest coefficient (-1)^(k-1)/k of the finite logarithm series."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd",
+      "justification": "Inv.inv on ZMod p applied only to 2, under p prime and p = 2h+1, so p is odd and gcd(2, p) = 1; ZMod inverse of a unit is its true inverse ((p+1)/2 mod p), never the junk value 0^-1 = 0. -(2)^-1 is the -1/2 of the claim."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic",
+      "justification": "Divisions are the rational literals 1/2, -1/12, 1/48 with nonzero denominators; they are the genuine coefficients of x^2/2 - x^3/12 + x^4/48 (independently recomputed)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd",
+      "justification": "Same as the Stirling corner: (2 : ZMod p)^-1 with p an odd prime (p = 2h+1), so 2 is a unit and the inverse is genuine; no junk value arises. -(2)^-1 is the -1/2 of the claim."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.substSeries",
+      "justification": "Division substCoeff a m / m! in Q only for m >= 1 (m = 0 returns 0 before dividing), and m! >= 1, so the divisor is never 0; this is the exponential-generating-function coefficient a_m/m!."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow",
+      "justification": "Division by k! in Q with k! >= 1, never 0; these are the 1/k! weights of exp(v d/dx). The k <= m cutoff is exact when coeff 0 v = coeff 1 v = 0, which IsJuliaSeries requires, because D_v^k(x) then has order >= k+1."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog",
+      "justification": "Static source-text false positive; no Nat.sub. The body has two minus signs and both are over Q. (-1 : Q) is unary Neg.neg at Q, ascribed in the source; Nat has no Neg instance, so it could not elaborate at Nat. U.map (Int.cast : Z -> Q) - 1 is HSub on Matrix (Fin n) (Fin n) Q, i.e. U - I computed entrywise over Q. The packet's elaborated value is ((-1) ^ (k + 1) / (k : Q)) smul (U.map Int.cast - 1) ^ k, of type Matrix (Fin n) (Fin n) Q. The only Nat arithmetic is k + 1 and the bounds of Finset.Ico 1 n, with no subtraction. The n-1 and k-1 in the docstring are comments."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+      "justification": "Static source-text false positive; no Nat.sub. The single binary minus (line 140) is HSub at Q. The packet's elaborated statement is ((p : Q) * dividedCoeff v d - ((J_{d+1}^p)(d,1) : Q)) / (p : Q). The (: Z) ascription types only the integer matrix entry, which is then Int.cast to Q. This is the honest p v_d - c of the C4(b) congruence. The other minus, padicValRat p v_d = -1, is unary Neg at Z. d = p.choose 2 + 2 and Fin.last d use only addition, and none of the definitions the statement unfolds contains a minus sign: substSeries, dividedCoeff, IsJuliaSeries, vectorFieldFlow, vectorFieldAction, substMatrix, partialBell, substCoeff and IsPIntegral."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic",
+      "justification": "Static source-text false positive; no Nat.sub. PowerSeries.exp Q - 1 occurs three times (lines 150, 153 and 155; the scan named 150 and 155). Each is HSub on PowerSeries Q: exp Q minus the unit series, i.e. e^x - 1, with zero constant term and no coercion in the elaborated statement. -1 / 12 is (Neg.neg 1) / 12 at Q, because the packet types its left side as (coeff 3 : PowerSeries Q -> Q) v. padicValRat p v_d = -1 is unary Neg at Z. Nat has no Neg instance, so no unary minus here can be at Nat. Independent check (audit_numcheck.py) on the genuine series e^x - 1: coefficients 1/2, -1/12, 1/48, and Julia's equation holds."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C0",
+      "claim_group": "C0",
+      "is_main": false,
+      "informal_statement": "For every prime $p$, every $n \\ge 1$, every lower unitriangular $U \\in M_n(\\mathbb Z)$ and every integer $m \\ge 0$: $U^{p^{m+1}} \\equiv I_n \\pmod p$ if and only if $p^m \\log U \\in M_n(R)$, where $\\log U = \\sum_{k=1}^{n-1}(-1)^{k-1}(U - I)^k/k$.",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "9430217db8529cbc3e953344047c83f1744a8a56373a4920562e921e2f8bfc4b",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.unitriangular_pow_eq_one_iff_matrixLog_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p prime, n >= 1, U : Matrix (Fin n) (Fin n) Z with U i j = 0 for i < j and U i i = 1, m : N: (U ^ p ^ (m+1)).map Int.cast = 1 in ZMod p iff every entry of (p : Q)^m * matrixLog U is IsPIntegral p.",
+        "english": "For all primes p, n >= 1, lower unitriangular integer U and m >= 0: U^(p^(m+1)) = I mod p iff p^m log U has entries in Z_(p), log U the finite series to k = n-1.",
+        "comparison": "Quantifiers p, n >= 1, U, m >= 0 match one for one; hupper (zero strictly above the diagonal) plus hdiag is lower unitriangular; U ^ p ^ (m+1) is U^(p^(m+1)) (right-associative); matrixLog sums Ico 1 n with (-1)^(k+1)/k = (-1)^(k-1)/k; entrywise IsPIntegral is M_n(R). Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C1",
+      "claim_group": "C1",
+      "is_main": true,
+      "informal_statement": "For every prime $p$ and every integer sequence $(a_k)$: $J_d^p \\equiv I_d \\pmod p$.",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "3b0cfdf94d04140c3b7ce1581cbdd1981d24b1411cd963f5cb230b202ca9f907",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_pow_prime_eq_one_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p prime, a : N -> Z: (substMatrix a (p.choose 2 + 2) ^ p).map Int.cast = 1 over ZMod p.",
+        "english": "For every prime p and integer sequence (a_k): J_d^p = I_d mod p, d = p(p-1)/2 + 2.",
+        "comparison": "d = C(p,2)+2 = p(p-1)/2+2; a 0 and a 1 never enter (substCoeff fixes a_1 = 1), so a : N -> Z ranges over all integer sequences; p = 2 included. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C2.off_corner",
+      "claim_group": "C2",
+      "is_main": true,
+      "informal_statement": "For every prime $p$ and every integer sequence $(a_k)$: $J_{d+1}^p \\equiv I_{d+1} + (J^p)(d,1)\\,E_{d,1} \\pmod p$",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "437b64195c1b2c4634962a65d618b5020851bc2ff3380a213e0d7d6680285df5",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_off_corner_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p prime, a, i j : Fin (d+1) with not (i = Fin.last d and j = 1): ((J_{d+1})^p mod p) i j = 1 i j.",
+        "english": "J_{d+1}^p = I_{d+1} + (J^p)(d,1) E_{d,1} mod p.",
+        "comparison": "The English congruence says every entry other than (d,1) agrees with I mod p; at (d,1) it reads (J_{d+1}^p)(d,1) = 0 + (J^p)(d,1), a tautology because J is lower triangular so the leading block of J^p is J_{d+1}^p. Lean states exactly the non-tautological entries. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C2.iff",
+      "claim_group": "C2",
+      "is_main": true,
+      "informal_statement": "For every prime $p$ and every integer sequence $(a_k)$: $J_{d+1}^p \\equiv I_{d+1} + (J^p)(d,1)\\,E_{d,1} \\pmod p$, and $J_{d+1}^p \\equiv I_{d+1} \\pmod p$ if and only if $p \\mid a_2 a_p$.",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "17e71269d05827be7f13de6331c5cfbf140553400bc38817d02831374130e0ff",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_eq_one_iff_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p prime, a: (substMatrix a (d+1) ^ p).map Int.cast = 1 iff (p : Z) divides a 2 * a p.",
+        "english": "J_{d+1}^p = I_{d+1} mod p iff p | a_2 a_p (for p = 2, a_p = a_2).",
+        "comparison": "Second clause of C2 (the first clause is C2.off_corner); biconditional, divisibility in Z, p = 2 included with a p = a 2. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C3.odd",
+      "claim_group": "C3",
+      "is_main": true,
+      "informal_statement": "For every odd prime $p = 2h+1$ and every integer sequence: $(J^p)(d,1) \\equiv h!\\,(-1/2)^h\\,a_2^{h+1}a_p^h \\pmod p$.",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "c3df6523722035b8aa526dfeea15ea89228aca061c328ccb5ea4943c69f321dc",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_corner_odd_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p h, p prime, p = 2h+1, a, j with j = 1: ((J_{d+1})^p mod p)(Fin.last d, j) = (h! : ZMod p) * (-(2 : ZMod p)^-1)^h * a_2^(h+1) * a_p^h.",
+        "english": "For odd primes p = 2h+1 and integer sequences: (J^p)(d,1) = h! (-1/2)^h a_2^(h+1) a_p^h mod p, 1/2 the inverse of 2 mod p.",
+        "comparison": "p prime with p = 2h+1 is exactly an odd prime (h >= 1); -(2)^-1 in ZMod p is -1/2 (2 is a unit for odd p); (J^p)(d,1) equals the (d,1) entry of J_{d+1}^p by lower-triangularity; exponents h+1 and h match. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C3.p2_int",
+      "claim_group": "C3",
+      "is_main": true,
+      "informal_statement": "For $p = 2$: $(J^2)(3,1) = 2a_3 + 3a_2^2",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "f8b73db0c11d57728dd01c84b796391af5ca940945cd648f060351ab9fc7de63",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_nonvacuous",
+      "exact_scope": {
+        "lean": "forall a, j : Fin 4 with j = 1: (substMatrix a 4 ^ 2)(Fin.last 3, j) = 2 * a 3 + 3 * a 2 ^ 2 over Z.",
+        "english": "For p = 2 (d = 3) and every integer sequence: (J^2)(3,1) = 2a_3 + 3a_2^2 as integers.",
+        "comparison": "Integer identity, no reduction; the (3,1) entry of J_4^2 equals that of J^2 by lower-triangularity; quantified over all a. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C3.p2_mod2",
+      "claim_group": "C3",
+      "is_main": true,
+      "informal_statement": "For $p = 2$: $(J^2)(3,1) = 2a_3 + 3a_2^2 \\equiv a_2 \\pmod 2$.",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "4a77963d783ab323d665e9714a08e213f0ce6ddbf67b1db4b0085f2ce0f36746",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_mod_two_nonvacuous",
+      "exact_scope": {
+        "lean": "forall a, j : Fin 4 with j = 1: ((substMatrix a 4 ^ 2).map Int.cast)(Fin.last 3, j) = (a 2 : ZMod 2).",
+        "english": "For p = 2: (J^2)(3,1) = a_2 mod 2.",
+        "comparison": "The congruence part of the sentence (the integer value is C3.p2_int); reduction into ZMod 2 entrywise after the power. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C4",
+      "claim_group": "C4",
+      "is_main": false,
+      "informal_statement": "For every prime $p$ and every integer sequence: (a) $v_m \\in R$ for $2 \\le m \\le d - 1$; (b) $p\\,v_d \\in R$ and $p\\,v_d \\equiv (J^p)(d,1) \\pmod p$; (c) $v_d \\in R$ if and only if $p \\mid a_2a_p$; otherwise $\\nu_p(v_d) = -1$.",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "f3f6e4c800c08f4caae17f5dbbe96a2108fc3adc5147e84205da69b21270e21c",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.juliaSeries_coeff_padic_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p prime, a: (exists unique v, IsJuliaSeries (substSeries a) v) and for every such v: IsPIntegral p v_m for 2 <= m < d; IsPIntegral p (p v_d); IsPIntegral p ((p v_d - (J_{d+1}^p)(d,1))/p); IsPIntegral p v_d iff (p : Z) | a 2 * a p; not (p | a 2 * a p) -> padicValRat p v_d = -1, with v_m = dividedCoeff v m.",
+        "english": "For every prime p and integer sequence, the Julia series v^f of f = x + sum a_k x^k/k! (unique element of x^2 Q[[x]] with exp(v d/dx)(x) = f) has (a) v_m in R for 2 <= m <= d-1, (b) p v_d in R and p v_d = (J^p)(d,1) mod p, (c) v_d in R iff p | a_2 a_p, else nu_p(v_d) = -1.",
+        "comparison": "The exists-unique conjunct is the well-definedness of v^f asserted in the claims Notation and keeps the universal part non-vacuous; (a) m < d is m <= d-1; (b) congruence mod pR is written as IsPIntegral of the difference divided by p (p != 0); (c) biconditional plus valuation clause. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C5.iff",
+      "claim_group": "C5",
+      "is_main": false,
+      "informal_statement": "For every prime $p$ and every $n \\ge 1$: $S_n^p \\equiv I_n \\pmod p$ if and only if $n \\le d$.",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "b4c7b3448035f310a97771e20a4beccfd59e62d8d7cfffc2217fc67ebe4f1d5b",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_pow_prime_eq_one_iff_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p prime, n >= 1: (stirlingMatrix n ^ p).map Nat.cast = 1 over ZMod p iff n <= p.choose 2 + 2.",
+        "english": "S_n^p = I_n mod p iff n <= d, for every prime p and n >= 1.",
+        "comparison": "Same quantifiers and biconditional; n = 0 excluded on both sides. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C5.order",
+      "claim_group": "C5",
+      "is_main": false,
+      "informal_statement": "The multiplicative order of $S_n$ modulo $p$ is $1$ for $n \\in \\{1, 2\\}$ and exactly $p$ for $3 \\le n \\le d$.",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "1be8f3dcbaeef8f642725506ed8106cd6f595b6e7057c0352b430b2341e49d64",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p prime, 3 <= n <= p.choose 2 + 2: orderOf ((stirlingMatrix n).map Nat.cast : Matrix over ZMod p) = p.",
+        "english": "For 3 <= n <= d the multiplicative order of S_n mod p is exactly p.",
+        "comparison": "The second clause of the sentence (the first is C5.order_le_two); orderOf in the matrix monoid over ZMod p. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C5.order_le_two",
+      "claim_group": "C5",
+      "is_main": false,
+      "informal_statement": "The multiplicative order of $S_n$ modulo $p$ is $1$ for $n \\in \\{1, 2\\}$",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "f04d0aebf09896a4e9a03495d7e707bfd59a974de2ffe0b015b3e45d031fd99f",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_of_le_two_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p prime, 1 <= n <= 2: orderOf ((stirlingMatrix n).map Nat.cast) = 1.",
+        "english": "For n in {1, 2} the multiplicative order of S_n mod p is 1.",
+        "comparison": "1 <= n <= 2 is n in {1,2}; the prime hypothesis is unused by the conclusion but matches the claim scope \"for every prime p\". Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C5.odd",
+      "claim_group": "C5",
+      "is_main": false,
+      "informal_statement": "Also $(S^p)(d,1) \\equiv h!\\,(-1/2)^h \\not\\equiv 0 \\pmod p$ for odd $p$",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "432eb203ad0700a9d313da8accbcbeea89b021fd7115c02cf7df7477fd8900d6",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_succ_pow_prime_corner_odd_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p h, p prime, p = 2h+1, j with j = 1: ((S_{d+1})^p mod p)(Fin.last d, j) = (h! : ZMod p) * (-(2)^-1)^h and that entry is != 0.",
+        "english": "For odd p = 2h+1: (S^p)(d,1) = h! (-1/2)^h mod p and this is nonzero mod p.",
+        "comparison": "Both the value and the non-vanishing are stated; odd-prime scope via p = 2h+1; (S^p)(d,1) is the (d,1) entry of S_{d+1}^p by lower-triangularity. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C5.p2_mod2",
+      "claim_group": "C5",
+      "is_main": false,
+      "informal_statement": "$(S^2)(3,1) \\equiv 1 \\pmod 2$",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "322e5b0e6faf0a3f0ffcad8e6714b940b1b8410942e4371384e4bc8935689aeb",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_four_sq_corner_mod_two_nonvacuous",
+      "exact_scope": {
+        "lean": "forall j : Fin 4 with j = 1: ((stirlingMatrix 4 ^ 2).map Nat.cast : over ZMod 2)(Fin.last 3, j) = 1.",
+        "english": "(S^2)(3,1) = 1 mod 2 (p = 2, d = 3).",
+        "comparison": "Literal modulus 2, index (3,1) of S_4^2. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    },
+    {
+      "claim_id": "C6",
+      "claim_group": "C6",
+      "is_main": false,
+      "informal_statement": "There is exactly one $v = \\sum_{m \\ge 2} v_m x^m/m! \\in x^2\\mathbb Q[[x]]$ with $v(e^x - 1) = e^x v(x)$ and $v_2 = 1$; it is the Julia series of $e^x - 1$ ($v = x^2/2 - x^3/12 + x^4/48 - \\cdots$). For every prime $p$: $\\min\\{m \\ge 2 : \\nu_p(v_m) < 0\\} = d$, and $\\nu_p(v_d) = -1$.",
+      "lean_theorem": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "lean_statement_sha256": "b5e4fe665f490497129d876a5b704620d3fd1229160fddcc977352dd91fd6e79",
+      "nonvacuous_witness": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirling_iterativeLog_padic_nonvacuous",
+      "exact_scope": {
+        "lean": "forall p prime: (exists unique v with coeff 0 v = 0, coeff 1 v = 0, subst (exp - 1) v = exp * v, dividedCoeff v 2 = 1) and every such v satisfies IsJuliaSeries (exp - 1) v, coeffs 1/2, -1/12, 1/48 at x^2, x^3, x^4, IsLeast {m | 2 <= m and padicValRat p v_m < 0} d, and padicValRat p v_d = -1.",
+        "english": "Exactly one v in x^2 Q[[x]] solves v(e^x - 1) = e^x v(x) with v_2 = 1; it is the Julia series of e^x - 1 with expansion x^2/2 - x^3/12 + x^4/48 - ...; for every prime p the least m >= 2 with nu_p(v_m) < 0 is d, and nu_p(v_d) = -1.",
+        "comparison": "PowerSeries.subst (exp - 1) v is v(e^x - 1) (admissible: zero constant term); x^2 Q[[x]] is coeff 0 = coeff 1 = 0; v_2 = 2![x^2]v; IsLeast is the min; padicValRat p 0 = 0 counts a zero coefficient as integral, matching nu_p(0) = +infinity; the displayed expansion is bound by its three stated coefficients. Exact."
+      },
+      "backtranslation_agreement": "agrees",
+      "blocking_issues": []
+    }
+  ]
+}

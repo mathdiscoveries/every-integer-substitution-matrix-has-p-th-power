@@ -1,0 +1,42 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+public import EveryIntegerSubstitutionMatrixHasPThPower.Basic
+public import EveryIntegerSubstitutionMatrixHasPThPower.Hardening
+
+/-!
+# EveryIntegerSubstitutionMatrixHasPThPower Verification Entrypoint
+
+Every compared theorem and companion structural theorem exported by this library has
+its axiom footprint printed below and restricted to `{propext, Classical.choice, Quot.sound}`
+(`allow_native_decide: false`).
+-/
+
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.column_one_decides
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.restricted_derivation_general
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.hurwitz_carry_all_parts
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.jet_divided_power_pIntegral
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_eq_exp_pIntegral
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.truncatedHurwitz_ringEquiv
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.subst_delta_agree_mod_weight
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.exp_log_unitriangular_criterion
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_padic_criterion
+#print axioms EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterlog_unique_and_first_pole

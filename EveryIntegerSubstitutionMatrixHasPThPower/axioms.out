@@ -1,0 +1,72 @@
+'EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.column_one_decides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.restricted_derivation_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.hurwitz_carry_all_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.jet_divided_power_pIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_eq_exp_pIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.truncatedHurwitz_ringEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.subst_delta_agree_mod_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.exp_log_unitriangular_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_padic_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterlog_unique_and_first_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

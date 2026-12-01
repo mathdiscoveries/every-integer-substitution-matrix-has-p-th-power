@@ -1,0 +1,297 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries",
+      "type": "PowerSeries ℚ → PowerSeries ℚ → Prop",
+      "value": "fun (f v : PowerSeries ℚ) =>\n  (PowerSeries.coeff 0) v = 0 ∧\n    (PowerSeries.coeff 1) v = 0 ∧ EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow v = f",
+      "value_typed": "fun (f v : PowerSeries ℚ) =>\n  (PowerSeries.coeff 0 : PowerSeries ℚ → ℚ) v = 0 ∧\n    (PowerSeries.coeff 1 : PowerSeries ℚ → ℚ) v = 0 ∧ EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow v = f"
+    },
+    {
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral",
+      "type": "ℕ → ℚ → Prop",
+      "value": "fun (p : ℕ) (q : ℚ) => ¬p ∣ q.den"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff",
+      "type": "PowerSeries ℚ → ℕ → ℚ",
+      "value": "fun (v : PowerSeries ℚ) (m : ℕ) => ↑m.factorial * (PowerSeries.coeff m) v",
+      "value_typed": "fun (v : PowerSeries ℚ) (m : ℕ) => (↑m.factorial : ℚ) * (PowerSeries.coeff m : PowerSeries ℚ → ℚ) v"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℚ",
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℤ → Matrix (Fin n) (Fin n) ℚ",
+      "value": "fun {n : ℕ} (U : Matrix (Fin n) (Fin n) ℤ) => ∑ k ∈ Finset.Ico 1 n, ((-1) ^ (k + 1) / ↑k) • (U.map Int.cast - 1) ^ k",
+      "value_typed": "fun {n : ℕ} (U : Matrix (Fin n) (Fin n) ℤ) =>\n  ∑ k ∈ Finset.Ico 1 n, ((-1) ^ (k + 1) / (↑k : ℚ)) • (U.map Int.cast - 1) ^ k"
+    },
+    {
+      "equations": [
+        {
+          "name": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell.eq_1",
+          "statement": "∀ (a : ℕ → ℤ), EveryIntegerSubstitutionMatrixHasPThPower.partialBell a 0 0 = 1"
+        },
+        {
+          "name": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell.eq_2",
+          "statement": "∀ (a : ℕ → ℤ) (n : ℕ), EveryIntegerSubstitutionMatrixHasPThPower.partialBell a n.succ 0 = 0"
+        },
+        {
+          "name": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell.eq_3",
+          "statement": "∀ (a : ℕ → ℤ) (n : ℕ), EveryIntegerSubstitutionMatrixHasPThPower.partialBell a 0 n.succ = 0"
+        },
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℤ"
+          ],
+          "name": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell.eq_4",
+          "statement": "∀ (a : ℕ → ℤ) (i j : ℕ), EveryIntegerSubstitutionMatrixHasPThPower.partialBell a i.succ j.succ = ∑ kl ∈ Finset.HasAntidiagonal.antidiagonal i, (↑(i.choose kl.1) : ℤ) * EveryIntegerSubstitutionMatrixHasPThPower.substCoeff a (kl.1 + 1) * EveryIntegerSubstitutionMatrixHasPThPower.partialBell a kl.2 j"
+        }
+      ],
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell",
+      "type": "(ℕ → ℤ) → ℕ → ℕ → ℤ",
+      "value": "fun (a : ℕ → ℤ) (x x_1 : ℕ) =>\n  Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℤ) x_1 (EveryIntegerSubstitutionMatrixHasPThPower.partialBell._f a) x"
+    },
+    {
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix",
+      "type": "(n : ℕ) → Matrix (Fin n) (Fin n) ℕ",
+      "value": "fun (n : ℕ) => Matrix.of fun (i j : Fin n) => (↑i).stirlingSecond ↑j",
+      "value_typed": "fun (n : ℕ) =>\n  (Matrix.of : (Fin n → Fin n → ℕ) → Matrix (Fin n) (Fin n) ℕ) fun (i j : Fin n) => (↑i : ℕ).stirlingSecond (↑j : ℕ)"
+    },
+    {
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substCoeff",
+      "type": "(ℕ → ℤ) → ℕ → ℤ",
+      "value": "fun (a : ℕ → ℤ) (m : ℕ) => if m = 1 then 1 else a m"
+    },
+    {
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix",
+      "type": "(ℕ → ℤ) → (n : ℕ) → Matrix (Fin n) (Fin n) ℤ",
+      "value": "fun (a : ℕ → ℤ) (n : ℕ) => Matrix.of fun (i j : Fin n) => EveryIntegerSubstitutionMatrixHasPThPower.partialBell a ↑i ↑j",
+      "value_typed": "fun (a : ℕ → ℤ) (n : ℕ) =>\n  (Matrix.of : (Fin n → Fin n → ℤ) → Matrix (Fin n) (Fin n) ℤ) fun (i j : Fin n) =>\n    EveryIntegerSubstitutionMatrixHasPThPower.partialBell a (↑i : ℕ) (↑j : ℕ)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℚ",
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substSeries",
+      "type": "(ℕ → ℤ) → PowerSeries ℚ",
+      "value": "fun (a : ℕ → ℤ) =>\n  PowerSeries.mk fun (m : ℕ) =>\n    if m = 0 then 0 else ↑(EveryIntegerSubstitutionMatrixHasPThPower.substCoeff a m) / ↑m.factorial",
+      "value_typed": "fun (a : ℕ → ℤ) =>\n  PowerSeries.mk fun (m : ℕ) =>\n    if m = 0 then 0 else (↑(EveryIntegerSubstitutionMatrixHasPThPower.substCoeff a m) : ℚ) / (↑m.factorial : ℚ)"
+    },
+    {
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldAction",
+      "type": "PowerSeries ℚ → PowerSeries ℚ → PowerSeries ℚ",
+      "value": "fun (v g : PowerSeries ℚ) => v * PowerSeries.derivative g",
+      "value_typed": "fun (v g : PowerSeries ℚ) => v * (PowerSeries.derivative : PowerSeries ℚ → PowerSeries ℚ) g"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow",
+      "type": "PowerSeries ℚ → PowerSeries ℚ",
+      "value": "fun (v : PowerSeries ℚ) =>\n  PowerSeries.mk fun (m : ℕ) =>\n    ∑ k ∈ Finset.range (m + 1),\n      (PowerSeries.coeff m) ((EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldAction v)^[k] PowerSeries.X) /\n        ↑k.factorial",
+      "value_typed": "fun (v : PowerSeries ℚ) =>\n  PowerSeries.mk fun (m : ℕ) =>\n    ∑ k ∈ Finset.range (m + 1),\n      (PowerSeries.coeff m : PowerSeries ℚ → ℚ)\n          ((EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldAction v)^[k] PowerSeries.X) /\n        (↑k.factorial : ℚ)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ZMod"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ZMod"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.substSeries",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "ourotrix-fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℚ",
+        "Nat.cast : ℕ → ℚ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+      "statement": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ), (∃! v : PowerSeries ℚ, EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (EveryIntegerSubstitutionMatrixHasPThPower.substSeries a) v) ∧ ∀ (v : PowerSeries ℚ), EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (EveryIntegerSubstitutionMatrixHasPThPower.substSeries a) v → (∀ (m : ℕ), 2 ≤ m → m < p.choose 2 + 2 → EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v m)) ∧ EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (↑p * EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) ∧ EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p ((↑p * EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2) - ↑((EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p) (Fin.last (p.choose 2 + 2)) 1)) / ↑p) ∧ (EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) ↔ ↑p ∣ a 2 * a p) ∧ (¬↑p ∣ a 2 * a p → padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) = -1)",
+      "statement_sha256": "f3f6e4c800c08f4caae17f5dbbe96a2108fc3adc5147e84205da69b21270e21c",
+      "statement_typed": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ), (∃! v : PowerSeries ℚ, EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (EveryIntegerSubstitutionMatrixHasPThPower.substSeries a) v) ∧ ∀ (v : PowerSeries ℚ), EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (EveryIntegerSubstitutionMatrixHasPThPower.substSeries a) v → (∀ (m : ℕ), 2 ≤ m → m < p.choose 2 + 2 → EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v m)) ∧ EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p ((↑p : ℚ) * EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) ∧ EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (((↑p : ℚ) * EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2) - (↑((EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p) (Fin.last (p.choose 2 + 2)) 1) : ℚ)) / (↑p : ℚ)) ∧ (EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) ↔ (↑p : ℤ) ∣ a 2 * a p) ∧ (¬(↑p : ℤ) ∣ a 2 * a p → padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) = -1)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ZMod p"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix",
+      "statement": "∀ (p : ℕ), Nat.Prime p → ∀ (n : ℕ), 3 ≤ n → n ≤ p.choose 2 + 2 → orderOf ((EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix n).map Nat.cast) = p",
+      "statement_sha256": "1be8f3dcbaeef8f642725506ed8106cd6f595b6e7057c0352b430b2341e49d64"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ZMod p"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two",
+      "statement": "∀ (p : ℕ), Nat.Prime p → ∀ (n : ℕ), 1 ≤ n → n ≤ 2 → orderOf ((EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix n).map Nat.cast) = 1",
+      "statement_sha256": "f04d0aebf09896a4e9a03495d7e707bfd59a974de2ffe0b015b3e45d031fd99f"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ZMod 2"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two",
+      "statement": "∀ (j : Fin 4), ↑j = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 4 ^ 2).map Nat.cast (Fin.last 3) j = 1",
+      "statement_sha256": "322e5b0e6faf0a3f0ffcad8e6714b940b1b8410942e4371384e4bc8935689aeb",
+      "statement_typed": "∀ (j : Fin 4), (↑j : ℕ) = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 4 ^ 2).map Nat.cast (Fin.last 3) j = 1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ZMod p"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff",
+      "statement": "∀ (p : ℕ), Nat.Prime p → ∀ (n : ℕ), 1 ≤ n → ((EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix n ^ p).map Nat.cast = 1 ↔ n ≤ p.choose 2 + 2)",
+      "statement_sha256": "b4c7b3448035f310a97771e20a4beccfd59e62d8d7cfffc2217fc67ebe4f1d5b"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ZMod p"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd",
+      "statement": "∀ (p h : ℕ), Nat.Prime p → p = 2 * h + 1 → ∀ (j : Fin (p.choose 2 + 2 + 1)), ↑j = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix (p.choose 2 + 2 + 1) ^ p).map Nat.cast (Fin.last (p.choose 2 + 2)) j = ↑h.factorial * (-2⁻¹) ^ h ∧ (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix (p.choose 2 + 2 + 1) ^ p).map Nat.cast (Fin.last (p.choose 2 + 2)) j ≠ 0",
+      "statement_sha256": "432eb203ad0700a9d313da8accbcbeea89b021fd7115c02cf7df7477fd8900d6",
+      "statement_typed": "∀ (p h : ℕ), Nat.Prime p → p = 2 * h + 1 → ∀ (j : Fin (p.choose 2 + 2 + 1)), (↑j : ℕ) = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix (p.choose 2 + 2 + 1) ^ p).map Nat.cast (Fin.last (p.choose 2 + 2)) j = (↑h.factorial : ZMod p) * (-2⁻¹) ^ h ∧ (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix (p.choose 2 + 2 + 1) ^ p).map Nat.cast (Fin.last (p.choose 2 + 2)) j ≠ 0"
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic",
+      "statement": "∀ (p : ℕ), Nat.Prime p → (∃! v : PowerSeries ℚ, (PowerSeries.coeff 0) v = 0 ∧ (PowerSeries.coeff 1) v = 0 ∧ PowerSeries.subst (PowerSeries.exp ℚ - 1) v = PowerSeries.exp ℚ * v ∧ EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v 2 = 1) ∧ ∀ (v : PowerSeries ℚ), (PowerSeries.coeff 0) v = 0 → (PowerSeries.coeff 1) v = 0 → PowerSeries.subst (PowerSeries.exp ℚ - 1) v = PowerSeries.exp ℚ * v → EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v 2 = 1 → EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (PowerSeries.exp ℚ - 1) v ∧ (PowerSeries.coeff 2) v = 1 / 2 ∧ (PowerSeries.coeff 3) v = -1 / 12 ∧ (PowerSeries.coeff 4) v = 1 / 48 ∧ IsLeast {m : ℕ | 2 ≤ m ∧ padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v m) < 0} (p.choose 2 + 2) ∧ padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) = -1",
+      "statement_sha256": "b5e4fe665f490497129d876a5b704620d3fd1229160fddcc977352dd91fd6e79",
+      "statement_typed": "∀ (p : ℕ), Nat.Prime p → (∃! v : PowerSeries ℚ, (PowerSeries.coeff 0 : PowerSeries ℚ → ℚ) v = 0 ∧ (PowerSeries.coeff 1 : PowerSeries ℚ → ℚ) v = 0 ∧ PowerSeries.subst (PowerSeries.exp ℚ - 1) v = PowerSeries.exp ℚ * v ∧ EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v 2 = 1) ∧ ∀ (v : PowerSeries ℚ), (PowerSeries.coeff 0 : PowerSeries ℚ → ℚ) v = 0 → (PowerSeries.coeff 1 : PowerSeries ℚ → ℚ) v = 0 → PowerSeries.subst (PowerSeries.exp ℚ - 1) v = PowerSeries.exp ℚ * v → EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v 2 = 1 → EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (PowerSeries.exp ℚ - 1) v ∧ (PowerSeries.coeff 2 : PowerSeries ℚ → ℚ) v = 1 / 2 ∧ (PowerSeries.coeff 3 : PowerSeries ℚ → ℚ) v = -1 / 12 ∧ (PowerSeries.coeff 4 : PowerSeries ℚ → ℚ) v = 1 / 48 ∧ IsLeast {m : ℕ | 2 ≤ m ∧ padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v m) < 0} (p.choose 2 + 2) ∧ padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) = -1"
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner",
+      "statement": "∀ (a : ℕ → ℤ) (j : Fin 4), ↑j = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a 4 ^ 2) (Fin.last 3) j = 2 * a 3 + 3 * a 2 ^ 2",
+      "statement_sha256": "f8b73db0c11d57728dd01c84b796391af5ca940945cd648f060351ab9fc7de63",
+      "statement_typed": "∀ (a : ℕ → ℤ) (j : Fin 4), (↑j : ℕ) = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a 4 ^ 2) (Fin.last 3) j = 2 * a 3 + 3 * a 2 ^ 2"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod 2"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two",
+      "statement": "∀ (a : ℕ → ℤ) (j : Fin 4), ↑j = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a 4 ^ 2).map Int.cast (Fin.last 3) j = ↑(a 2)",
+      "statement_sha256": "4a77963d783ab323d665e9714a08e213f0ce6ddbf67b1db4b0085f2ce0f36746",
+      "statement_typed": "∀ (a : ℕ → ℤ) (j : Fin 4), (↑j : ℕ) = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a 4 ^ 2).map Int.cast (Fin.last 3) j = (↑(a 2) : ZMod 2)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod p"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one",
+      "statement": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ), (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2) ^ p).map Int.cast = 1",
+      "statement_sha256": "3b0cfdf94d04140c3b7ce1581cbdd1981d24b1411cd963f5cb230b202ca9f907"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod p",
+        "Nat.cast : ℕ → ZMod p"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd",
+      "statement": "∀ (p h : ℕ), Nat.Prime p → p = 2 * h + 1 → ∀ (a : ℕ → ℤ) (j : Fin (p.choose 2 + 2 + 1)), ↑j = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p).map Int.cast (Fin.last (p.choose 2 + 2)) j = ↑h.factorial * (-2⁻¹) ^ h * ↑(a 2) ^ (h + 1) * ↑(a p) ^ h",
+      "statement_sha256": "c3df6523722035b8aa526dfeea15ea89228aca061c328ccb5ea4943c69f321dc",
+      "statement_typed": "∀ (p h : ℕ), Nat.Prime p → p = 2 * h + 1 → ∀ (a : ℕ → ℤ) (j : Fin (p.choose 2 + 2 + 1)), (↑j : ℕ) = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p).map Int.cast (Fin.last (p.choose 2 + 2)) j = (↑h.factorial : ZMod p) * (-2⁻¹) ^ h * (↑(a 2) : ZMod p) ^ (h + 1) * (↑(a p) : ZMod p) ^ h"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod p",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff",
+      "statement": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ), (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p).map Int.cast = 1 ↔ ↑p ∣ a 2 * a p",
+      "statement_sha256": "17e71269d05827be7f13de6331c5cfbf140553400bc38817d02831374130e0ff",
+      "statement_typed": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ), (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p).map Int.cast = 1 ↔ (↑p : ℤ) ∣ a 2 * a p"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod p"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner",
+      "statement": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ) (i j : Fin (p.choose 2 + 2 + 1)), ¬(i = Fin.last (p.choose 2 + 2) ∧ ↑j = 1) → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p).map Int.cast i j = 1 i j",
+      "statement_sha256": "437b64195c1b2c4634962a65d618b5020851bc2ff3380a213e0d7d6680285df5",
+      "statement_typed": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ) (i j : Fin (p.choose 2 + 2 + 1)), ¬(i = Fin.last (p.choose 2 + 2) ∧ (↑j : ℕ) = 1) → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p).map Int.cast i j = 1 i j"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod p",
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog",
+      "statement": "∀ (p : ℕ), Nat.Prime p → ∀ (n : ℕ), 1 ≤ n → ∀ (U : Matrix (Fin n) (Fin n) ℤ), (∀ (i j : Fin n), i < j → U i j = 0) → (∀ (i : Fin n), U i i = 1) → ∀ (m : ℕ), (U ^ p ^ (m + 1)).map Int.cast = 1 ↔ ∀ (i j : Fin n), EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (↑p ^ m * EveryIntegerSubstitutionMatrixHasPThPower.matrixLog U i j)",
+      "statement_sha256": "9430217db8529cbc3e953344047c83f1744a8a56373a4920562e921e2f8bfc4b",
+      "statement_typed": "∀ (p : ℕ), Nat.Prime p → ∀ (n : ℕ), 1 ≤ n → ∀ (U : Matrix (Fin n) (Fin n) ℤ), (∀ (i j : Fin n), i < j → U i j = 0) → (∀ (i : Fin n), U i i = 1) → ∀ (m : ℕ), (U ^ p ^ (m + 1)).map Int.cast = 1 ↔ ∀ (i j : Fin n), EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p ((↑p : ℚ) ^ m * EveryIntegerSubstitutionMatrixHasPThPower.matrixLog U i j)"
+    }
+  ]
+}

@@ -1,0 +1,3402 @@
+{
+  "status": "PASS",
+  "mode": "full_kernel_build",
+  "pure_init_fast_path": false,
+  "verify_file": "EveryIntegerSubstitutionMatrixHasPThPower/Verify.lean",
+  "declarations_verified": 24,
+  "axioms_stdout_sha256": "e64fd8108ae9f4c9491a40977ba8912d4de8f8fe8c961cbe953ff5d172b31a45",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 141,
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+      "snippet": "((substMatrix a (p.choose 2 + 2 + 1) ^ p) (Fin.last (p.choose 2 + 2)) 1 : ℤ)) / p) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 140,
+      "kind": "nat_truncating_sub",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+      "snippet": "IsPIntegral p ((p * dividedCoeff v (p.choose 2 + 2) -",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 42,
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog",
+      "snippet": "∑ k ∈ Finset.Ico 1 n, ((-1 : ℚ) ^ (k + 1) / k) • (U.map (Int.cast : ℤ → ℚ) - 1) ^ k",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 42,
+      "kind": "nat_truncating_sub",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog",
+      "snippet": "∑ k ∈ Finset.Ico 1 n, ((-1 : ℚ) ^ (k + 1) / k) • (U.map (Int.cast : ℤ → ℚ) - 1) ^ k",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ZMod"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 156,
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic",
+      "snippet": "PowerSeries.coeff 2 v = 1 / 2 ∧ PowerSeries.coeff 3 v = -1 / 12 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 150,
+      "kind": "nat_truncating_sub",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic",
+      "snippet": "PowerSeries.subst (PowerSeries.exp ℚ - 1) v = PowerSeries.exp ℚ * v ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ZMod"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 46,
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.substSeries",
+      "snippet": "PowerSeries.mk fun m => if m = 0 then 0 else (substCoeff a m : ℚ) / (m.factorial : ℚ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 59,
+      "kind": "division_operator",
+      "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow",
+      "snippet": "PowerSeries.coeff m ((vectorFieldAction v)^[k] PowerSeries.X) / (k.factorial : ℚ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 14,
+    "exact_lean_claims": 14,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 14,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "g11_summary": "14 of 14 claims exact in Lean",
+    "auditors_count": 1,
+    "errors": []
+  },
+  "fidelity_evidence_sha256": "065b2bf1b9d61a9e9c60b5062302c1c3b3e8322febd5a08d405af81dbbc8a0c4",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one": "∀ (p : Nat),   Nat.Prime p →     ∀ (a : Nat → Int),       Eq         ((instHPow.hPow (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (instHAdd.hAdd (p.choose 2) 2)) p).map           Int.cast)         1",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner": "∀ (p : Nat),   Nat.Prime p →     ∀ (a : Nat → Int) (i j : Fin (instHAdd.hAdd (instHAdd.hAdd (p.choose 2) 2) 1)),       Not (And (Eq i (Fin.last (instHAdd.hAdd (p.choose 2) 2))) (Eq j.val 1)) →         Eq           ((instHPow.hPow                 (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a                   (instHAdd.hAdd (instHAdd.hAdd (p.choose 2) 2) 1))                 p).map             Int.cast i j)           (1 i j)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff": "∀ (p : Nat),   Nat.Prime p →     ∀ (a : Nat → Int),       Iff         (Eq           ((instHPow.hPow                 (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a                   (instHAdd.hAdd (instHAdd.hAdd (p.choose 2) 2) 1))                 p).map             Int.cast)           1)         (Int.instDvd.dvd p.cast (instHMul.hMul (a 2) (a p)))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd": "∀ (p h : Nat),   Nat.Prime p →     Eq p (instHAdd.hAdd (instHMul.hMul 2 h) 1) →       ∀ (a : Nat → Int) (j : Fin (instHAdd.hAdd (instHAdd.hAdd (p.choose 2) 2) 1)),         Eq j.val 1 →           Eq             ((instHPow.hPow                   (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a                     (instHAdd.hAdd (instHAdd.hAdd (p.choose 2) 2) 1))                   p).map               Int.cast (Fin.last (instHAdd.hAdd (p.choose 2) 2)) j)             (instHMul.hMul               (instHMul.hMul                 (instHMul.hMul h.factorial.cast                   (instHPow.hPow (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg ((ZMod.instInv p).inv 2)) h))                 (instHPow.hPow (a 2).cast (instHAdd.hAdd h 1)))               (instHPow.hPow (a p).cast h))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner": "∀ (a : Nat → Int) (j : Fin 4),   Eq j.val 1 →     Eq (instHPow.hPow (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a 4) 2 (Fin.last 3) j)       (instHAdd.hAdd (instHMul.hMul 2 (a 3)) (instHMul.hMul 3 (instHPow.hPow (a 2) 2)))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two": "∀ (a : Nat → Int) (j : Fin 4),   Eq j.val 1 →     Eq ((instHPow.hPow (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a 4) 2).map Int.cast (Fin.last 3) j)       (a 2).cast",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff": "∀ (p : Nat),   Nat.Prime p →     ∀ (n : Nat),       instLENat.le 1 n →         Iff (Eq ((instHPow.hPow (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix n) p).map Nat.cast) 1)           (instLENat.le n (instHAdd.hAdd (p.choose 2) 2))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix": "∀ (p : Nat),   Nat.Prime p →     ∀ (n : Nat),       instLENat.le 3 n →         instLENat.le n (instHAdd.hAdd (p.choose 2) 2) →           Eq (orderOf ((EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix n).map Nat.cast)) p",
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two": "∀ (p : Nat),   Nat.Prime p →     ∀ (n : Nat),       instLENat.le 1 n →         instLENat.le n 2 → Eq (orderOf ((EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix n).map Nat.cast)) 1",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd": "∀ (p h : Nat),   Nat.Prime p →     Eq p (instHAdd.hAdd (instHMul.hMul 2 h) 1) →       ∀ (j : Fin (instHAdd.hAdd (instHAdd.hAdd (p.choose 2) 2) 1)),         Eq j.val 1 →           And             (Eq               ((instHPow.hPow                     (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix                       (instHAdd.hAdd (instHAdd.hAdd (p.choose 2) 2) 1))                     p).map                 Nat.cast (Fin.last (instHAdd.hAdd (p.choose 2) 2)) j)               (instHMul.hMul h.factorial.cast                 (instHPow.hPow (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg ((ZMod.instInv p).inv 2)) h)))             (Ne               ((instHPow.hPow                     (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix                       (instHAdd.hAdd (instHAdd.hAdd (p.choose 2) 2) 1))                     p).map                 Nat.cast (Fin.last (instHAdd.hAdd (p.choose 2) 2)) j)               0)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two": "∀ (j : Fin 4),   Eq j.val 1 →     Eq ((instHPow.hPow (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 4) 2).map Nat.cast (Fin.last 3) j) 1",
+      "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog": "∀ (p : Nat),   Nat.Prime p →     ∀ (n : Nat),       instLENat.le 1 n →         ∀ (U : Matrix (Fin n) (Fin n) Int),           (∀ (i j : Fin n), instLTFin.lt i j → Eq (U i j) 0) →             (∀ (i : Fin n), Eq (U i i) 1) →               ∀ (m : Nat),                 Iff (Eq ((instHPow.hPow U (instHPow.hPow p (instHAdd.hAdd m 1))).map Int.cast) 1)                   (∀ (i j : Fin n),                     EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p                       (instHMul.hMul (instHPow.hPow p.cast m)                         (EveryIntegerSubstitutionMatrixHasPThPower.matrixLog U i j)))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic": "∀ (p : Nat),   Nat.Prime p →     ∀ (a : Nat → Int),       And         (ExistsUnique fun v =>           EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries             (EveryIntegerSubstitutionMatrixHasPThPower.substSeries a) v)         (∀ (v : PowerSeries Rat),           EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries               (EveryIntegerSubstitutionMatrixHasPThPower.substSeries a) v →             And               (∀ (m : Nat),                 instLENat.le 2 m →                   instLTNat.lt m (instHAdd.hAdd (p.choose 2) 2) →                     EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p                       (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v m))               (And                 (EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p                   (instHMul.hMul p.cast                     (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (instHAdd.hAdd (p.choose 2) 2))))                 (And                   (EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p                     (instHDiv.hDiv                       (instHSub.hSub                         (instHMul.hMul p.cast                           (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (instHAdd.hAdd (p.choose 2) 2)))                         (instHPow.hPow                             (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a                               (instHAdd.hAdd (instHAdd.hAdd (p.choose 2) 2) 1))                             p (Fin.last (instHAdd.hAdd (p.choose 2) 2)) 1).cast)                       p.cast))                   (And                     (Iff                       (EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p                         (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (instHAdd.hAdd (p.choose 2) 2)))                       (Int.instDvd.dvd p.cast (instHMul.hMul (a 2) (a p))))                     (Not (Int.instDvd.dvd p.cast (instHMul.hMul (a 2) (a p))) →                       Eq                         (padicValRat p                           (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (instHAdd.hAdd (p.choose 2) 2)))                         (-1))))))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic": "∀ (p : Nat),   Nat.Prime p →     And       (ExistsUnique fun v =>         And (Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 0) v) 0)           (And (Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 1) v) 0)             (And               (Eq (PowerSeries.subst (instHSub.hSub (PowerSeries.exp Rat) 1) v) (instHMul.hMul (PowerSeries.exp Rat) v))               (Eq (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v 2) 1))))       (∀ (v : PowerSeries Rat),         Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 0) v) 0 →           Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 1) v) 0 →             Eq (PowerSeries.subst (instHSub.hSub (PowerSeries.exp Rat) 1) v) (instHMul.hMul (PowerSeries.exp Rat) v) →               Eq (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v 2) 1 →                 And (EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (instHSub.hSub (PowerSeries.exp Rat) 1) v)                   (And (Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 2) v) (1 / 2))                     (And (Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 3) v) (-1 / 12))                       (And (Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 4) v) (1 / 48))                         (And                           (IsLeast                             (Set.ofPred fun m =>                               And (instLENat.le 2 m)                                 (Int.instLTInt.lt                                   (padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v m)) 0))                             (instHAdd.hAdd (p.choose 2) 2))                           (Eq                             (padicValRat p                               (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (instHAdd.hAdd (p.choose 2) 2)))                             (-1)))))))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.column_one_decides": "∀ (p n : Nat) (b : Nat → Int),   instLENat.le 2 n →     (∀ (k : Nat), instLENat.le 2 k → instLTNat.lt k n → Int.instDvd.dvd p.cast (b k)) →       And (Eq ((EveryIntegerSubstitutionMatrixHasPThPower.substMatrix b n).map Int.cast) 1)         (∀ (i j : Fin (instHAdd.hAdd n 1)),           Eq ((EveryIntegerSubstitutionMatrixHasPThPower.substMatrix b (instHAdd.hAdd n 1)).map Int.cast i j)             (instHAdd.hAdd (1 i j) (ite (And (Eq i (Fin.last n)) (Eq j.val 1)) (b n).cast 0)))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.restricted_derivation_general": "∀ {A : Type u_1} [inst : CommRing A] (p : Nat),   Nat.Prime p →     ∀ [CharP A p] [inst_2 : Algebra (ZMod p) A] (d : Derivation Int A A) (v : A),       And         (∀ (f : A),           Eq (Nat.iterate (Derivation.instFunLike.coe (instHSMul.hSMul v d)) p f)             (instHAdd.hAdd (instHMul.hMul (instHPow.hPow v p) (Nat.iterate (Derivation.instFunLike.coe d) p f))               (instHMul.hMul (Nat.iterate (Derivation.instFunLike.coe (instHSMul.hSMul v d)) (instHSub.hSub p 1) v)                 (Derivation.instFunLike.coe d f))))         (Eq (Nat.iterate (Derivation.instFunLike.coe (instHSMul.hSMul v d)) (instHSub.hSub p 1) v)           (instHSMul.hSMul ((ZMod.instInv p).inv (instHSub.hSub p 1).factorial.cast)             (instHMul.hMul v               (Nat.iterate (Derivation.instFunLike.coe d) (instHSub.hSub p 1) (instHPow.hPow v (instHSub.hSub p 1))))))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.hurwitz_carry_all_parts": "∀ (p : Nat),   Nat.Prime p →     And       (∀ (l : List Nat),         And           (Eq (List.map (EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.basisElem p) l).prod             (instHSMul.hSMul (EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.listMultinomial l).cast               (EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.basisElem p l.sum)))           (Iff (Nat.instDvd.dvd p (EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.listMultinomial l))             (instLTNat.lt (p.digits l.sum).sum (List.map (fun i => (p.digits i).sum) l).sum)))       (And (∀ (u : EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz p), Eq (u.coeff 0) 0 → Eq (instHPow.hPow u p) 0)         (∀ (v : EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz p),           Eq (v.coeff 0) 0 →             Eq (v.coeff 1) 0 →               have H :=                 instHSMul.hSMul ((ZMod.instInv p).inv (instHSub.hSub p 1).factorial.cast)                   (instHMul.hMul v                     (Nat.iterate                       (Derivation.instFunLike.coe EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.derivative)                       (instHSub.hSub p 1) (instHPow.hPow v (instHSub.hSub p 1))));               And                 (∀ (f : EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz p),                   Eq                     (Nat.iterate                       (Derivation.instFunLike.coe                         (instHSMul.hSMul v EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.derivative))                       p f)                     (instHMul.hMul H                       (Derivation.instFunLike.coe EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.derivative f)))                 (∀ (i : Nat), instLTNat.lt i (instHAdd.hAdd (p.choose 2) 2) → Eq (H.coeff i) 0)))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.jet_divided_power_pIntegral": "∀ (p : Nat),   Nat.Prime p →     ∀ (v : Nat → Rat),       Eq (v 0) 0 →         Eq (v 1) 0 →           (∀ (i : Nat), EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (v i)) →             have d := instHAdd.hAdd (p.choose 2) 2;             have D := EveryIntegerSubstitutionMatrixHasPThPower.jetDerivationMatrix v d;             And               (∀ (k : Nat) (i j : Fin d),                 EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p                   (instHMul.hMul (Rat.instInv.inv k.factorial.cast) (instHPow.hPow D k i j)))               (∀ (i j : Fin d), EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (IsNilpotent.exp D i j))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_eq_exp_pIntegral": "∀ (p : Nat),   Nat.Prime p →     ∀ (a : Nat → Int),       have d := instHAdd.hAdd (p.choose 2) 2;       Exists fun v =>         And (Eq (v 0) 0)           (And (Eq (v 1) 0)             (And (∀ (i : Nat), instLENat.le d i → Eq (v i) 0)               (And (∀ (i : Nat), EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (v i))                 (Eq (IsNilpotent.exp (EveryIntegerSubstitutionMatrixHasPThPower.jetDerivationMatrix v d))                   ((EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a d).map                     (RingHom.instFunLike.coe (Int.castRingHom Rat)))))))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.truncatedHurwitz_ringEquiv": "∀ (p : Nat) (hp : Nat.Prime p),   Exists fun Φ =>     And       (Eq         (EquivLike.toFunLike.coe Φ           (RingHom.instFunLike.coe             (Ideal.Quotient.mk               (Ideal.span                 (Set.instInsert.insert (instHPow.hPow (MvPolynomial.X 0) p)                   (Set.instSingletonSet.singleton (instHPow.hPow (MvPolynomial.X 1) p)))))             (MvPolynomial.X 0)))         (EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.eBar ⟨1, ⋯⟩))       (And         (Eq           (EquivLike.toFunLike.coe Φ             (RingHom.instFunLike.coe               (Ideal.Quotient.mk                 (Ideal.span                   (Set.instInsert.insert (instHPow.hPow (MvPolynomial.X 0) p)                     (Set.instSingletonSet.singleton (instHPow.hPow (MvPolynomial.X 1) p)))))               (MvPolynomial.X 1)))           (EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.eBar ⟨p, ⋯⟩))         (∀ (t r : Nat) (ht : instLTNat.lt t p) (hr : instLTNat.lt r p),           Eq             (EquivLike.toFunLike.coe Φ               (RingHom.instFunLike.coe                 (Ideal.Quotient.mk                   (Ideal.span                     (Set.instInsert.insert (instHPow.hPow (MvPolynomial.X 0) p)                       (Set.instSingletonSet.singleton (instHPow.hPow (MvPolynomial.X 1) p)))))                 (instHMul.hMul                   (instHMul.hMul                     (RingHom.instFunLike.coe MvPolynomial.C                       ((ZMod.instInv p).inv (instHMul.hMul r.factorial t.factorial).cast))                     (instHPow.hPow (MvPolynomial.X 0) r))                   (instHPow.hPow (MvPolynomial.X 1) t))))             (EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.eBar ⟨instHAdd.hAdd (instHMul.hMul t p) r, ⋯⟩)))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.subst_delta_agree_mod_weight": "∀ (p : Nat),   Nat.Prime p →     ∀ (a : Nat → Int),       have M := (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (instHMul.hMul p p)).map Int.cast;       have δMat := instHSub.hSub M 1;       have EMat := EveryIntegerSubstitutionMatrixHasPThPower.hurwitzLeading p (instHMul.hMul p p) (a 2).cast (a p).cast;       have δ := δMat.mulVecLin.toAddMonoidHom;       have E := EMat.mulVecLin.toAddMonoidHom;       And         (∀ (w : Nat) (u : Fin (instHMul.hMul p p) → ZMod p),           SetLike.instMembership.mem (EveryIntegerSubstitutionMatrixHasPThPower.weightFiltration p w) u →             SetLike.instMembership.mem               (EveryIntegerSubstitutionMatrixHasPThPower.weightFiltration p (instHAdd.hAdd w 2))               (instHSub.hSub (AddMonoidHom.instFunLike.coe δ u) (AddMonoidHom.instFunLike.coe E u)))         (∀ (w k : Nat) (u : Fin (instHMul.hMul p p) → ZMod p),           SetLike.instMembership.mem (EveryIntegerSubstitutionMatrixHasPThPower.weightFiltration p w) u →             SetLike.instMembership.mem               (EveryIntegerSubstitutionMatrixHasPThPower.weightFiltration p (instHAdd.hAdd (instHAdd.hAdd w k) 1))               (instHSub.hSub (Nat.iterate (AddMonoidHom.instFunLike.coe δ) k u)                 (Nat.iterate (AddMonoidHom.instFunLike.coe E) k u)))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.exp_log_unitriangular_criterion": "∀ (p n m : Nat),   Nat.Prime p →     instLENat.le 1 n →       ∀ (U : Matrix (Fin n) (Fin n) Int),         (∀ (i : Fin n), Eq (U i i) 1) →           (∀ (i j : Fin n), instLTNat.lt i.val j.val → Eq (U i j) 0) →             Iff (Eq ((instHPow.hPow U (instHPow.hPow p (instHAdd.hAdd m 1))).map Int.cast) 1)               (∀ (i j : Fin n),                 EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p                   (instHMul.hMul (instHPow.hPow p.cast m)                     (EveryIntegerSubstitutionMatrixHasPThPower.matLog                       (U.map (RingHom.instFunLike.coe (Int.castRingHom Rat))) i j)))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_padic_criterion": "∀ (p : Nat),   Nat.Prime p →     ∀ (a : Nat → Int),       let d := instHAdd.hAdd (p.choose 2) 2;       And         (∀ (m : Nat),           instLENat.le 2 m →             instLTNat.lt m d →               EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p                 (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff a m))         (And           (And             (EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p               (instHMul.hMul p.cast (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff a d)))             (Eq               (EveryIntegerSubstitutionMatrixHasPThPower.pMod p                 (instHMul.hMul p.cast (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff a d)))               ((instHPow.hPow (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (instHAdd.hAdd d 1)) p).map                 Int.cast (Fin.last d) ⟨1, ⋯⟩)))           (And             (Iff               (EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p                 (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff a d))               (Int.instDvd.dvd p.cast (instHMul.hMul (a 2) (a p))))             (Not (Int.instDvd.dvd p.cast (instHMul.hMul (a 2) (a p))) →               Eq (padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff a d)) (-1))))",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterlog_unique_and_first_pole": "And   (And     (Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 0) EveryIntegerSubstitutionMatrixHasPThPower.stirlingIterLog) 0)     (And       (Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 1) EveryIntegerSubstitutionMatrixHasPThPower.stirlingIterLog) 0)       (And         (Eq           (instHMul.hMul 2             (LinearMap.instFunLike.coe (PowerSeries.coeff 2) EveryIntegerSubstitutionMatrixHasPThPower.stirlingIterLog))           1)         (Eq           (PowerSeries.subst EveryIntegerSubstitutionMatrixHasPThPower.expMinusOneQ             EveryIntegerSubstitutionMatrixHasPThPower.stirlingIterLog)           (instHMul.hMul EveryIntegerSubstitutionMatrixHasPThPower.expQ             EveryIntegerSubstitutionMatrixHasPThPower.stirlingIterLog)))))   (And     (∀ (w : PowerSeries Rat),       Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 0) w) 0 →         Eq (LinearMap.instFunLike.coe (PowerSeries.coeff 1) w) 0 →           Eq (instHMul.hMul 2 (LinearMap.instFunLike.coe (PowerSeries.coeff 2) w)) 1 →             Eq (PowerSeries.subst EveryIntegerSubstitutionMatrixHasPThPower.expMinusOneQ w)                 (instHMul.hMul EveryIntegerSubstitutionMatrixHasPThPower.expQ w) →               Eq w EveryIntegerSubstitutionMatrixHasPThPower.stirlingIterLog)     (And       (And (Eq (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff (fun x => 1) 2) 1)         (And (Eq (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff (fun x => 1) 3) (Rat.instNeg.neg (1 / 2)))           (Eq (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff (fun x => 1) 4) (1 / 2))))       (∀ (p : Nat),         Nat.Prime p →           And             (∀ (m : Nat),               instLENat.le 2 m →                 instLTNat.lt m (instHAdd.hAdd (p.choose 2) 2) →                   And                     (EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p                       (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff (fun x => 1) m))                     (Or (Eq (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff (fun x => 1) m) 0)                       (Int.instLEInt.le 0                         (padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff (fun x => 1) m)))))             (Eq               (padicValRat p                 (EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff (fun x => 1) (instHAdd.hAdd (p.choose 2) 2)))               (-1)))))"
+    },
+    "trusted_definition_surface": [
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.basisElem (EveryIntegerSubstitutionMatrixHasPThPower.HardeningCarry)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.coeff (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.constants (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.constants._proof_1 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.constants._proof_5 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.constants._proof_6 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.constants._proof_7 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.derivative (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.derivative._proof_3 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.derivative._proof_4 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.derivative._proof_5 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.derivative._proof_6 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instAdd (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instAlgebraZMod (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instCommRing (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instCommRing._proof_1 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instCommRing._proof_2 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instCommRing._proof_3 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instCommRing._proof_4 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instCommRing._proof_5 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instCommRing._proof_6 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instCommRing._proof_7 (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instMul (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instNeg (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instOne (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.instZero (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.listMultinomial (EveryIntegerSubstitutionMatrixHasPThPower.HardeningCarry)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.listMultinomial._f (EveryIntegerSubstitutionMatrixHasPThPower.HardeningCarry)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.listMultinomial.match_1 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningCarry)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.mk (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.scalar (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.shift (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (EveryIntegerSubstitutionMatrixHasPThPower.JuliaSeries)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral (EveryIntegerSubstitutionMatrixHasPThPower.PIntegral)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.coeff (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.eBar (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.eBar_monomial._proof_1 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.eBar_prime_pow._proof_1 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.instAdd (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.instMul (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.lift (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.mk (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.proj (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncPoly2 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.TruncPoly2._proof_1 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff (EveryIntegerSubstitutionMatrixHasPThPower.JuliaSeries)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.expMinusOneQ (EveryIntegerSubstitutionMatrixHasPThPower.HardeningJuliaIterlog)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.expQ (EveryIntegerSubstitutionMatrixHasPThPower.HardeningJuliaIterlog)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzLeading (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzLinear)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzMul (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzCarry)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzWeight (EveryIntegerSubstitutionMatrixHasPThPower.HurwitzWeight)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.jetDerivationMatrix (EveryIntegerSubstitutionMatrixHasPThPower.JetDerivation)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff (EveryIntegerSubstitutionMatrixHasPThPower.HardeningJuliaIterlog)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff._proof_2 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningJuliaIterlog)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaCoeff._proof_4 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningJuliaIterlog)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_padic_criterion._proof_2 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningJuliaIterlog)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.matLog (EveryIntegerSubstitutionMatrixHasPThPower.HardeningExpLog)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog (EveryIntegerSubstitutionMatrixHasPThPower.MatrixLog)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.pMod (EveryIntegerSubstitutionMatrixHasPThPower.HardeningIntegralJet)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.partialBell (EveryIntegerSubstitutionMatrixHasPThPower.Bell)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.partialBell._f (EveryIntegerSubstitutionMatrixHasPThPower.Bell)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.partialBell.match_1 (EveryIntegerSubstitutionMatrixHasPThPower.Bell)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingIterLog (EveryIntegerSubstitutionMatrixHasPThPower.HardeningJuliaIterlog)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix (EveryIntegerSubstitutionMatrixHasPThPower.StirlingSmall)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substCoeff (EveryIntegerSubstitutionMatrixHasPThPower.Bell)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (EveryIntegerSubstitutionMatrixHasPThPower.Bell)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substSeries (EveryIntegerSubstitutionMatrixHasPThPower.JuliaSeries)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.truncatedHurwitz_ringEquiv._proof_1 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldAction (EveryIntegerSubstitutionMatrixHasPThPower.JuliaSeries)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow (EveryIntegerSubstitutionMatrixHasPThPower.JuliaSeries)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.weightFiltration (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.weightFiltration._proof_1 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.weightFiltration._proof_2 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.weightFiltration._proof_3 (EveryIntegerSubstitutionMatrixHasPThPower.HardeningTruncatedModel)"
+    ],
+    "custom_definition_count": 76,
+    "spec_comparator_checked": 27,
+    "spec_mismatches": [],
+    "stderr_tail": ""
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ), (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2) ^ p).map Int.cast = 1",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ) (i j : Fin (p.choose 2 + 2 + 1)), ¬(i = Fin.last (p.choose 2 + 2) ∧ ↑j = 1) → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p).map Int.cast i j = 1 i j",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ), (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p).map Int.cast = 1 ↔ ↑p ∣ a 2 * a p",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd": "∀ (p h : ℕ), Nat.Prime p → p = 2 * h + 1 → ∀ (a : ℕ → ℤ) (j : Fin (p.choose 2 + 2 + 1)), ↑j = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p).map Int.cast (Fin.last (p.choose 2 + 2)) j = ↑h.factorial * (-2⁻¹) ^ h * ↑(a 2) ^ (h + 1) * ↑(a p) ^ h",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner": "∀ (a : ℕ → ℤ) (j : Fin 4), ↑j = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a 4 ^ 2) (Fin.last 3) j = 2 * a 3 + 3 * a 2 ^ 2",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two": "∀ (a : ℕ → ℤ) (j : Fin 4), ↑j = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a 4 ^ 2).map Int.cast (Fin.last 3) j = ↑(a 2)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff": "∀ (p : ℕ), Nat.Prime p → ∀ (n : ℕ), 1 ≤ n → ((EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix n ^ p).map Nat.cast = 1 ↔ n ≤ p.choose 2 + 2)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix": "∀ (p : ℕ), Nat.Prime p → ∀ (n : ℕ), 3 ≤ n → n ≤ p.choose 2 + 2 → orderOf ((EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix n).map Nat.cast) = p",
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two": "∀ (p : ℕ), Nat.Prime p → ∀ (n : ℕ), 1 ≤ n → n ≤ 2 → orderOf ((EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix n).map Nat.cast) = 1",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd": "∀ (p h : ℕ), Nat.Prime p → p = 2 * h + 1 → ∀ (j : Fin (p.choose 2 + 2 + 1)), ↑j = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix (p.choose 2 + 2 + 1) ^ p).map Nat.cast (Fin.last (p.choose 2 + 2)) j = ↑h.factorial * (-2⁻¹) ^ h ∧ (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix (p.choose 2 + 2 + 1) ^ p).map Nat.cast (Fin.last (p.choose 2 + 2)) j ≠ 0",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two": "∀ (j : Fin 4), ↑j = 1 → (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 4 ^ 2).map Nat.cast (Fin.last 3) j = 1",
+      "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog": "∀ (p : ℕ), Nat.Prime p → ∀ (n : ℕ), 1 ≤ n → ∀ (U : Matrix (Fin n) (Fin n) ℤ), (∀ (i j : Fin n), i < j → U i j = 0) → (∀ (i : Fin n), U i i = 1) → ∀ (m : ℕ), (U ^ p ^ (m + 1)).map Int.cast = 1 ↔ ∀ (i j : Fin n), EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (↑p ^ m * EveryIntegerSubstitutionMatrixHasPThPower.matrixLog U i j)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic": "∀ (p : ℕ), Nat.Prime p → ∀ (a : ℕ → ℤ), (∃! v : PowerSeries ℚ, EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (EveryIntegerSubstitutionMatrixHasPThPower.substSeries a) v) ∧ ∀ (v : PowerSeries ℚ), EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (EveryIntegerSubstitutionMatrixHasPThPower.substSeries a) v → (∀ (m : ℕ), 2 ≤ m → m < p.choose 2 + 2 → EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v m)) ∧ EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (↑p * EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) ∧ EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p ((↑p * EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2) - ↑((EveryIntegerSubstitutionMatrixHasPThPower.substMatrix a (p.choose 2 + 2 + 1) ^ p) (Fin.last (p.choose 2 + 2)) 1)) / ↑p) ∧ (EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) ↔ ↑p ∣ a 2 * a p) ∧ (¬↑p ∣ a 2 * a p → padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) = -1)",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic": "∀ (p : ℕ), Nat.Prime p → (∃! v : PowerSeries ℚ, (PowerSeries.coeff 0) v = 0 ∧ (PowerSeries.coeff 1) v = 0 ∧ PowerSeries.subst (PowerSeries.exp ℚ - 1) v = PowerSeries.exp ℚ * v ∧ EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v 2 = 1) ∧ ∀ (v : PowerSeries ℚ), (PowerSeries.coeff 0) v = 0 → (PowerSeries.coeff 1) v = 0 → PowerSeries.subst (PowerSeries.exp ℚ - 1) v = PowerSeries.exp ℚ * v → EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v 2 = 1 → EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (PowerSeries.exp ℚ - 1) v ∧ (PowerSeries.coeff 2) v = 1 / 2 ∧ (PowerSeries.coeff 3) v = -1 / 12 ∧ (PowerSeries.coeff 4) v = 1 / 48 ∧ IsLeast {m : ℕ | 2 ≤ m ∧ padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v m) < 0} (p.choose 2 + 2) ∧ padicValRat p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2)) = -1"
+    },
+    "statement_sha256": {
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one": "3b0cfdf94d04140c3b7ce1581cbdd1981d24b1411cd963f5cb230b202ca9f907",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner": "437b64195c1b2c4634962a65d618b5020851bc2ff3380a213e0d7d6680285df5",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff": "17e71269d05827be7f13de6331c5cfbf140553400bc38817d02831374130e0ff",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd": "c3df6523722035b8aa526dfeea15ea89228aca061c328ccb5ea4943c69f321dc",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner": "f8b73db0c11d57728dd01c84b796391af5ca940945cd648f060351ab9fc7de63",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two": "4a77963d783ab323d665e9714a08e213f0ce6ddbf67b1db4b0085f2ce0f36746",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff": "b4c7b3448035f310a97771e20a4beccfd59e62d8d7cfffc2217fc67ebe4f1d5b",
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix": "1be8f3dcbaeef8f642725506ed8106cd6f595b6e7057c0352b430b2341e49d64",
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two": "f04d0aebf09896a4e9a03495d7e707bfd59a974de2ffe0b015b3e45d031fd99f",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd": "432eb203ad0700a9d313da8accbcbeea89b021fd7115c02cf7df7477fd8900d6",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two": "322e5b0e6faf0a3f0ffcad8e6714b940b1b8410942e4371384e4bc8935689aeb",
+      "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog": "9430217db8529cbc3e953344047c83f1744a8a56373a4920562e921e2f8bfc4b",
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic": "f3f6e4c800c08f4caae17f5dbbe96a2108fc3adc5147e84205da69b21270e21c",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic": "b5e4fe665f490497129d876a5b704620d3fd1229160fddcc977352dd91fd6e79"
+    },
+    "binders": {
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one": 3,
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner": 6,
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff": 3,
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd": 7,
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner": 3,
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two": 3,
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff": 4,
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix": 5,
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two": 5,
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd": 6,
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two": 2,
+      "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog": 8,
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic": 3,
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic": 2
+    },
+    "nonvacuity": {
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one": "∃ (p : ℕ) (_ : Nat.Prime p) (a : ℕ → ℤ), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner": "∃ (p : ℕ) (_ : Nat.Prime p) (a : ℕ → ℤ) (i : Fin (p.choose 2 + 2 + 1)) (j : Fin (p.choose 2 + 2 + 1)) (_ : ¬(i = Fin.last (p.choose 2 + 2) ∧ ↑j = 1)), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff": "∃ (p : ℕ) (_ : Nat.Prime p) (a : ℕ → ℤ), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd": "∃ (p : ℕ) (h : ℕ) (_ : Nat.Prime p) (_ : p = 2 * h + 1) (a : ℕ → ℤ) (j : Fin (p.choose 2 + 2 + 1)) (_ : ↑j = 1), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner": "∃ (a : ℕ → ℤ) (j : Fin 4) (_ : ↑j = 1), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two": "∃ (a : ℕ → ℤ) (j : Fin 4) (_ : ↑j = 1), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff": "∃ (p : ℕ) (_ : Nat.Prime p) (n : ℕ) (_ : 1 ≤ n), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix": "∃ (p : ℕ) (_ : Nat.Prime p) (n : ℕ) (_ : 3 ≤ n) (_ : n ≤ p.choose 2 + 2), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two": "∃ (p : ℕ) (_ : Nat.Prime p) (n : ℕ) (_ : 1 ≤ n) (_ : n ≤ 2), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd": "∃ (p : ℕ) (h : ℕ) (_ : Nat.Prime p) (_ : p = 2 * h + 1) (j : Fin (p.choose 2 + 2 + 1)) (_ : ↑j = 1), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two": "∃ (j : Fin 4) (_ : ↑j = 1), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog": "∃ (p : ℕ) (_ : Nat.Prime p) (n : ℕ) (_ : 1 ≤ n) (U : Matrix (Fin n) (Fin n) ℤ) (_ : ∀ (i j : Fin n), i < j → U i j = 0) (_ : ∀ (i : Fin n), U i i = 1) (m : ℕ), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic": "∃ (p : ℕ) (_ : Nat.Prime p) (a : ℕ → ℤ), True",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic": "∃ (p : ℕ) (_ : Nat.Prime p), True"
+    },
+    "witnesses": {
+      "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.juliaSeries_coeff_padic_nonvacuous",
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_pow_prime_eq_one_nonvacuous",
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_eq_one_iff_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_of_le_two_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_four_sq_corner_mod_two_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_pow_prime_eq_one_iff_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_succ_pow_prime_corner_odd_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirling_iterativeLog_padic_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_mod_two_nonvacuous",
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_mod_two_nonvacuous",
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.juliaSeries_coeff_padic_nonvacuous",
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_pow_prime_eq_one_nonvacuous",
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_eq_one_iff_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_corner_odd_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.juliaSeries_coeff_padic_nonvacuous",
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_pow_prime_eq_one_nonvacuous",
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_eq_one_iff_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_off_corner_nonvacuous"
+      ],
+      "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog": [
+        "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.unitriangular_pow_eq_one_iff_matrixLog_nonvacuous"
+      ]
+    },
+    "surface": [
+      "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix",
+      "EveryIntegerSubstitutionMatrixHasPThPower.partialBell",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substCoeff",
+      "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix",
+      "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog",
+      "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral",
+      "EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff",
+      "EveryIntegerSubstitutionMatrixHasPThPower.substSeries",
+      "EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries",
+      "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow",
+      "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldAction"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ZMod"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ZMod"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.substSeries",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.dividedCoeff_X_sq_ne_mutant",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff (PowerSeries.X ^ 2) 2 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_four_sq_corner_mod_two_example",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 4 ^ 2).map Nat.cast 3 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_six_cube_corner_mod_three",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (x : ℕ) => 1) 6 ^ 3).map Int.cast 5 1 = ↑(Nat.factorial 1) * (-2⁻¹) ^ 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_four_sq_corner_mod_two_nonvacuous",
+        "statement": "∃ (j : Fin 4) (_ : ↑j = 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_corner_odd_nonvacuous",
+        "statement": "∃ (p : ℕ) (h : ℕ) (_ : Nat.Prime p) (_ : p = 2 * h + 1) (x : ℕ → ℤ) (j : Fin (p.choose 2 + 2 + 1)) (_ : ↑j = 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_five_entry",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 5 4 2 = 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_entry",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (m : ℕ) => ↑m + 10) 4 3 2 = 3 * 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.partialBell"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_four_two",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell (fun (m : ℕ) => ↑m + 10) 4 2 = 4 * 13 + 3 * 12 ^ 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substCoeff"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substCoeff_one_ne_mutant",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.substCoeff (fun (x : ℕ) => 7) 1 ≠ 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries",
+          "EveryIntegerSubstitutionMatrixHasPThPower.substSeries",
+          "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral",
+          "EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.juliaSeries_top_integral_mutant",
+        "statement": "¬∀ (a : ℕ → ℤ) (v : PowerSeries ℚ), EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries (EveryIntegerSubstitutionMatrixHasPThPower.substSeries a) v → EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral 2 (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (Nat.choose 2 2 + 2))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral",
+          "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.unitriangular_two_log_example",
+        "statement": "(!![1, 0; 2, 1] ^ 2 ^ (0 + 1)).map Int.cast = 1 ∧ ∀ (i j : Fin 2), EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral 2 (2 ^ 0 * EveryIntegerSubstitutionMatrixHasPThPower.matrixLog !![1, 0; 2, 1] i j)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_eq_one_iff_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (x : ℕ → ℤ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substSeries"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substSeries_coeff_two_ne_mutant",
+        "statement": "(PowerSeries.coeff 2) (EveryIntegerSubstitutionMatrixHasPThPower.substSeries fun (m : ℕ) => ↑m + 10) ≠ 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix",
+          "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_one_eq_stirlingMatrix_six",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (x : ℕ) => 1) 6 = (EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 6).map Nat.cast"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_six_cube_mod_three_ne_one",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (x : ℕ) => 1) 6 ^ 3).map Int.cast ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral",
+          "EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirling_top_not_integral",
+        "statement": "∀ (p : ℕ), Nat.Prime p → ∀ (v : PowerSeries ℚ), (PowerSeries.coeff 0) v = 0 → (PowerSeries.coeff 1) v = 0 → PowerSeries.subst (PowerSeries.exp ℚ - 1) v = PowerSeries.exp ℚ * v → EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v 2 = 1 → ¬EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral p (EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff v (p.choose 2 + 2))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.partialBell"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_stirling_four_two_ne_mutant",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell (fun (x : ℕ) => 1) 4 2 ≠ 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirling_iterativeLog_padic_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_six_cube_mod_three_id",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (m : ℕ) => ↑m) 6 ^ 3).map Int.cast = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_pow_prime_eq_one_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (x : ℕ → ℤ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.isJuliaSeries_X_X_ne_mutant",
+        "statement": "¬EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries PowerSeries.X PowerSeries.X"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_twelve_pow_five_mod_five",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 12 ^ 5).map Nat.cast = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_twelve_pow_five_mod_five",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (m : ℕ) => ↑m + 10) 12 ^ 5).map Int.cast = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.matrixLog_three_corner",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog !![1, 0, 0; 2, 1, 0; 0, 2, 1] 2 0 = -2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldAction"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.vectorFieldAction_X_example",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldAction (PowerSeries.X ^ 2) PowerSeries.X = PowerSeries.X ^ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_mod_two_ne_one",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (x : ℕ) => 1) 4 ^ 2).map Int.cast ≠ 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substCoeff"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substCoeff_one",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.substCoeff (fun (x : ℕ) => 7) 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_mod_two_id",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (m : ℕ) => ↑m) 4 ^ 2).map Int.cast = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.partialBell"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_stirling_four_two",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell (fun (x : ℕ) => 1) 4 2 = 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldAction"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.vectorFieldAction_zero_ne_mutant",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldAction 0 PowerSeries.X ≠ PowerSeries.X"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.partialBell"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_four_two_ne_mutant",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell (fun (m : ℕ) => ↑m + 10) 4 2 ≠ 4 * 13 + 12 ^ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_succ_pow_prime_corner_odd_nonvacuous",
+        "statement": "∃ (p : ℕ) (h : ℕ) (_ : Nat.Prime p) (_ : p = 2 * h + 1) (j : Fin (p.choose 2 + 2 + 1)) (_ : ↑j = 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (n : ℕ) (_ : 3 ≤ n) (_ : n ≤ p.choose 2 + 2), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_nonvacuous",
+        "statement": "∃ (x : ℕ → ℤ) (j : Fin 4) (_ : ↑j = 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_three_sq_mod_two",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (x : ℕ) => 1) 3 ^ 2).map Int.cast = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_of_le_two_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (n : ℕ) (_ : 1 ≤ n) (_ : n ≤ 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog.eq_1",
+        "statement": "∀ {n : ℕ} (U : Matrix (Fin n) (Fin n) ℤ), EveryIntegerSubstitutionMatrixHasPThPower.matrixLog U = ∑ k ∈ Finset.Ico 1 n, ((-1) ^ (k + 1) / ↑k) • (U.map Int.cast - 1) ^ k"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substSeries"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substSeries_coeff_one_example",
+        "statement": "(PowerSeries.coeff 1) (EveryIntegerSubstitutionMatrixHasPThPower.substSeries fun (x : ℕ) => 7) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.partialBell"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_five_three",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell (fun (m : ℕ) => ↑m + 10) 5 3 = 10 * 13 + 15 * 12 ^ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral",
+          "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.unitriangular_exponent_mutant",
+        "statement": "¬((!![1, 0; 1, 1] ^ 3 ^ 0).map Int.cast = 1 ↔ ∀ (i j : Fin 2), EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral 3 (3 ^ 0 * EveryIntegerSubstitutionMatrixHasPThPower.matrixLog !![1, 0; 1, 1] i j))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.juliaSeries_coeff_padic_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (x : ℕ → ℤ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.partialBell"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_five_two",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell (fun (m : ℕ) => ↑m + 10) 5 2 = 5 * 14 + 10 * 12 * 13"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_five_cube_mod_three",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (m : ℕ) => ↑m + 10) 5 ^ 3).map Int.cast = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.unitriangular_pow_eq_one_iff_matrixLog_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (n : ℕ) (_ : 1 ≤ n) (U : Matrix (Fin n) (Fin n) ℤ) (_ : ∀ (i j : Fin n), i < j → U i j = 0) (_ : ∀ (i : Fin n), U i i = 1) (x : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.partialBell"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_stirling_five_three",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell (fun (x : ℕ) => 1) 5 3 = 25"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substCoeff"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substCoeff_two",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.substCoeff (fun (m : ℕ) => ↑m + 10) 2 = 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.vectorFieldFlow_zero_example",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow 0 = PowerSeries.X"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.isPIntegral_two_one_third",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral 2 (1 / 3)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_pow_prime_eq_one_iff_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (n : ℕ) (_ : 1 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_thirteen_pow_five_mod_five_ne_one",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 13 ^ 5).map Nat.cast ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_example",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.substMatrix (fun (m : ℕ) => ↑m + 10) 4 ^ 2) 3 1 = 2 * 13 + 3 * 12 ^ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_six_cube_mod_three_ne_one",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 6 ^ 3).map Nat.cast ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.matrixLog_two_example_ne_mutant",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog !![1, 0; 1, 1] ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.matrixLog_two_example",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog !![1, 0; 1, 1] = !![0, 0; 1, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_three_mod_three_ne_one",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 3).map Nat.cast ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_mod_two_nonvacuous",
+        "statement": "∃ (x : ℕ → ℤ) (j : Fin 4) (_ : ↑j = 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.isJuliaSeries_X_zero",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries PowerSeries.X 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_off_corner_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (x : ℕ → ℤ) (i : Fin (p.choose 2 + 2 + 1)) (j : Fin (p.choose 2 + 2 + 1)) (_ : ¬(i = Fin.last (p.choose 2 + 2) ∧ ↑j = 1)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.substSeries"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substSeries_coeff_two_example",
+        "statement": "(PowerSeries.coeff 2) (EveryIntegerSubstitutionMatrixHasPThPower.substSeries fun (m : ℕ) => ↑m + 10) = 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_two_mod_three_eq_one",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 2).map Nat.cast = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.vectorFieldFlow_sq_ne_mutant",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow (PowerSeries.X ^ 2) ≠ PowerSeries.X"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_five_cube_mod_three",
+        "statement": "(EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 5 ^ 3).map Nat.cast = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.isPIntegral_two_half_ne_mutant",
+        "statement": "¬EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral 2 (1 / 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.partialBell"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_stirling_row_six_sum",
+        "statement": "∑ j ∈ Finset.range 7, EveryIntegerSubstitutionMatrixHasPThPower.partialBell (fun (x : ℕ) => 1) 6 j = 203"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_five_entry_ne_mutant",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix 5 4 2 ≠ 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff"
+        ],
+        "name": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.dividedCoeff_X_sq",
+        "statement": "EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff (PowerSeries.X ^ 2) 2 = 2"
+      }
+    ],
+    "bridges": [],
+    "packet_sha256": "2fddef945c5ba01c092247393b76ee46fa7a09710bc101030abdf24a4d369d5a"
+  },
+  "target": "EveryIntegerSubstitutionMatrixHasPThPower",
+  "spec_file": "Challenge.lean",
+  "blind_spec_file": null,
+  "sanity_file": "EveryIntegerSubstitutionMatrixHasPThPower/Sanity.lean",
+  "source_doc": "/work/in/pod/lean/sources/claims.md",
+  "source_files": 47,
+  "sources_sha256": "4a8037068b37b5180fd851e558e7708b525b872ca2ccd177eded01ee877ba3e2",
+  "per_file_sha256": {
+    "EveryIntegerSubstitutionMatrixHasPThPower.lean": "44660cf2354a0d807d617c0b2186abe718bcd36ba8e5dc6300159c9038bd2a2b",
+    "EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean": "a66108c92469eb08812c2c66786bef12d204849d6699964f118b2442c260f1f8",
+    "EveryIntegerSubstitutionMatrixHasPThPower/Bell.lean": "25a44b0ddb053250c22ca655b3b9d33a85d36d53a86039a5589f66bd11dcde10",
+    "EveryIntegerSubstitutionMatrixHasPThPower/BellBoundary.lean": "c0495b008d27a8915f30a03847b77cd365c52dbf2e5c2448073bc1dd61d74bb4",
+    "EveryIntegerSubstitutionMatrixHasPThPower/BellComposition.lean": "708938b33feedaccb29ff56c91b52b7e7724d7d53efacdaef53e3f98ad4772b2",
+    "EveryIntegerSubstitutionMatrixHasPThPower/BellSeries.lean": "60c4bde23eb8849d1dbae41facb4642185686f42141bf37fc80b8057305d99c3",
+    "EveryIntegerSubstitutionMatrixHasPThPower/ColumnCriterion.lean": "16086d5e7c421b085b3b219f4e133e892f4ce04817b40820bb5232fa89149baa",
+    "EveryIntegerSubstitutionMatrixHasPThPower/DigitRange.lean": "fc75467908f9ce0bcbe839eef811f4cc197023c929a405d28e96ea4966f2b36f",
+    "EveryIntegerSubstitutionMatrixHasPThPower/Hardening.lean": "21032c670d7c9f75bf89b395c787b81b8b2de779017e08f3b34b36f63b0a9a52",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningCarry.lean": "13b1e9d817e7b1be77edca5b04e65858ebacb74b693997d03de6d545f1c7bb62",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningCharP.lean": "bbe047392dfd3740f75c481c9cc2681a108444f8ed6b010ad695e5b50c386cbb",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningColumn.lean": "2c3cbb3018933c475528bb1c2ddabf932a2c3a117cac786b3a7759a4812392e4",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningExpLog.lean": "faf99c1608f6bef006059a254ab57ad0e35476141b284c4e977d08b242539572",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningIntegralJet.lean": "7b5e1ac10e2ee7bba87a4539412f112fdc6d83f9b6f7c8186926a9ffa73e5d6d",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningJuliaIterlog.lean": "7d63148b748578b3f712c6bf0357c36e57c112aff5240ba91d1d9a79fb9c768a",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningSanity.lean": "9297e6225be2e4f651bed468d237dfe7881a50c9018eb82c1d4fbf75ba79201b",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningTruncatedModel.lean": "eca516d3e79ad6e436ea546febd0f51b707039f64d9c0f5d57b16c613e645a66",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCarry.lean": "a8b17d3e9dc083fda30cb0044d7cf2a302528f0eb5d85f581a35eedf8579e378",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCorner.lean": "1d43432a38f4e8fa52420b88367d39393a05b9bda0a7c9e1ea36f7d0e388e517",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzDerivation.lean": "cdd36752723820ac4ffbfa14a3058486f332c8a9c001710cec51d7a6c246a619",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzLinear.lean": "722fd0aca73e3c14f4fb6086f066cb38fcedab3096d8b62daab63c7a008fa3b9",
+    "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzWeight.lean": "3086078cd562ff9412ea7ef5d2ad66c9ecf3ef71d8b6413af62d7fa99f4c23fa",
+    "EveryIntegerSubstitutionMatrixHasPThPower/IntegralJetPower.lean": "08aa4f7556828d1cb65015978ab4fc416eb55c6d4f5bd1555e552e08c0b4d355",
+    "EveryIntegerSubstitutionMatrixHasPThPower/JetDerivation.lean": "b9d6098707b95f61a5758bce6a7c547513dca79055c4ed954864eb6a3febabf0",
+    "EveryIntegerSubstitutionMatrixHasPThPower/JetExponential.lean": "d8a52d7616bcc6f262fa4ce45867fff979169068e11f0cd7e77443ad246f56ba",
+    "EveryIntegerSubstitutionMatrixHasPThPower/JetFlow.lean": "da84d82d4bdbad966e045db06f91522836f7e834381eb19d375d4d860920dd9a",
+    "EveryIntegerSubstitutionMatrixHasPThPower/JetInterpolation.lean": "4b262bc6b9e9b7f3f35c6867bb120bbfb409e813c35e975e2912f96e5dd22b57",
+    "EveryIntegerSubstitutionMatrixHasPThPower/JetLift.lean": "3bc19e288168697454e2d9081c29308ae01672afbde32711f618bc51175d2771",
+    "EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean": "c084f213a7a1edcd511215fc7b836ad5e1704c5af3f2e394e3aff5ef105ddd52",
+    "EveryIntegerSubstitutionMatrixHasPThPower/JuliaSeries.lean": "7a692ec75e5ab25612e61a82cc1250ed908f455c847de53918c362ca7707c57d",
+    "EveryIntegerSubstitutionMatrixHasPThPower/LinearRange.lean": "8dbc640c98e4ddda6fdbe8a4e00dd0c2ca96b1735f38e91864fbaae5396fc5ca",
+    "EveryIntegerSubstitutionMatrixHasPThPower/MatrixLog.lean": "3bb8da7f428f2777d45b82209e9bed3a8c3117fc2030b678cb961e61653e9c6e",
+    "EveryIntegerSubstitutionMatrixHasPThPower/NilpotentLog.lean": "78be20107ac927e9065e3800dfb742c7a5054ddb80501307a07f0725bdbff30f",
+    "EveryIntegerSubstitutionMatrixHasPThPower/PIntegral.lean": "a235615ea6c4a8bbd25b385893232f07ed1a512adaf3e882971fad1d8e960efd",
+    "EveryIntegerSubstitutionMatrixHasPThPower/PrimeFive.lean": "c097b51bed41ec7daed7de0f8cbd6c82c3da0eabcab05bd1d36a0189076451e5",
+    "EveryIntegerSubstitutionMatrixHasPThPower/PrimeThree.lean": "387b7319625adfa3b7235dc813a98209998caf7cc01f6f1f39641d49f21fffff",
+    "EveryIntegerSubstitutionMatrixHasPThPower/PrimeTwo.lean": "5f070c27c0f59a65cb3df63d3eb868301da78c4d7c49accfefb077a0ea9b2c64",
+    "EveryIntegerSubstitutionMatrixHasPThPower/QuadraticDerivation.lean": "1825f34798a6254caf0d5efa07392ae5df9c90fd81a29cab41d0816833a345c9",
+    "EveryIntegerSubstitutionMatrixHasPThPower/RestrictedCoefficient.lean": "2a6a4a8dcd19b74121858768aac7411906e5a8b33c7d2f84c5851aa9a63d9ede",
+    "EveryIntegerSubstitutionMatrixHasPThPower/RestrictedDerivation.lean": "ab7f19f6e2ec076de82b3188f719fa33e5c766c2eee1c271e54faf59e8a99e57",
+    "EveryIntegerSubstitutionMatrixHasPThPower/Sanity.lean": "b94d167c874b8f21047f5a2eecaf14b5f31e96a2b314e0854c98e3c9a59a0b0d",
+    "EveryIntegerSubstitutionMatrixHasPThPower/StirlingBell.lean": "dafcd4610785ee3ac00e592ae6adcbfac94edafc8673428b93443757793be97c",
+    "EveryIntegerSubstitutionMatrixHasPThPower/StirlingCutoff.lean": "54f77773de08fcb2de636e6177c8c36521568cdd8052ecb56be548a91dce9298",
+    "EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean": "a2b24ace8aceaa084ef5192e222e1927ec17ee06246fd16e1044350d84ed4340",
+    "EveryIntegerSubstitutionMatrixHasPThPower/StirlingOrder.lean": "f6189f8d0a554d7424fcd6d6c4e27c9dc8406501bbe03cfe85b7a034b2219459",
+    "EveryIntegerSubstitutionMatrixHasPThPower/StirlingSmall.lean": "61fa237b7712bf43ac60fd5370b381752c1618846c2c5e45ac921729b97f3956",
+    "EveryIntegerSubstitutionMatrixHasPThPower/Verify.lean": "69aeba452128618dd8e49892d16c9973ba3659a6491c2bb88649767548d02176"
+  },
+  "per_file_code_signatures": {
+    "EveryIntegerSubstitutionMatrixHasPThPower.lean": {
+      "code_sha256": "79ae4b674b70e0396bf2ce4c6f346c7228c08f1538c3fc81d899439fb49453b2",
+      "code_lines": 6,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean": {
+      "code_sha256": "9ec4d110ead7b3952103f272ad5efef7a5e23b2a4f985a1ea8066a74067400d8",
+      "code_lines": 155,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/Bell.lean": {
+      "code_sha256": "198fff96f05dc5e1b21661c0ad93a11079f5fa1306d357e82ebebc10bbfb4775",
+      "code_lines": 18,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/BellBoundary.lean": {
+      "code_sha256": "7cd8df2f871133d136e7a5619cbbc6ed2049d2a0ff4ea00374062761f9b54e3f",
+      "code_lines": 67,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/BellComposition.lean": {
+      "code_sha256": "8d0eb17e16a162cb8c600dca064ab4af172ba7a8350bfa788d109bd75249601c",
+      "code_lines": 122,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/BellSeries.lean": {
+      "code_sha256": "c26a873fa996c456a1c74869e139260eac83ee1b6dc33e966654e4450bc5247e",
+      "code_lines": 52,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/ColumnCriterion.lean": {
+      "code_sha256": "835de73cef1e107b3f172dca3f68acafa016177060d0aad2a08224cc81e1b680",
+      "code_lines": 84,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/DigitRange.lean": {
+      "code_sha256": "7b3cf4fdf6881a9fb2b202260ad4ea97795c0c3983b6e512e35bb518e3b487ff",
+      "code_lines": 119,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/Hardening.lean": {
+      "code_sha256": "2f68821e3ad68bc1875291a43c87e2c867cbc1630fc3106d92cd8e810a8b0968",
+      "code_lines": 8,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningCarry.lean": {
+      "code_sha256": "1250f012d7baab6815e8564fc83677337e6e22edc30550b9bf2070eb02be5183",
+      "code_lines": 179,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningCharP.lean": {
+      "code_sha256": "f8e82c85b7900f6de778fdda85176a4f822ba070b23e112d714e362d0713ab58",
+      "code_lines": 196,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningColumn.lean": {
+      "code_sha256": "4d3a54ab1c97444c012faa5a49e83a33c0ba45aa31d4ba9249348adc0aaa20f4",
+      "code_lines": 31,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningExpLog.lean": {
+      "code_sha256": "35eb475fd0714acddd2eb50690a062e16b8dcb792b52b68c5825421f6c5dd2ed",
+      "code_lines": 663,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          205,
+          false,
+          "decl_doc"
+        ],
+        [
+          427,
+          false,
+          "decl_doc"
+        ],
+        [
+          442,
+          false,
+          "decl_doc"
+        ],
+        [
+          452,
+          false,
+          "decl_doc"
+        ],
+        [
+          474,
+          false,
+          "decl_doc"
+        ],
+        [
+          494,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningIntegralJet.lean": {
+      "code_sha256": "7fa1747155cec07091adcd5696e43b52b71cd348011cd69147cc0ed31697a514",
+      "code_lines": 374,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          315,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningJuliaIterlog.lean": {
+      "code_sha256": "4e040e35f357c6c33e14a4bc4a94c21762523b6a061a8235f47ef70644eb84e7",
+      "code_lines": 829,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          495,
+          false,
+          "decl_doc"
+        ],
+        [
+          496,
+          false,
+          "decl_doc"
+        ],
+        [
+          497,
+          false,
+          "decl_doc"
+        ],
+        [
+          564,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningSanity.lean": {
+      "code_sha256": "309452e7f81a8b7d23d245cebcf964437624837827939ad1e4757b5d2eec83b9",
+      "code_lines": 39,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HardeningTruncatedModel.lean": {
+      "code_sha256": "f5e384657f7ce25ab5e80b4a3f6cf0df05e29c3ca53542c4984d80eb0d0f572a",
+      "code_lines": 490,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          401,
+          false,
+          "decl_doc"
+        ],
+        [
+          406,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCarry.lean": {
+      "code_sha256": "0faabb70787ca9fabe355983ba0895dde6c87144ecc96aac95fcbd29ed234140",
+      "code_lines": 67,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCorner.lean": {
+      "code_sha256": "4b7fd337139d9e321a03b1e0d5ffca7e1697b83553ca46393ac3c455bbd563b8",
+      "code_lines": 275,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzDerivation.lean": {
+      "code_sha256": "7fd99e775d35009a78b9abfe8fe9de084ef53dbc217fdfefe6e083033cabe735",
+      "code_lines": 154,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzLinear.lean": {
+      "code_sha256": "ac09d28c39eb61a29feac85704b1be85032199d2f9c0fac543ed24f4b2426268",
+      "code_lines": 242,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzWeight.lean": {
+      "code_sha256": "68c3c57453eb3eb043fc6db0d1330431a30695c5088dbba39769fe564041d145",
+      "code_lines": 195,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/IntegralJetPower.lean": {
+      "code_sha256": "e3d7bade1fccaa27eaab3b3f449bd45e39ada7b2c8228d3a47d1650523e4e1d4",
+      "code_lines": 60,
+      "doc_slots": [
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/JetDerivation.lean": {
+      "code_sha256": "70e4798b02c05ff8fb3f9363168ed4bd17c8d58629520207b4cedf5982dcc49c",
+      "code_lines": 68,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/JetExponential.lean": {
+      "code_sha256": "694ec2ba100c4f7d35f8c77c3a068cbf78676048b676c88e1090d026fa4a8b5f",
+      "code_lines": 136,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/JetFlow.lean": {
+      "code_sha256": "88a1024f19bcf6a03d533f382b7dfdf9c67dcc665f707ee8b4878b9c349fb45c",
+      "code_lines": 160,
+      "doc_slots": [
+        [
+          127,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/JetInterpolation.lean": {
+      "code_sha256": "51ec10ac6bc427bbea932b9f666255873be06185cbc64ee1784a0bd54c2dd545",
+      "code_lines": 185,
+      "doc_slots": [
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/JetLift.lean": {
+      "code_sha256": "8390b18fa926dce896dd05466039b7304c8de4b1f348fc3273dc4b01f4199e02",
+      "code_lines": 29,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean": {
+      "code_sha256": "cba872b4edde8dd3e7a0721999ab826e9db9430b0b6b9d794840096d24ed2c00",
+      "code_lines": 245,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/JuliaSeries.lean": {
+      "code_sha256": "0d152834a2e7da7a261a99217c573df20d5f392e67cea4ef38168dba03e6a444",
+      "code_lines": 289,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/LinearRange.lean": {
+      "code_sha256": "9bdf198f53271a32a691583ad4cd9f363b26f83f5ce64d05f3a4689c3b538e47",
+      "code_lines": 73,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/MatrixLog.lean": {
+      "code_sha256": "0cc718a25b45f2ca231a7009557f127763a252eaa0b3a45f4e1af1cd87041ec8",
+      "code_lines": 155,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/NilpotentLog.lean": {
+      "code_sha256": "5c0d8cc30c516f80beae7ec9142f5518414beb799acb4078057b85d7a9077202",
+      "code_lines": 103,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/PIntegral.lean": {
+      "code_sha256": "cf8c9eb3462a6d8ac08a0619d202a8719cd078826ce76592fe8514754d12f0dc",
+      "code_lines": 154,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/PrimeFive.lean": {
+      "code_sha256": "3c6925db6ce693009a0531b53235853572c8305594ecc1c95db89d503733a737",
+      "code_lines": 30,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/PrimeThree.lean": {
+      "code_sha256": "d699ed062a2b00167cb05e8e4ebc60d4e20e3fd9ef8476d8deef08152aec411b",
+      "code_lines": 68,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/PrimeTwo.lean": {
+      "code_sha256": "3539c01ec9b5c6d34d5c5705423db5024abef7153b4ebd881d673f162e8e864c",
+      "code_lines": 87,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/QuadraticDerivation.lean": {
+      "code_sha256": "9090ed13d30104f2d6cf4b56ee731884249c2b2fdd2c35a68e4fe4054dc231c7",
+      "code_lines": 130,
+      "doc_slots": [
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/RestrictedCoefficient.lean": {
+      "code_sha256": "a423d28d0905dd9b2c10213f4492f8f846a61c0234998b07c13a73f473e3a568",
+      "code_lines": 74,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/RestrictedDerivation.lean": {
+      "code_sha256": "68d82d05cabe5227546a4d6d8a9579552aff60090e16caceb5ff8f3881c2a213",
+      "code_lines": 110,
+      "doc_slots": [
+        [
+          55,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/Sanity.lean": {
+      "code_sha256": "5eaaffefd4c97b40772205f98ff6c60687e3a5e51b386f419c0cee791a405e23",
+      "code_lines": 247,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "mod_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "mod_doc"
+        ],
+        [
+          133,
+          false,
+          "mod_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "mod_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "mod_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          173,
+          false,
+          "mod_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "mod_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "mod_doc"
+        ],
+        [
+          188,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "mod_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "mod_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/StirlingBell.lean": {
+      "code_sha256": "f8100d6fbe7d5609e403c41f2a8195f3a583f350dcac93e5ec4bcd1288d56db7",
+      "code_lines": 73,
+      "doc_slots": [
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/StirlingCutoff.lean": {
+      "code_sha256": "5f13ceb448d4e588fe61f79e19c365996a0d3afec3e0b858c19667b1b24f00bb",
+      "code_lines": 50,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean": {
+      "code_sha256": "a01f52e07d4466fbfcd65ca7a674246695f37045f129ae59094f3b114869d031",
+      "code_lines": 272,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/StirlingOrder.lean": {
+      "code_sha256": "2c9d4a8f553951524ce9259f29e861669279622e883d6f7f03ddbc9eefc1cefd",
+      "code_lines": 41,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/StirlingSmall.lean": {
+      "code_sha256": "a3e9a56400d91c3f843794bd09b0a6a0dfbce988fbd3ebe8f18b13caba67ac09",
+      "code_lines": 29,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EveryIntegerSubstitutionMatrixHasPThPower/Verify.lean": {
+      "code_sha256": "b479bc7f5296388bb415c1ee4599a92a3ec16c9d974c0ee72bcbfe52f0cd6d95",
+      "code_lines": 27,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "352fd6014fefaa5e813fa7b242a638f642969795de915a2e49dc25dc64177d20",
+    "lakefile.toml": "349b9da2957b98962267ee7df79221e9c845e1751c5600135761a57e615f4e90"
+  },
+  "allow_native_decide": false,
+  "fidelity_mode": true,
+  "audit": {
+    "ok": true,
+    "file": "audit.md"
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_pow_prime_eq_one_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_off_corner_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_eq_one_iff_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_corner_odd_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_mod_two_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_pow_prime_eq_one_iff_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_of_le_two_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_succ_pow_prime_corner_odd_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_four_sq_corner_mod_two_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substCoeff_one",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substCoeff_two",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substCoeff_one_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_stirling_four_two",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_stirling_five_three",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_stirling_row_six_sum",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_four_two",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_five_two",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_five_three",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_stirling_four_two_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.partialBell_four_two_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_one_eq_stirlingMatrix_six",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_entry",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_three_sq_mod_two",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_mod_two_ne_one",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_mod_two_id",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_example",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_five_cube_mod_three",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_six_cube_mod_three_id",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_six_cube_mod_three_ne_one",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_six_cube_corner_mod_three",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_twelve_pow_five_mod_five",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_five_entry",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_five_entry_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_five_cube_mod_three",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_six_cube_mod_three_ne_one",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_twelve_pow_five_mod_five",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_thirteen_pow_five_mod_five_ne_one",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_three_mod_three_ne_one",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_two_mod_three_eq_one",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_four_sq_corner_mod_two_example",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.unitriangular_pow_eq_one_iff_matrixLog_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.juliaSeries_coeff_padic_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirling_iterativeLog_padic_nonvacuous",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.isPIntegral_two_one_third",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.isPIntegral_two_half_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.matrixLog_two_example",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.matrixLog_three_corner",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.matrixLog_two_example_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substSeries_coeff_one_example",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substSeries_coeff_two_example",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substSeries_coeff_two_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.dividedCoeff_X_sq",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.dividedCoeff_X_sq_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.vectorFieldAction_X_example",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.vectorFieldAction_zero_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.vectorFieldFlow_zero_example",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.vectorFieldFlow_sq_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.isJuliaSeries_X_zero",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.isJuliaSeries_X_X_ne_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.unitriangular_two_log_example",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.unitriangular_exponent_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.juliaSeries_top_integral_mutant",
+      "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirling_top_not_integral"
+    ],
+    "nonvacuous_witnesses": 14,
+    "positive_tests": 32,
+    "negative_tests": 19,
+    "errors": []
+  },
+  "blind_spec": null
+}
