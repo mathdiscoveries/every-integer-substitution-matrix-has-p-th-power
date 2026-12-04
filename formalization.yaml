@@ -35,6 +35,36 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/every-integer-substitution-matrix-has-p-th-power."
+  - title: "Logarithms of iteration matrices, and proof of a conjecture by Shadrin and Zvonkine"
+    authors:
+      - "M. Aschenbrenner"
+    id: "https://arxiv.org/abs/1009.5518"
+    type: paper
+    location: "preprint (2010"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Prior work: identifies the logarithm of iteration matrices (Theorem 4.3), proves the Jabotinsky–Aczél functional equation (Proposition 5.1), gives the Stirling-chain formula for the iterative."
+  - title: "Automata and finite order elements in the Nottingham group"
+    authors:
+      - "J. Byszewski"
+      - "G. Cornelissen"
+      - "D. Tijsma"
+    id: "https://arxiv.org/abs/2008.04971"
+    type: paper
+    location: "preprint (2020"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Prior work: studies finite-order elements and break sequences in the ordinary-basis Nottingham group over F_p via Christol's theorem and automata (–1.2, Definition 1.2.1)."
+  - title: "Universal Lie formulas for higher antibrackets"
+    authors:
+      - "M. Manetti"
+      - "G. Ricciardi"
+    id: "https://doi.org/10.3842/SIGMA.2016.053"
+    type: paper
+    location: "Symmetry, Integrability and Geometry: Methods and Applications (SIGMA) 12 (2016), 053"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Prior work: introduces Koszul numbers K_n = v_{n+1} as divided-power coefficients of itlog(e^t-1) (Theorem 2.1, Definition 4.1, Remark 4.2, Lemmas 4.4–4.5), linking the same denominator sequence."
 
 related_formalizations: []
 

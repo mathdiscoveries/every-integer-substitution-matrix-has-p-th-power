@@ -30,6 +30,11 @@
       "identifier": "https://mathdiscoveries.org/results/every-integer-substitution-matrix-has-p-th-power",
       "relation": "isSupplementTo",
       "resource_type": "other"
+    },
+    {
+      "identifier": "10.3842/SIGMA.2016.053",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."

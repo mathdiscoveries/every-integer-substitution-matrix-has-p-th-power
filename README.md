@@ -13,6 +13,12 @@ Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 lake build
 ```
 
+## Prior Work and Antecedents
+
+- **M. Aschenbrenner**, *"Logarithms of iteration matrices, and proof of a conjecture by Shadrin and Zvonkine"* (`https://arxiv.org/abs/1009.5518`) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Prior work: identifies the logarithm of iteration matrices (Theorem 4.3), proves the Jabotinsky–Aczél...
+- **J. Byszewski, G. Cornelissen, and D. Tijsma**, *"Automata and finite order elements in the Nottingham group"* (`https://arxiv.org/abs/2008.04971`) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Prior work: studies finite-order elements and break sequences in the ordinary-basis Nottingham group over...
+- **M. Manetti and G. Ricciardi**, *"Universal Lie formulas for higher antibrackets"* (`https://doi.org/10.3842/SIGMA.2016.053`) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Prior work: introduces Koszul numbers K_n = v_{n+1} as divided-power coefficients of itlog(e^t-1) (Theorem...
+
 ## Provenance and Review Status
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline.
