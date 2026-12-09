@@ -128,3 +128,5 @@ alignment:
       informal: "C4 (Julia series). Unique Julia series v of f with v_m in Z_(p) for 2 <= m < d, p v_d = (J^p)(d, 1) (mod p Z_(p)), and v_d in Z_(p) iff p | a_2 a_p (else nu_p(v_d) = -1)."
     - name: "stirling_iterativeLog_padic"
       informal: "C6 (Stirling iterative logarithm). Unique v in x^2 Q[[x]] with v(e^x - 1) = e^x v(x) and v_2 = 1; it is the Julia series of e^x - 1, begins x^2/2 - x^3/12 + x^4/48, and has first p-adic pole at d with nu_p(v_d) = -1."
+
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to M. Aschenbrenner, J. Byszewski, and M. Manetti and cited authors in sources."
