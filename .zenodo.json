@@ -32,7 +32,37 @@
       "resource_type": "other"
     },
     {
-      "identifier": "10.3842/SIGMA.2016.053",
+      "identifier": "https://doi.org/10.3842/SIGMA.2016.053",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1070/RM2013v068n01ABEH004821",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.2307/1968633",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/S0002-9947-1955-0070961-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/S0002-9939-1953-0059359-0",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0022-314X(85)90041-1",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/S0013091500004880",
       "relation": "references",
       "resource_type": "publication-article"
     }

@@ -1,0 +1,46 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "645c3ee30a29c05380c8e95a5401d4c0b08d7079ec38e3a74686bd3567bca460",
+      "source_lines": 41,
+      "reader_sha256": "fc25d0a42b41a89f594113a20633506daf3ee987210ba88e4528f89c0e9577c9",
+      "reader_lines": 71,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "EveryIntegerSubstitutionMatrixHasPThPower/fidelity.json",
+      "source_sha256": "54117bf925b7aaa716e3a59cf9b616d9a83ae96c6c6e5f09fcfa8e060f073219",
+      "source_lines": 300,
+      "reader_sha256": "009fcae276793a613942404abee6aadabcc7859adbcacb2ccb7896a16468db84",
+      "reader_lines": 194,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "EveryIntegerSubstitutionMatrixHasPThPower/receipt.json",
+      "source_sha256": "7f7092a2f0e153dc09355d7e194d16e7271996a876f10a9a5fbc1b8c18036b22",
+      "source_lines": 3866,
+      "reader_sha256": "b341d376b146e27df893b03d887ad27aeaf569904172bd53172cd91b1ea86951",
+      "reader_lines": 3794,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "ac0d96135f1ddba07f8f5443df445e748a714230a686c4e58bc79a2b59656d7b",
+      "source_lines": 37,
+      "reader_sha256": "b131c7308bec3b30e136a467a61393f71b90d6b019499044a88e879e758275b6",
+      "reader_lines": 39,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "afb3ff3e1a513617dcf3fbbec54dae7ae34bf9f804dc4dfa01d52d13951bd0bd",
+      "source_lines": 271,
+      "reader_sha256": "9e723cf98b656851d0250de7f98cf2dd583b7dc74561862213bd2576066d03c2",
+      "reader_lines": 269,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

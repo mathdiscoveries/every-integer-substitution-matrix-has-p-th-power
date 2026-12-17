@@ -34,13 +34,13 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24726898"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/every-integer-substitution-matrix-has-p-th-power."
+    note: "The companion paper (https://mathdiscoveries.org/results/every-integer-substitution-matrix-has-p-th-power). It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "Logarithms of iteration matrices, and proof of a conjecture by Shadrin and Zvonkine"
     authors:
       - "M. Aschenbrenner"
     id: "https://arxiv.org/abs/1009.5518"
     type: paper
-    location: "preprint (2010"
+    location: "preprint (2010)"
     relationship: background
     author_endorsement: not-contacted
     note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Prior work: identifies the logarithm of iteration matrices (Theorem 4.3), proves the Jabotinsky–Aczél functional equation (Proposition 5.1), gives the Stirling-chain formula for the iterative."
@@ -51,7 +51,7 @@ sources:
       - "D. Tijsma"
     id: "https://arxiv.org/abs/2008.04971"
     type: paper
-    location: "preprint (2020"
+    location: "preprint (2020)"
     relationship: background
     author_endorsement: not-contacted
     note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Prior work: studies finite-order elements and break sequences in the ordinary-basis Nottingham group over F_p via Christol's theorem and automata (–1.2, Definition 1.2.1)."
@@ -61,10 +61,131 @@ sources:
       - "G. Ricciardi"
     id: "https://doi.org/10.3842/SIGMA.2016.053"
     type: paper
-    location: "Symmetry, Integrability and Geometry: Methods and Applications (SIGMA) 12 (2016), 053"
+    location: "Symmetry, Integrability and Geometry: Methods and Applications (SIGMA) 12 (2016), 053 (arXiv:1509.09032)"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Prior work: introduces Koszul numbers K_n = v_{n+1} as divided-power coefficients of itlog(e^t-1) (Theorem 2.1, Definition 4.1, Remark 4.2, Lemmas 4.4–4.5), linking the same denominator sequence."
+    note: "Read in full (SIGMA / arXiv:1509.09032). Introduces Koszul numbers K_n = v_{n+1} as divided-power coefficients of itlog(e^t-1) (Theorem 2.1, Definition 4.1, Remark 4.2, Lemmas 4.4-4.5), linking OEIS A134243 to higher antibrackets."
+  - title: "Algebra, geometry, and topology of the substitution group of formal power series"
+    authors:
+      - "I. K. Babenko"
+    id: "https://doi.org/10.1070/RM2013v068n01ABEH004821"
+    type: paper
+    location: "Russian Math. Surveys 68 (2013), no. 1, 1-68"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata and abstract only (paywalled; full text not read; no numbered statement cited). Background survey of the substitution group of formal power series in the ordinary power basis."
+  - title: "The iterated exponential integers"
+    authors:
+      - "E. T. Bell"
+    id: "https://doi.org/10.2307/1968633"
+    type: paper
+    location: "Ann. of Math. 39 (1938), no. 3, 539-557"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata and abstract only (paywalled publisher copy; no numbered statement cited). Background context on iterated exponential integers filling column 1 of Stirling matrix powers."
+  - title: "Normally ordered forms of powers of differential operators and their combinatorics"
+    authors:
+      - "E. Briand"
+      - "S. A. Lopes"
+      - "M. Rosas"
+    id: "https://arxiv.org/abs/1811.00857"
+    type: paper
+    location: "J. Pure Appl. Algebra 224 (2020), no. 8, 106312 (arXiv:1811.00857)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full (arXiv:1811.00857). Proves modulo-p vanishing of intermediate normal-ordering coefficients c_lambda^p = 0 (mod p) for |lambda| != 0, p-1 in the formal differential-operator ring A[z; d] (Theorem 4.8 and Theorem 7.2), without Lemma 8's second closed form."
+  - title: "Roots in the substitution group and in the group of Riordan matrices with ones in the main diagonal"
+    authors:
+      - "J. Calero-Sanz"
+      - "L. F. Prieto-Martínez"
+    id: "https://arxiv.org/abs/2509.25972"
+    type: paper
+    location: "preprint (2025)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Studies iterative roots in the ordinary-power substitution group J(Z) via the Lagrange subgroup of ordinary Riordan matrices (Sections 1-2, Theorem 1)."
+  - title: "The nilpotent variety of W(1;n)_p is irreducible"
+    authors:
+      - "C. Chen"
+    id: "https://arxiv.org/abs/1707.02881"
+    type: paper
+    location: "preprint (2017)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Divided-power algebra O(1;n), Zassenhaus algebra W(1;n) of special derivations (Section 2.1), and admissible automorphisms requiring vanishing x^(p^i) coefficients (Section 2.2)."
+  - title: "Substitution groups of formal power series"
+    authors:
+      - "A. D'Alessandro"
+      - "F. Szechtman"
+    id: "https://arxiv.org/abs/2606.11461"
+    type: paper
+    location: "preprint (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Exact exponents of congruence subgroups H_r = pi_n(K_r) in G_n(R) over commutative rings of characteristic p (Theorems A-C, 3.6, 5.1-5.6, 6.3)."
+  - title: "Simple algebras with purely inseparable splitting fields of exponent 1"
+    authors:
+      - "G. Hochschild"
+    id: "https://doi.org/10.1090/S0002-9947-1955-0070961-9"
+    type: paper
+    location: "Trans. Amer. Math. Soc. 79 (1955), no. 2, 477-489 (Zbl 0065.01902, MR0070961)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata and zbMATH review only (AMS PDF returned HTTP 403; full text not read; no numbered statement cited). Classical restricted-derivation identity (v d)^p = v^p d^p + ((v d)^{p-1} v) d in characteristic p used as the first part of Lemma 8."
+  - title: "Representation of functions by matrices. Application to Faber polynomials"
+    authors:
+      - "E. Jabotinsky"
+    id: "https://doi.org/10.1090/S0002-9939-1953-0059359-0"
+    type: paper
+    location: "Proc. Amer. Math. Soc. 4 (1953), no. 4, 546-553"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata and abstract only (paywalled; full text not read; no numbered statement cited). Background context on matrix representation of function substitution."
+  - title: "Extremal derived length in the unipotent radicals of Cartan-type automorphism groups"
+    authors:
+      - "C. Ma"
+    id: "https://arxiv.org/abs/2609.31711"
+    type: paper
+    location: "preprint (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Congruence filtrations of height-one multi-variable Cartan-type automorphism groups in characteristic p >= 5 (Lemma 4.8)."
+  - title: "On powers of Stirling matrices"
+    authors:
+      - "I. Mező"
+    id: "https://arxiv.org/abs/0812.4047"
+    type: paper
+    location: "preprint (2008)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Exponential generating functions for columns of S^p (Proposition 1) and higher-order Bell numbers (Definition 2, Propositions 2-12)."
+  - title: "Congruences via abelian groups"
+    authors:
+      - "B. E. Sagan"
+    id: "https://doi.org/10.1016/0022-314X(85)90041-1"
+    type: paper
+    location: "J. Number Theory 20 (1985), no. 2, 210-237"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata and abstract only (paywalled; full text not read; no numbered statement cited). Background context on congruences for iterated Stirling-type numbers by group actions."
+  - title: "A power-commutator presentation for the group of truncated polynomials under substitution"
+    authors:
+      - "F. Szechtman"
+    id: "https://arxiv.org/abs/2610.01469"
+    type: paper
+    location: "preprint (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. General commutator formula (Proposition 4.1) and power-commutator presentation of the ordinary-basis truncated substitution group G_15(p) (Section 9, Theorem 9.3)."
+  - title: "The exponent of certain finite p-groups"
+    authors:
+      - "I. O. York"
+    id: "https://doi.org/10.1017/S0013091500004880"
+    type: paper
+    location: "Proc. Edinburgh Math. Soc. 33 (1990), no. 3, 483-490"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full (open-access copy). Exponent of ordinary-basis G_n(R) in odd characteristic p with linear threshold z_1 = p + 2 (Theorems 6-8) and characteristic 2 (Theorems 9-10)."
 
 related_formalizations: []
 
@@ -79,23 +200,39 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "AI systems."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
-
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 fidelity:
   divergences: "None."
 
 review:
   status: agent-reviewed
   reviewers:
-    - "AI review systems"
-  notes: "Checked via EveryIntegerSubstitutionMatrixHasPThPower/Verify.lean (zero sorry, zero native_decide, standard axioms only). Independent kernel verification is recorded in Palomar's mechanical verification report. No human mathematician has yet refereed the proof."
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: >-
+    An automated statement-fidelity assessment mapped all 14 compared
+    Challenge.lean theorem statements, their 11 custom definitions, the 14
+    hypothesis-satisfiability witnesses and definition tests in
+    EveryIntegerSubstitutionMatrixHasPThPower/Sanity.lean, and domain/quantifier
+    signoffs against the informal mathematical statements of the companion
+    manuscript; the pinned
+    EveryIntegerSubstitutionMatrixHasPThPower/fidelity.json records the
+    claim-mapping ledger, hypothesis-satisfiability witness references, and domain/quantifier
+    signoffs (internal auditor session entries and raw verdicts are omitted
+    from the public export), alongside local mechanical checking by lake build,
+    the Lean 4.35 kernel, and
+    EveryIntegerSubstitutionMatrixHasPThPower/Verify.lean (306 explicit #print
+    axioms queries, standard axioms only in Solution.lean and the audited
+    library; Challenge.lean holds the 14 intentional Palomar Comparator proof
+    placeholders). Independent Palomar Comparator verification runs in the
+    Palomar submission pipeline after submission. No human mathematician has
+    yet refereed the proof.
 
 alignment:
   namespace: "EveryIntegerSubstitutionMatrixHasPThPower"

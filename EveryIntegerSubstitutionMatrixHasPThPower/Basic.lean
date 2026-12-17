@@ -20,8 +20,8 @@ public import EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog
 # Every integer substitution matrix has p-th power I mod p up to size C(p,2)+2, and one size further iff p | a_2 a_p (`EveryIntegerSubstitutionMatrixHasPThPower`)
 
 Core definitions and pure-kernel theorems for `every-integer-substitution-matrix-has-p-th-power`
-(claims C0 to C6 of `theoretician/claims.md`). The statements follow the frozen `Spec.lean`. The proofs import the same Bell and Stirling
-definitions used by the component theorems.
+(claims C0 to C6). The public theorem statements match `Challenge.lean` (`comparator.json`),
+and the proofs import the same Bell and Stirling definitions used by the component theorems.
 
 Notation: `p` is a prime and `d = p.choose 2 + 2` (= p(p-1)/2 + 2). For integers
 `a 2, a 3, …` (and `a_1 = 1`), `partialBell a i j` is the partial Bell polynomial
