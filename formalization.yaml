@@ -4,16 +4,17 @@ version: "v0.4"
 project:
   name: "Every integer substitution matrix has p-th power I modulo p up to size C(p,2)+2, and one size further iff p | a_2 a_p"
   description: >-
-    For every prime p and every integer sequence a_2, a_3, ..., let J be the partial Bell
-    substitution matrix with entries J(i, j) = B_{i,j}(1, a_2, a_3, ...), and let J_n be its
-    leading n x n block. Set d = C(p, 2) + 2 = p(p - 1)/2 + 2. This Lean 4 + Mathlib
-    formalization proves that J_d^p = I_d (mod p), that J_{d+1}^p agrees with I_{d+1} modulo p
-    outside entry (d, 1), and that J_{d+1}^p = I_{d+1} (mod p) if and only if p divides
-    a_2 a_p, with exact corner residue h! (-1/2)^h a_2^{h+1} a_p^h (mod p) for odd p = 2h + 1
-    and 2 a_3 + 3 a_2^2 = a_2 (mod 2) for p = 2. It also proves the unitriangular exp/log
-    p-integrality criterion, the exact p-adic pole threshold d for general Julia series and the
-    Stirling iterative logarithm of e^x - 1, and the Stirling cutoff S_n^p = I_n (mod p) iff
-    n <= d. Companion paper and verification archive:
+    For every prime p and integer sequence a_2, a_3, ..., let J be the partial Bell matrix
+    J(i,j) = B_{i,j}(1, a_2, ...), J_n its leading n x n block, and d = C(p,2) + 2. This
+    Lean 4 + Mathlib formalization proves J_d^p = I_d (mod p), J_{d+1}^p = I_{d+1} (mod p)
+    outside entry (d,1), and J_{d+1}^p = I_{d+1} (mod p) iff p | a_2 a_p, with corner residue
+    h!(-1/2)^h a_2^{h+1} a_p^h (mod p) for odd p = 2h+1 and 2a_3 + 3a_2^2 = a_2 (mod 2) for
+    p = 2. It also proves the unitriangular exp/log p-integrality criterion, the Stirling
+    cutoff S_n^p = I_n (mod p) iff n <= d, and divided-power Julia-series valuations: for
+    f(x) = x + sum_{m>=2} a_m x^m/m!, divided-power coefficients v_m = m![x^m]v are p-integral
+    for 2 <= m < d, and v_d has a p-adic pole iff p does not divide a_2 a_p (the identity has
+    no pole; for e^x - 1, v_m has its first p-adic pole at d, whereas its ordinary degree-2
+    term x^2/2 already has a 2-adic pole).
     https://mathdiscoveries.org/results/every-integer-substitution-matrix-has-p-th-power
   authors:
     - "Tyler B. Hughes"
