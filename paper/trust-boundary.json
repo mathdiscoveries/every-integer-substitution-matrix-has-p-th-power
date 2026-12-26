@@ -1,0 +1,2914 @@
+{
+  "schema_version": 2,
+  "paper_title": "Every integer substitution matrix has $p$-th power $I$ modulo $p$ up to size $\\binom{p}{2}+2$, and one size further exactly when $p$ divides $a_2a_p$",
+  "human_referee_status": "pending",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "EveryIntegerSubstitutionMatrixHasPThPower",
+    "root_module": "EveryIntegerSubstitutionMatrixHasPThPower",
+    "verify_file": "EveryIntegerSubstitutionMatrixHasPThPower/Verify.lean",
+    "axioms_out": "EveryIntegerSubstitutionMatrixHasPThPower/axioms.out",
+    "receipt_json": "EveryIntegerSubstitutionMatrixHasPThPower/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": false,
+    "closure_hashes": {
+      "EveryIntegerSubstitutionMatrixHasPThPower.lean": "147fa4786059727f0fae342dd0830707cd2f7f0f18bd0614d8f78de42932fafd",
+      "EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean": "7c34f7b3a5a7cf3a50d353befaae905a7e5f2ce1fae20f90fb6665ef4a45583c",
+      "EveryIntegerSubstitutionMatrixHasPThPower/Bell.lean": "25a44b0ddb053250c22ca655b3b9d33a85d36d53a86039a5589f66bd11dcde10",
+      "EveryIntegerSubstitutionMatrixHasPThPower/BellBoundary.lean": "c0495b008d27a8915f30a03847b77cd365c52dbf2e5c2448073bc1dd61d74bb4",
+      "EveryIntegerSubstitutionMatrixHasPThPower/BellComposition.lean": "708938b33feedaccb29ff56c91b52b7e7724d7d53efacdaef53e3f98ad4772b2",
+      "EveryIntegerSubstitutionMatrixHasPThPower/BellSeries.lean": "60c4bde23eb8849d1dbae41facb4642185686f42141bf37fc80b8057305d99c3",
+      "EveryIntegerSubstitutionMatrixHasPThPower/ColumnCriterion.lean": "16086d5e7c421b085b3b219f4e133e892f4ce04817b40820bb5232fa89149baa",
+      "EveryIntegerSubstitutionMatrixHasPThPower/DigitRange.lean": "fc75467908f9ce0bcbe839eef811f4cc197023c929a405d28e96ea4966f2b36f",
+      "EveryIntegerSubstitutionMatrixHasPThPower/Hardening.lean": "21032c670d7c9f75bf89b395c787b81b8b2de779017e08f3b34b36f63b0a9a52",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningCarry.lean": "13b1e9d817e7b1be77edca5b04e65858ebacb74b693997d03de6d545f1c7bb62",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningCharP.lean": "bbe047392dfd3740f75c481c9cc2681a108444f8ed6b010ad695e5b50c386cbb",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningColumn.lean": "2c3cbb3018933c475528bb1c2ddabf932a2c3a117cac786b3a7759a4812392e4",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningExpLog.lean": "faf99c1608f6bef006059a254ab57ad0e35476141b284c4e977d08b242539572",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningIntegralJet.lean": "7b5e1ac10e2ee7bba87a4539412f112fdc6d83f9b6f7c8186926a9ffa73e5d6d",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningJuliaIterlog.lean": "7d63148b748578b3f712c6bf0357c36e57c112aff5240ba91d1d9a79fb9c768a",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningSanity.lean": "9297e6225be2e4f651bed468d237dfe7881a50c9018eb82c1d4fbf75ba79201b",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningTruncatedModel.lean": "eca516d3e79ad6e436ea546febd0f51b707039f64d9c0f5d57b16c613e645a66",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCarry.lean": "a8b17d3e9dc083fda30cb0044d7cf2a302528f0eb5d85f581a35eedf8579e378",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCorner.lean": "1d43432a38f4e8fa52420b88367d39393a05b9bda0a7c9e1ea36f7d0e388e517",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzDerivation.lean": "cdd36752723820ac4ffbfa14a3058486f332c8a9c001710cec51d7a6c246a619",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzLinear.lean": "722fd0aca73e3c14f4fb6086f066cb38fcedab3096d8b62daab63c7a008fa3b9",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzWeight.lean": "3086078cd562ff9412ea7ef5d2ad66c9ecf3ef71d8b6413af62d7fa99f4c23fa",
+      "EveryIntegerSubstitutionMatrixHasPThPower/IntegralJetPower.lean": "08aa4f7556828d1cb65015978ab4fc416eb55c6d4f5bd1555e552e08c0b4d355",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetDerivation.lean": "b9d6098707b95f61a5758bce6a7c547513dca79055c4ed954864eb6a3febabf0",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetExponential.lean": "d8a52d7616bcc6f262fa4ce45867fff979169068e11f0cd7e77443ad246f56ba",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetFlow.lean": "da84d82d4bdbad966e045db06f91522836f7e834381eb19d375d4d860920dd9a",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetInterpolation.lean": "4b262bc6b9e9b7f3f35c6867bb120bbfb409e813c35e975e2912f96e5dd22b57",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetLift.lean": "3bc19e288168697454e2d9081c29308ae01672afbde32711f618bc51175d2771",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean": "c084f213a7a1edcd511215fc7b836ad5e1704c5af3f2e394e3aff5ef105ddd52",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JuliaSeries.lean": "7a692ec75e5ab25612e61a82cc1250ed908f455c847de53918c362ca7707c57d",
+      "EveryIntegerSubstitutionMatrixHasPThPower/LinearRange.lean": "8dbc640c98e4ddda6fdbe8a4e00dd0c2ca96b1735f38e91864fbaae5396fc5ca",
+      "EveryIntegerSubstitutionMatrixHasPThPower/MatrixLog.lean": "3bb8da7f428f2777d45b82209e9bed3a8c3117fc2030b678cb961e61653e9c6e",
+      "EveryIntegerSubstitutionMatrixHasPThPower/NilpotentLog.lean": "78be20107ac927e9065e3800dfb742c7a5054ddb80501307a07f0725bdbff30f",
+      "EveryIntegerSubstitutionMatrixHasPThPower/PIntegral.lean": "a235615ea6c4a8bbd25b385893232f07ed1a512adaf3e882971fad1d8e960efd",
+      "EveryIntegerSubstitutionMatrixHasPThPower/PrimeFive.lean": "c097b51bed41ec7daed7de0f8cbd6c82c3da0eabcab05bd1d36a0189076451e5",
+      "EveryIntegerSubstitutionMatrixHasPThPower/PrimeThree.lean": "387b7319625adfa3b7235dc813a98209998caf7cc01f6f1f39641d49f21fffff",
+      "EveryIntegerSubstitutionMatrixHasPThPower/PrimeTwo.lean": "5f070c27c0f59a65cb3df63d3eb868301da78c4d7c49accfefb077a0ea9b2c64",
+      "EveryIntegerSubstitutionMatrixHasPThPower/QuadraticDerivation.lean": "1825f34798a6254caf0d5efa07392ae5df9c90fd81a29cab41d0816833a345c9",
+      "EveryIntegerSubstitutionMatrixHasPThPower/RestrictedCoefficient.lean": "2a6a4a8dcd19b74121858768aac7411906e5a8b33c7d2f84c5851aa9a63d9ede",
+      "EveryIntegerSubstitutionMatrixHasPThPower/RestrictedDerivation.lean": "ab7f19f6e2ec076de82b3188f719fa33e5c766c2eee1c271e54faf59e8a99e57",
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingBell.lean": "dafcd4610785ee3ac00e592ae6adcbfac94edafc8673428b93443757793be97c",
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingCutoff.lean": "54f77773de08fcb2de636e6177c8c36521568cdd8052ecb56be548a91dce9298",
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean": "a2b24ace8aceaa084ef5192e222e1927ec17ee06246fd16e1044350d84ed4340",
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingOrder.lean": "f6189f8d0a554d7424fcd6d6c4e27c9dc8406501bbe03cfe85b7a034b2219459",
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingSmall.lean": "61fa237b7712bf43ac60fd5370b381752c1618846c2c5e45ac921729b97f3956"
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "352fd6014fefaa5e813fa7b242a638f642969795de915a2e49dc25dc64177d20",
+      "lakefile_stanzas": "ec250636b33373ff0048abd441b12aa964e644fbc9e8193048ab63101d5a720d"
+    },
+    "closure_code_signatures": {
+      "EveryIntegerSubstitutionMatrixHasPThPower.lean": {
+        "code_sha256": "f43d2013007914387fbce867df4f7324b479095a7a2e12d9df78caa13b939421",
+        "code_lines": 7,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean": {
+        "code_sha256": "9ec4d110ead7b3952103f272ad5efef7a5e23b2a4f985a1ea8066a74067400d8",
+        "code_lines": 155,
+        "doc_slots": [
+          [
+            11,
+            false,
+            "mod_doc"
+          ],
+          [
+            13,
+            false,
+            "decl_doc"
+          ],
+          [
+            37,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            49,
+            false,
+            "decl_doc"
+          ],
+          [
+            65,
+            false,
+            "decl_doc"
+          ],
+          [
+            69,
+            false,
+            "decl_doc"
+          ],
+          [
+            73,
+            false,
+            "decl_doc"
+          ],
+          [
+            78,
+            false,
+            "decl_doc"
+          ],
+          [
+            83,
+            false,
+            "decl_doc"
+          ],
+          [
+            87,
+            false,
+            "decl_doc"
+          ],
+          [
+            98,
+            false,
+            "decl_doc"
+          ],
+          [
+            101,
+            false,
+            "decl_doc"
+          ],
+          [
+            108,
+            false,
+            "decl_doc"
+          ],
+          [
+            128,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/Bell.lean": {
+        "code_sha256": "198fff96f05dc5e1b21661c0ad93a11079f5fa1306d357e82ebebc10bbfb4775",
+        "code_lines": 18,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            15,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/BellBoundary.lean": {
+        "code_sha256": "7cd8df2f871133d136e7a5619cbbc6ed2049d2a0ff4ea00374062761f9b54e3f",
+        "code_lines": 67,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            20,
+            false,
+            "decl_doc"
+          ],
+          [
+            34,
+            false,
+            "decl_doc"
+          ],
+          [
+            47,
+            false,
+            "decl_doc"
+          ],
+          [
+            57,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/BellComposition.lean": {
+        "code_sha256": "8d0eb17e16a162cb8c600dca064ab4af172ba7a8350bfa788d109bd75249601c",
+        "code_lines": 122,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            58,
+            false,
+            "decl_doc"
+          ],
+          [
+            69,
+            false,
+            "decl_doc"
+          ],
+          [
+            76,
+            false,
+            "decl_doc"
+          ],
+          [
+            91,
+            false,
+            "decl_doc"
+          ],
+          [
+            112,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/BellSeries.lean": {
+        "code_sha256": "c26a873fa996c456a1c74869e139260eac83ee1b6dc33e966654e4450bc5247e",
+        "code_lines": 52,
+        "doc_slots": [
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ],
+          [
+            35,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/ColumnCriterion.lean": {
+        "code_sha256": "835de73cef1e107b3f172dca3f68acafa016177060d0aad2a08224cc81e1b680",
+        "code_lines": 84,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            37,
+            false,
+            "decl_doc"
+          ],
+          [
+            62,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/DigitRange.lean": {
+        "code_sha256": "7b3cf4fdf6881a9fb2b202260ad4ea97795c0c3983b6e512e35bb518e3b487ff",
+        "code_lines": 119,
+        "doc_slots": [
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            43,
+            false,
+            "decl_doc"
+          ],
+          [
+            76,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/Hardening.lean": {
+        "code_sha256": "2f68821e3ad68bc1875291a43c87e2c867cbc1630fc3106d92cd8e810a8b0968",
+        "code_lines": 8,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningCarry.lean": {
+        "code_sha256": "1250f012d7baab6815e8564fc83677337e6e22edc30550b9bf2070eb02be5183",
+        "code_lines": 179,
+        "doc_slots": [
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            42,
+            false,
+            "decl_doc"
+          ],
+          [
+            63,
+            false,
+            "decl_doc"
+          ],
+          [
+            79,
+            false,
+            "decl_doc"
+          ],
+          [
+            108,
+            false,
+            "decl_doc"
+          ],
+          [
+            129,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningCharP.lean": {
+        "code_sha256": "f8e82c85b7900f6de778fdda85176a4f822ba070b23e112d714e362d0713ab58",
+        "code_lines": 196,
+        "doc_slots": [
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            91,
+            false,
+            "decl_doc"
+          ],
+          [
+            104,
+            false,
+            "decl_doc"
+          ],
+          [
+            141,
+            false,
+            "decl_doc"
+          ],
+          [
+            168,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningColumn.lean": {
+        "code_sha256": "4d3a54ab1c97444c012faa5a49e83a33c0ba45aa31d4ba9249348adc0aaa20f4",
+        "code_lines": 31,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningExpLog.lean": {
+        "code_sha256": "35eb475fd0714acddd2eb50690a062e16b8dcb792b52b68c5825421f6c5dd2ed",
+        "code_lines": 663,
+        "doc_slots": [
+          [
+            13,
+            false,
+            "decl_doc"
+          ],
+          [
+            15,
+            false,
+            "decl_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ],
+          [
+            205,
+            false,
+            "decl_doc"
+          ],
+          [
+            427,
+            false,
+            "decl_doc"
+          ],
+          [
+            442,
+            false,
+            "decl_doc"
+          ],
+          [
+            452,
+            false,
+            "decl_doc"
+          ],
+          [
+            474,
+            false,
+            "decl_doc"
+          ],
+          [
+            494,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningIntegralJet.lean": {
+        "code_sha256": "7fa1747155cec07091adcd5696e43b52b71cd348011cd69147cc0ed31697a514",
+        "code_lines": 374,
+        "doc_slots": [
+          [
+            15,
+            false,
+            "decl_doc"
+          ],
+          [
+            197,
+            false,
+            "decl_doc"
+          ],
+          [
+            217,
+            false,
+            "decl_doc"
+          ],
+          [
+            315,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningJuliaIterlog.lean": {
+        "code_sha256": "4e040e35f357c6c33e14a4bc4a94c21762523b6a061a8235f47ef70644eb84e7",
+        "code_lines": 829,
+        "doc_slots": [
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            66,
+            false,
+            "decl_doc"
+          ],
+          [
+            114,
+            false,
+            "decl_doc"
+          ],
+          [
+            158,
+            false,
+            "decl_doc"
+          ],
+          [
+            193,
+            false,
+            "decl_doc"
+          ],
+          [
+            495,
+            false,
+            "decl_doc"
+          ],
+          [
+            496,
+            false,
+            "decl_doc"
+          ],
+          [
+            497,
+            false,
+            "decl_doc"
+          ],
+          [
+            564,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningSanity.lean": {
+        "code_sha256": "309452e7f81a8b7d23d245cebcf964437624837827939ad1e4757b5d2eec83b9",
+        "code_lines": 39,
+        "doc_slots": [
+          [
+            4,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningTruncatedModel.lean": {
+        "code_sha256": "f5e384657f7ce25ab5e80b4a3f6cf0df05e29c3ca53542c4984d80eb0d0f572a",
+        "code_lines": 490,
+        "doc_slots": [
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            70,
+            false,
+            "decl_doc"
+          ],
+          [
+            92,
+            false,
+            "decl_doc"
+          ],
+          [
+            206,
+            false,
+            "decl_doc"
+          ],
+          [
+            210,
+            false,
+            "decl_doc"
+          ],
+          [
+            401,
+            false,
+            "decl_doc"
+          ],
+          [
+            406,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCarry.lean": {
+        "code_sha256": "0faabb70787ca9fabe355983ba0895dde6c87144ecc96aac95fcbd29ed234140",
+        "code_lines": 67,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            24,
+            false,
+            "decl_doc"
+          ],
+          [
+            36,
+            false,
+            "decl_doc"
+          ],
+          [
+            54,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCorner.lean": {
+        "code_sha256": "4b7fd337139d9e321a03b1e0d5ffca7e1697b83553ca46393ac3c455bbd563b8",
+        "code_lines": 275,
+        "doc_slots": [
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            29,
+            false,
+            "decl_doc"
+          ],
+          [
+            84,
+            false,
+            "decl_doc"
+          ],
+          [
+            86,
+            false,
+            "decl_doc"
+          ],
+          [
+            142,
+            false,
+            "decl_doc"
+          ],
+          [
+            193,
+            false,
+            "decl_doc"
+          ],
+          [
+            223,
+            false,
+            "decl_doc"
+          ],
+          [
+            243,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzDerivation.lean": {
+        "code_sha256": "7fd99e775d35009a78b9abfe8fe9de084ef53dbc217fdfefe6e083033cabe735",
+        "code_lines": 154,
+        "doc_slots": [
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            89,
+            false,
+            "decl_doc"
+          ],
+          [
+            117,
+            false,
+            "decl_doc"
+          ],
+          [
+            133,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzLinear.lean": {
+        "code_sha256": "ac09d28c39eb61a29feac85704b1be85032199d2f9c0fac543ed24f4b2426268",
+        "code_lines": 242,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            31,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            126,
+            false,
+            "decl_doc"
+          ],
+          [
+            137,
+            false,
+            "decl_doc"
+          ],
+          [
+            157,
+            false,
+            "decl_doc"
+          ],
+          [
+            162,
+            false,
+            "decl_doc"
+          ],
+          [
+            179,
+            false,
+            "decl_doc"
+          ],
+          [
+            230,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzWeight.lean": {
+        "code_sha256": "68c3c57453eb3eb043fc6db0d1330431a30695c5088dbba39769fe564041d145",
+        "code_lines": 195,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            50,
+            false,
+            "decl_doc"
+          ],
+          [
+            68,
+            false,
+            "decl_doc"
+          ],
+          [
+            110,
+            false,
+            "decl_doc"
+          ],
+          [
+            164,
+            false,
+            "decl_doc"
+          ],
+          [
+            186,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/IntegralJetPower.lean": {
+        "code_sha256": "e3d7bade1fccaa27eaab3b3f449bd45e39ada7b2c8228d3a47d1650523e4e1d4",
+        "code_lines": 60,
+        "doc_slots": [
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            35,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetDerivation.lean": {
+        "code_sha256": "70e4798b02c05ff8fb3f9363168ed4bd17c8d58629520207b4cedf5982dcc49c",
+        "code_lines": 68,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            52,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetExponential.lean": {
+        "code_sha256": "694ec2ba100c4f7d35f8c77c3a068cbf78676048b676c88e1090d026fa4a8b5f",
+        "code_lines": 136,
+        "doc_slots": [
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            23,
+            false,
+            "decl_doc"
+          ],
+          [
+            69,
+            false,
+            "decl_doc"
+          ],
+          [
+            92,
+            false,
+            "decl_doc"
+          ],
+          [
+            120,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetFlow.lean": {
+        "code_sha256": "88a1024f19bcf6a03d533f382b7dfdf9c67dcc665f707ee8b4878b9c349fb45c",
+        "code_lines": 160,
+        "doc_slots": [
+          [
+            127,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetInterpolation.lean": {
+        "code_sha256": "51ec10ac6bc427bbea932b9f666255873be06185cbc64ee1784a0bd54c2dd545",
+        "code_lines": 185,
+        "doc_slots": [
+          [
+            52,
+            false,
+            "decl_doc"
+          ],
+          [
+            70,
+            false,
+            "decl_doc"
+          ],
+          [
+            118,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetLift.lean": {
+        "code_sha256": "8390b18fa926dce896dd05466039b7304c8de4b1f348fc3273dc4b01f4199e02",
+        "code_lines": 29,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean": {
+        "code_sha256": "cba872b4edde8dd3e7a0721999ab826e9db9430b0b6b9d794840096d24ed2c00",
+        "code_lines": 245,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            15,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            46,
+            false,
+            "decl_doc"
+          ],
+          [
+            64,
+            false,
+            "decl_doc"
+          ],
+          [
+            101,
+            false,
+            "decl_doc"
+          ],
+          [
+            109,
+            false,
+            "decl_doc"
+          ],
+          [
+            198,
+            false,
+            "decl_doc"
+          ],
+          [
+            220,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/JuliaSeries.lean": {
+        "code_sha256": "0d152834a2e7da7a261a99217c573df20d5f392e67cea4ef38168dba03e6a444",
+        "code_lines": 289,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "mod_doc"
+          ],
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            13,
+            false,
+            "decl_doc"
+          ],
+          [
+            15,
+            false,
+            "decl_doc"
+          ],
+          [
+            18,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            23,
+            false,
+            "decl_doc"
+          ],
+          [
+            40,
+            false,
+            "decl_doc"
+          ],
+          [
+            50,
+            false,
+            "decl_doc"
+          ],
+          [
+            85,
+            false,
+            "decl_doc"
+          ],
+          [
+            116,
+            false,
+            "decl_doc"
+          ],
+          [
+            124,
+            false,
+            "decl_doc"
+          ],
+          [
+            133,
+            false,
+            "decl_doc"
+          ],
+          [
+            150,
+            false,
+            "decl_doc"
+          ],
+          [
+            212,
+            false,
+            "decl_doc"
+          ],
+          [
+            257,
+            false,
+            "decl_doc"
+          ],
+          [
+            261,
+            false,
+            "decl_doc"
+          ],
+          [
+            271,
+            false,
+            "decl_doc"
+          ],
+          [
+            283,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/LinearRange.lean": {
+        "code_sha256": "9bdf198f53271a32a691583ad4cd9f363b26f83f5ce64d05f3a4689c3b538e47",
+        "code_lines": 73,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            21,
+            false,
+            "decl_doc"
+          ],
+          [
+            35,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/MatrixLog.lean": {
+        "code_sha256": "0cc718a25b45f2ca231a7009557f127763a252eaa0b3a45f4e1af1cd87041ec8",
+        "code_lines": 155,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            41,
+            false,
+            "decl_doc"
+          ],
+          [
+            52,
+            false,
+            "decl_doc"
+          ],
+          [
+            72,
+            false,
+            "decl_doc"
+          ],
+          [
+            95,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/NilpotentLog.lean": {
+        "code_sha256": "5c0d8cc30c516f80beae7ec9142f5518414beb799acb4078057b85d7a9077202",
+        "code_lines": 103,
+        "doc_slots": [
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ],
+          [
+            40,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            48,
+            false,
+            "decl_doc"
+          ],
+          [
+            53,
+            false,
+            "decl_doc"
+          ],
+          [
+            78,
+            false,
+            "decl_doc"
+          ],
+          [
+            84,
+            false,
+            "decl_doc"
+          ],
+          [
+            94,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/PIntegral.lean": {
+        "code_sha256": "cf8c9eb3462a6d8ac08a0619d202a8719cd078826ce76592fe8514754d12f0dc",
+        "code_lines": 154,
+        "doc_slots": [
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            13,
+            false,
+            "decl_doc"
+          ],
+          [
+            15,
+            false,
+            "decl_doc"
+          ],
+          [
+            52,
+            false,
+            "decl_doc"
+          ],
+          [
+            62,
+            false,
+            "decl_doc"
+          ],
+          [
+            82,
+            false,
+            "decl_doc"
+          ],
+          [
+            84,
+            false,
+            "decl_doc"
+          ],
+          [
+            98,
+            false,
+            "decl_doc"
+          ],
+          [
+            110,
+            false,
+            "decl_doc"
+          ],
+          [
+            133,
+            false,
+            "decl_doc"
+          ],
+          [
+            138,
+            false,
+            "decl_doc"
+          ],
+          [
+            144,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/PrimeFive.lean": {
+        "code_sha256": "3c6925db6ce693009a0531b53235853572c8305594ecc1c95db89d503733a737",
+        "code_lines": 30,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "decl_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/PrimeThree.lean": {
+        "code_sha256": "d699ed062a2b00167cb05e8e4ebc60d4e20e3fd9ef8476d8deef08152aec411b",
+        "code_lines": 68,
+        "doc_slots": [
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            15,
+            false,
+            "decl_doc"
+          ],
+          [
+            48,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/PrimeTwo.lean": {
+        "code_sha256": "3539c01ec9b5c6d34d5c5705423db5024abef7153b4ebd881d673f162e8e864c",
+        "code_lines": 87,
+        "doc_slots": [
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            39,
+            false,
+            "decl_doc"
+          ],
+          [
+            67,
+            false,
+            "decl_doc"
+          ],
+          [
+            73,
+            false,
+            "decl_doc"
+          ],
+          [
+            80,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/QuadraticDerivation.lean": {
+        "code_sha256": "9090ed13d30104f2d6cf4b56ee731884249c2b2fdd2c35a68e4fe4054dc231c7",
+        "code_lines": 130,
+        "doc_slots": [
+          [
+            31,
+            false,
+            "decl_doc"
+          ],
+          [
+            55,
+            false,
+            "decl_doc"
+          ],
+          [
+            93,
+            false,
+            "decl_doc"
+          ],
+          [
+            100,
+            false,
+            "decl_doc"
+          ],
+          [
+            117,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/RestrictedCoefficient.lean": {
+        "code_sha256": "a423d28d0905dd9b2c10213f4492f8f846a61c0234998b07c13a73f473e3a568",
+        "code_lines": 74,
+        "doc_slots": [
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            34,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/RestrictedDerivation.lean": {
+        "code_sha256": "68d82d05cabe5227546a4d6d8a9579552aff60090e16caceb5ff8f3881c2a213",
+        "code_lines": 110,
+        "doc_slots": [
+          [
+            55,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingBell.lean": {
+        "code_sha256": "f8100d6fbe7d5609e403c41f2a8195f3a583f350dcac93e5ec4bcd1288d56db7",
+        "code_lines": 73,
+        "doc_slots": [
+          [
+            40,
+            false,
+            "decl_doc"
+          ],
+          [
+            50,
+            false,
+            "decl_doc"
+          ],
+          [
+            54,
+            false,
+            "decl_doc"
+          ],
+          [
+            62,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingCutoff.lean": {
+        "code_sha256": "5f13ceb448d4e588fe61f79e19c365996a0d3afec3e0b858c19667b1b24f00bb",
+        "code_lines": 50,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            25,
+            false,
+            "decl_doc"
+          ],
+          [
+            35,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean": {
+        "code_sha256": "a01f52e07d4466fbfcd65ca7a674246695f37045f129ae59094f3b114869d031",
+        "code_lines": 272,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "mod_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            68,
+            false,
+            "decl_doc"
+          ],
+          [
+            81,
+            false,
+            "decl_doc"
+          ],
+          [
+            132,
+            false,
+            "decl_doc"
+          ],
+          [
+            193,
+            false,
+            "decl_doc"
+          ],
+          [
+            211,
+            false,
+            "decl_doc"
+          ],
+          [
+            252,
+            false,
+            "decl_doc"
+          ],
+          [
+            260,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingOrder.lean": {
+        "code_sha256": "2c9d4a8f553951524ce9259f29e861669279622e883d6f7f03ddbc9eefc1cefd",
+        "code_lines": 41,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            28,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingSmall.lean": {
+        "code_sha256": "a3e9a56400d91c3f843794bd09b0a6a0dfbce988fbd3ebe8f18b13caba67ac09",
+        "code_lines": 29,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
+    }
+  },
+  "core_definitions": [
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz",
+      "role": "core",
+      "prose_ref": "Section 2 (Hurwitz series): ring A-bar modulo p",
+      "note": "Formal Hurwitz series over ZMod p indexed by natural numbers."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.basisElem",
+      "role": "core",
+      "prose_ref": "Section 2 (Hurwitz series): divided-power basis e-bar_i",
+      "note": "Unit basis element in degree i of the Hurwitz ring."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.derivative",
+      "role": "core",
+      "prose_ref": "Section 2 (Hurwitz series): derivation d/dx",
+      "note": "Shift derivation on Hurwitz series modulo p."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.listMultinomial",
+      "role": "core",
+      "prose_ref": "Section 3.3 (Lemma 9): multinomial coefficient",
+      "note": "Multinomial coefficient of a list of natural-number indices."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.scalar",
+      "role": "core",
+      "prose_ref": "Section 2 (Hurwitz series): scalar embedding",
+      "note": "Embeds ZMod p into degree 0 of the Hurwitz ring."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.shift",
+      "role": "core",
+      "prose_ref": "Section 2 (Hurwitz series): degree shift",
+      "note": "Underlying coefficient shift implementing the Hurwitz derivative."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.IsJuliaSeries",
+      "role": "core",
+      "prose_ref": "Section 3 (Corollaries 15 and 21): Julia series",
+      "note": "v has zero constant and linear coefficients and exp(v d/dx)(x) = f."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.IsPIntegral",
+      "role": "core",
+      "prose_ref": "Section 2 (Lean conventions): membership in R = Z_(p)",
+      "note": "Rational whose reduced denominator is not divisible by p."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz",
+      "role": "core",
+      "prose_ref": "Section 2 and Section 3.5 (Lemma 12): quotient A-bar_{<p^2}",
+      "note": "Truncated Hurwitz algebra modulo p and degree p^2."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.TruncHurwitz.eBar",
+      "role": "core",
+      "prose_ref": "Section 3.5 (Lemma 12): basis element e-bar_k",
+      "note": "Divided-power basis element in TruncHurwitz p."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.TruncPoly2",
+      "role": "core",
+      "prose_ref": "Section 2 and Section 3.5 (Lemma 12): ring B = F_p[X,Y]/(X^p,Y^p)",
+      "note": "Quotient of bivariate polynomials over ZMod p by X^p and Y^p."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.dividedCoeff",
+      "role": "core",
+      "prose_ref": "Section 2 and Section 3 (Corollaries 15 and 21): coefficient v_m",
+      "note": "m! times the ordinary coefficient of x^m, the coordinate in the basis e_m = x^m / m!."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.expMinusOneQ",
+      "role": "core",
+      "prose_ref": "Section 3.8 (Corollary 21): formal series e^x - 1",
+      "note": "Formal power series expQ - 1 over Q."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.expQ",
+      "role": "core",
+      "prose_ref": "Section 3.8 (Corollary 21): formal exponential e^x",
+      "note": "Formal power series sum x^n / n! over Q."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzLeading",
+      "role": "core",
+      "prose_ref": "Section 3.5 (Lemma 13): leading operator E",
+      "note": "Weight-one part of J - I in the divided-power basis."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzMul",
+      "role": "core",
+      "prose_ref": "Section 2 (Hurwitz series): divided-power product",
+      "note": "Cauchy product weighted by binomial coefficients in ZMod p."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzWeight",
+      "role": "core",
+      "prose_ref": "Section 3.5 (Weights): Hurwitz weight",
+      "note": "Base-p weight r + 2 t for index i = t p + r."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.jetDerivationMatrix",
+      "role": "core",
+      "prose_ref": "Section 3.4 (Lemmas 10-11): derivation matrix D_n",
+      "note": "Strictly lower triangular matrix of v d/dx in the divided-power basis."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog",
+      "role": "core",
+      "prose_ref": "Section 2 and Section 3 (Lemma 14): matrix logarithm",
+      "note": "Finite rational logarithm sum_{k=1}^{n-1} (-1)^(k-1) (U - I)^k / k of an integer matrix cast to Q."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.pMod",
+      "role": "core",
+      "prose_ref": "Section 2 (Lean conventions): reduction modulo p",
+      "note": "Reduces a p-integral rational into ZMod p."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell",
+      "role": "core",
+      "prose_ref": "Section 2 (Lean conventions): partial Bell polynomial",
+      "note": "Recurrence on the block of the first label."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix",
+      "role": "core",
+      "prose_ref": "Section 2 (Stirling numbers): the block S_n",
+      "note": "Built from Mathlib Stirling numbers of the second kind."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substCoeff",
+      "role": "core",
+      "prose_ref": "Section 2 (Lean conventions): block weights",
+      "note": "Weight one for singleton blocks, a(m) otherwise."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix",
+      "role": "core",
+      "prose_ref": "Section 1 and Section 2: the block J_n",
+      "note": "Leading square block of the substitution matrix."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.substSeries",
+      "role": "core",
+      "prose_ref": "Section 1 and Section 3 (Corollary 15): the series f",
+      "note": "Rational power series x + sum_{m>=2} a_m x^m / m!."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldAction",
+      "role": "core",
+      "prose_ref": "Section 3 (Corollary 15): the derivation v d/dx",
+      "note": "Multiplies v by the formal derivative of g."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow",
+      "role": "core",
+      "prose_ref": "Section 3 (Corollary 15): exp(v d/dx)(x)",
+      "note": "Coefficientwise sum of the k-fold iterates of v d/dx on x divided by k!, for k = 0..m in degree m."
+    },
+    {
+      "name": "EveryIntegerSubstitutionMatrixHasPThPower.weightFiltration",
+      "role": "core",
+      "prose_ref": "Section 3.5 (Lemma 13): weight filtration F_w",
+      "note": "Additive subgroup of vectors supported on rows of weight at least w."
+    }
+  ],
+  "sanity_witnesses": [],
+  "theorem_signatures": [
+    {
+      "claim_id": "thm_A",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; a is any function from the naturals to the integers (its values at 0 and 1 are not used).",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_pow_prime_eq_one_nonvacuous"
+    },
+    {
+      "claim_id": "prop_shape",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; a is any integer sequence; the entry (i, j) is not the last row together with column 1.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_off_corner_nonvacuous"
+    },
+    {
+      "claim_id": "thm_B",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; a is any integer sequence.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_eq_one_iff_nonvacuous"
+    },
+    {
+      "claim_id": "thm_corner",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime and p = 2h + 1; a is any integer sequence; j is the column with value 1.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_corner_odd_nonvacuous"
+    },
+    {
+      "claim_id": "prop_two_int",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner",
+      "applicability": "instantiable",
+      "assumptions_plain": "a is any integer sequence; j is the column with value 1.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_nonvacuous"
+    },
+    {
+      "claim_id": "prop_two_mod",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two",
+      "applicability": "instantiable",
+      "assumptions_plain": "a is any integer sequence; j is the column with value 1.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_mod_two_nonvacuous"
+    },
+    {
+      "claim_id": "lem_column",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.column_one_decides",
+      "applicability": "instantiable",
+      "assumptions_plain": "p and n are naturals with n at least 2; b is any integer sequence with p dividing b_k for 2 <= k < n.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.HardeningSanity.column_one_decides_nonvacuous"
+    },
+    {
+      "claim_id": "lem_charp",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.restricted_derivation_general",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; A is a commutative ZMod p-algebra of characteristic p; d is a derivation on A; v is in A.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.HardeningSanity.restricted_derivation_general_nonvacuous"
+    },
+    {
+      "claim_id": "lem_carry",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.hurwitz_carry_all_parts",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.HardeningSanity.hurwitz_carry_all_parts_nonvacuous"
+    },
+    {
+      "claim_id": "lem_intexp",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.jet_divided_power_pIntegral",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; v : N -> Q vanishes at 0 and 1 and is everywhere p-integral.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.HardeningSanity.jet_divided_power_pIntegral_nonvacuous"
+    },
+    {
+      "claim_id": "lem_jet",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_eq_exp_pIntegral",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; a is any integer sequence.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.HardeningSanity.substMatrix_eq_exp_pIntegral_nonvacuous"
+    },
+    {
+      "claim_id": "lem_iso",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.truncatedHurwitz_ringEquiv",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.HardeningSanity.truncatedHurwitz_ringEquiv_nonvacuous"
+    },
+    {
+      "claim_id": "lem_weight",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.subst_delta_agree_mod_weight",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; a is any integer sequence.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.HardeningSanity.subst_delta_agree_mod_weight_nonvacuous"
+    },
+    {
+      "claim_id": "lem_criterion",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; n >= 1; m is a natural number; U is a lower unitriangular integer n x n matrix.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.unitriangular_pow_eq_one_iff_matrixLog_nonvacuous"
+    },
+    {
+      "claim_id": "cor_julia",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; a is any integer sequence.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.juliaSeries_coeff_padic_nonvacuous"
+    },
+    {
+      "claim_id": "cor_stirling",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; n is a positive natural number.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_pow_prime_eq_one_iff_nonvacuous"
+    },
+    {
+      "claim_id": "cor_stirling_order",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; n lies between 3 and d inclusive.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_nonvacuous"
+    },
+    {
+      "claim_id": "cor_stirling_small",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime; n is 1 or 2.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_of_le_two_nonvacuous"
+    },
+    {
+      "claim_id": "cor_stirling_corner",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime and p = 2h + 1; j is the column with value 1.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_succ_pow_prime_corner_odd_nonvacuous"
+    },
+    {
+      "claim_id": "cor_stirling_corner_two",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two",
+      "applicability": "instantiable",
+      "assumptions_plain": "j is the column with value 1.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_four_sq_corner_mod_two_nonvacuous"
+    },
+    {
+      "claim_id": "cor_iterlog",
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": "",
+      "witness_status": "pending_replay",
+      "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirling_iterativeLog_padic_nonvacuous"
+    }
+  ],
+  "type_trap_audit": [
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.hurwitz_carry_all_parts",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "p >= 2 (from p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under the hypothesis p.Prime, p >= 2, so p - 1 is exact natural subtraction with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.hurwitz_carry_all_parts",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzLeading",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzLeading",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "0 < j.val and p >= 2",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Inside the branch 0 < j.val, j.val - 1 never truncates; p - 1 is evaluated at prime p >= 2."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzMul",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzWeight",
+      "trap": "nat_mod",
+      "operand_key": "% p",
+      "guarded_obligation": "p >= 2 (prime base)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Intentional Euclidean division i / p and remainder i % p defining the base-p digits t and r of index i < p^2."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzWeight",
+      "trap": "nat_div",
+      "operand_key": "/ p",
+      "guarded_obligation": "p >= 2 (prime base)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Intentional Euclidean division i / p and remainder i % p defining the base-p digits t and r of index i < p^2."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.jetDerivationMatrix",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.jet_divided_power_pIntegral",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_padic_criterion",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.matLog",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "k >= 1 in Finset.Ico 1 n; matrix subtraction over Q",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "k ranges over Finset.Ico 1 n so k >= 1 and k - 1 never truncates; U - 1 is rational matrix subtraction."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.matLog",
+      "trap": "real_div",
+      "operand_key": "(k : ℚ)",
+      "guarded_obligation": "field division in Q by nonzero denominator",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because division is rational field division in Q by a strictly positive denominator (k >= 1, m!, or 2)."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.restricted_derivation_general",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "p >= 2 (from p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under the hypothesis p.Prime, p >= 2, so p - 1 is exact natural subtraction with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingIterLog",
+      "trap": "real_div",
+      "operand_key": "(m.factorial : ℚ)",
+      "guarded_obligation": "field division in Q by nonzero denominator",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because division is rational field division in Q by a strictly positive denominator (k >= 1, m!, or 2)."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterlog_unique_and_first_pole",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_eq_exp_pIntegral",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one",
+      "trap": "real_log_rpow",
+      "operand_key": "^ p",
+      "guarded_obligation": "none (no real power occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the power is Monoid.npow on integer matrices with natural-number exponent p. No real logarithm or real power occurs."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner",
+      "trap": "classical_choose",
+      "operand_key": "Classical.choose",
+      "guarded_obligation": "none (no choice function occurs)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Flagged by the automated Lean-source scan; not a defect because the token is Nat.choose, the binomial coefficient (p.choose 2 + 2 for d or binomial weights in Bell and Hurwitz formulas). No Classical.choose, Exists.choose, Nat.find or Classical.epsilon occurs in the statement."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+      "trap": "real_div",
+      "operand_key": "p",
+      "guarded_obligation": "p >= 2 (from p.Prime), so (p : Q) != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Division by the prime p is rational field division in Q with nonzero denominator; it states that (p v_d - (J^p)(d, 1)) / p is p-integral, that is, the congruence p v_d = (J^p)(d, 1) modulo p."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.matrixLog",
+      "trap": "real_div",
+      "operand_key": "k",
+      "guarded_obligation": "k >= 1 in Finset.Ico 1 n; field division in Q",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The coefficient (-1)^(k+1) / k is rational field division with k ranging over Finset.Ico 1 n, so k >= 1. Flagged by the automated Lean-source scan; not a defect because division is rational field division in Q by a strictly positive denominator."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.substSeries",
+      "trap": "real_div",
+      "operand_key": "(m.factorial : ℚ)",
+      "guarded_obligation": "m! > 0; field division in Q",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The coefficient a_m / m! is rational field division by the positive integer m!. Flagged by the automated Lean-source scan; not a defect because division is rational field division in Q by a strictly positive denominator."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "coeff 0 v = 0 and coeff 1 v = 0 (imposed by IsJuliaSeries)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The x^m coefficient sums k = 0, ..., m of [x^m] (v d/dx)^k (x) / k!. For v in x^2 Q[[x]], (v d/dx)^k (x) has order at least k + 1, so the omitted terms k > m contribute nothing to [x^m] and the sum is the full exponential series exp(v d/dx)(x). vectorFieldFlow is used only inside IsJuliaSeries, which imposes coeff 0 v = coeff 1 v = 0."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.vectorFieldFlow",
+      "trap": "real_div",
+      "operand_key": "(k.factorial : ℚ)",
+      "guarded_obligation": "k! > 0; field division in Q",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The term [x^m] (v d/dx)^k (x) / k! is rational field division by the positive integer k!. Flagged by the automated Lean-source scan; not a defect because division is rational field division in Q by a strictly positive denominator."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.sub_one_mul_padicValNat_listMultinomial",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "p >= 2 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2, so p - 1 is exact natural subtraction with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.JuliaPadic.exp_corner",
+      "trap": "real_div",
+      "operand_key": "p",
+      "guarded_obligation": "(p : Q) != 0 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2 so (p : Q) != 0 and division by p in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.JuliaPadic.integral_iff_dvd",
+      "trap": "real_div",
+      "operand_key": "p",
+      "guarded_obligation": "(p : Q) != 0 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2 so (p : Q) != 0 and division by p in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.JuliaPadic.julia_padic",
+      "trap": "real_div",
+      "operand_key": "p",
+      "guarded_obligation": "(p : Q) != 0 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2 so (p : Q) != 0 and division by p in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.JuliaSeries.coeff_ofDivided",
+      "trap": "real_div",
+      "operand_key": "t.factorial",
+      "guarded_obligation": "factorial > 0 (Nat.factorial_ne_zero)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Every natural factorial is strictly positive (nonzero in Q), so division by factorial in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.MatrixLog.exp_smul_sub_one_div_mem",
+      "trap": "real_div",
+      "operand_key": "p",
+      "guarded_obligation": "(p : Q) != 0 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2 so (p : Q) != 0 and division by p in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.MatrixLog.log_smul_div_mem",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "Finset.range n = {0, ..., n-1} matches nilpotency degree n",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Finset.range n sums over 0 <= k < n, matching the exact nilpotent truncation where powers >= n vanish."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.MatrixLog.log_smul_div_mem",
+      "trap": "real_div",
+      "operand_key": "p",
+      "guarded_obligation": "(p : Q) != 0 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2 so (p : Q) != 0 and division by p in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.NilpotentLog.nilEval_eq_sum",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "Finset.range n = {0, ..., n-1} matches nilpotency degree n",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Finset.range n sums over 0 <= k < n, matching the exact nilpotent truncation where powers >= n vanish."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.NilpotentLog.nilEval_subst",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "Finset.range n = {0, ..., n-1} matches nilpotency degree n",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Finset.range n sums over 0 <= k < n, matching the exact nilpotent truncation where powers >= n vanish."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.PIntegral.iff_exists_div",
+      "trap": "real_div",
+      "operand_key": "b",
+      "guarded_obligation": "not (p | b) implies b != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The existential witness requires not (p : Z) | b, which excludes b = 0, so a / b in Q never divides by zero."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.PIntegral.int_dvd",
+      "trap": "real_div",
+      "operand_key": "p",
+      "guarded_obligation": "(p : Q) != 0 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2 so (p : Q) != 0 and division by p in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.PIntegral.pow_div_factorial",
+      "trap": "real_div",
+      "operand_key": "(k.factorial : ℕ)",
+      "guarded_obligation": "factorial > 0 (Nat.factorial_ne_zero)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Every natural factorial is strictly positive (nonzero in Q), so division by factorial in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.PIntegral.pow_div_factorial",
+      "trap": "real_div",
+      "operand_key": "p",
+      "guarded_obligation": "(p : Q) != 0 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2 so (p : Q) != 0 and division by p in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.PIntegral.pow_div_mem",
+      "trap": "real_div",
+      "operand_key": "n",
+      "guarded_obligation": "n != 0 (explicit hypothesis hn)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit hypothesis hn : n != 0 guarantees (n : Q) != 0, so division by n in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.PIntegral.pow_div_mem",
+      "trap": "real_div",
+      "operand_key": "p",
+      "guarded_obligation": "(p : Q) != 0 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2 so (p : Q) != 0 and division by p in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.PIntegral.pow_div_self",
+      "trap": "real_div",
+      "operand_key": "(k : ℕ)",
+      "guarded_obligation": "1 <= k (explicit hypothesis hk)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit hypothesis hk : 1 <= k guarantees (k : Q) != 0, so division by k in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.PIntegral.pow_div_self",
+      "trap": "real_div",
+      "operand_key": "p",
+      "guarded_obligation": "(p : Q) != 0 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2 so (p : Q) != 0 and division by p in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog.coeff_expSubOne_pow",
+      "trap": "real_div",
+      "operand_key": "n.factorial",
+      "guarded_obligation": "factorial > 0 (Nat.factorial_ne_zero)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Every natural factorial is strictly positive (nonzero in Q), so division by factorial in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog.coeff_exp_mul",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "Finset.range (n + 1) = {0, ..., n} inclusive",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Finset.range (n + 1) sums inclusively over 0 <= m <= n, matching the exact mathematical range."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog.coeff_exp_mul",
+      "trap": "real_div",
+      "operand_key": "n.factorial",
+      "guarded_obligation": "factorial > 0 (Nat.factorial_ne_zero)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Every natural factorial is strictly positive (nonzero in Q), so division by factorial in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog.coeff_subst_eq_sum",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "Finset.range (n + 1) = {0, ..., n} inclusive",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Finset.range (n + 1) sums inclusively over 0 <= m <= n, matching the exact mathematical range."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog.coeff_subst_expSubOne",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "Finset.range (n + 1) = {0, ..., n} inclusive",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Finset.range (n + 1) sums inclusively over 0 <= m <= n, matching the exact mathematical range."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog.coeff_subst_expSubOne",
+      "trap": "real_div",
+      "operand_key": "n.factorial",
+      "guarded_obligation": "factorial > 0 (Nat.factorial_ne_zero)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Every natural factorial is strictly positive (nonzero in Q), so division by factorial in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog.fe_iff",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "Finset.range (n + 1) = {0, ..., n} inclusive",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Finset.range (n + 1) sums inclusively over 0 <= m <= n, matching the exact mathematical range."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog.fe_unique",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "Finset.range (n + 1) = {0, ..., n} inclusive",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Finset.range (n + 1) sums inclusively over 0 <= m <= n, matching the exact mathematical range."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog.julia_fe",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "Finset.range (n + 1) = {0, ..., n} inclusive",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Finset.range (n + 1) sums inclusively over 0 <= m <= n, matching the exact mathematical range."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.StirlingLog.leading",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "guarded_obligation": "Finset.range (n + 1) = {0, ..., n} inclusive",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Finset.range (n + 1) sums inclusively over 0 <= m <= n, matching the exact mathematical range."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.first_weight_block_size",
+      "trap": "nat_sub",
+      "operand_key": "- j",
+      "guarded_obligation": "j < i (explicit hypothesis hji/hi)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit hypothesis j < i guarantees i - j >= 1, so natural subtraction i - j is exact with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzLeading_row",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "2 < p (explicit hypothesis odd)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit hypothesis 2 < p guarantees p - 1 >= 2, so natural subtraction p - 1 is exact with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitzPow_pred_order",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "p >= 2 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2, so p - 1 is exact natural subtraction with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.hurwitz_differential_product_order",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "p >= 2 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2, so p - 1 is exact natural subtraction with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.isPIntegral_pow_pred_div",
+      "trap": "real_div",
+      "operand_key": "(k : ℚ)",
+      "guarded_obligation": "1 <= k (explicit hypothesis hk)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit hypothesis hk : 1 <= k guarantees (k : Q) != 0, so division by k in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.isPIntegral_pow_pred_div_factorial",
+      "trap": "real_div",
+      "operand_key": "(k.factorial : ℚ)",
+      "guarded_obligation": "factorial > 0 (Nat.factorial_ne_zero)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Every natural factorial is strictly positive (nonzero in Q), so division by factorial in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.pMod_eq_zero_iff_div_pIntegral",
+      "trap": "real_div",
+      "operand_key": "(p : ℚ)",
+      "guarded_obligation": "(p : Q) != 0 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2 so (p : Q) != 0 and division by p in Q is exact."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.padicValNat_factorial_le_pred",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "1 <= k (explicit hypothesis hk)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit hypothesis 1 <= k guarantees k - 1 is exact natural subtraction with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.padicValNat_le_pred",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "1 <= k (explicit hypothesis hk)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit hypothesis 1 <= k guarantees k - 1 is exact natural subtraction with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.partialBell_mod_zero_of_weights",
+      "trap": "nat_sub",
+      "operand_key": "- j",
+      "guarded_obligation": "j < i (explicit hypothesis hji/hi)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit hypothesis j < i guarantees i - j >= 1, so natural subtraction i - j is exact with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.quadratic_displacement_mod_weight",
+      "trap": "nat_sub",
+      "operand_key": "- D",
+      "guarded_obligation": "Ring subtraction in CommRing A (not Nat)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The subtraction delta b - D b takes place in the ring A (AddSubgroup A), not in Nat, so no natural-number truncation can occur."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.restricted_derivation",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "p >= 2 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2, so p - 1 is exact natural subtraction with no truncation."
+    },
+    {
+      "decl": "EveryIntegerSubstitutionMatrixHasPThPower.restricted_derivation_coefficient",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "p >= 2 (from hp : p.Prime)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under hp : p.Prime, p >= 2, so p - 1 is exact natural subtraction with no truncation."
+    }
+  ],
+  "external_artifacts": [],
+  "claims": [
+    {
+      "id": "thm_A",
+      "tex_label": "thm:A",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Theorem 1: for every prime p and every integer sequence a_2, a_3, and so on, the p-th power of the leading block J_d with d = C(p,2) + 2 is the identity modulo p.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_pow_prime_eq_one",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_shape",
+      "tex_label": "prop:shape",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Proposition 2: for every prime p and every integer sequence, every entry of the p-th power of J_(d+1) outside row d, column 1 agrees with the identity modulo p.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_off_corner",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_B",
+      "tex_label": "thm:B",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Theorem 3: for every prime p and every integer sequence, the p-th power of J_(d+1) is the identity modulo p if and only if p divides a_2 a_p.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_eq_one_iff",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_corner",
+      "tex_label": "thm:corner",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Theorem 4: for every odd prime p = 2h + 1 and every integer sequence, the entry of the p-th power of J_(d+1) in row d and column 1 is congruent to h! (-1/2)^h a_2^(h+1) a_p^h modulo p, with 1/2 the inverse of 2 modulo p.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_succ_pow_prime_corner_odd",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_two_int",
+      "tex_label": "prop:two-int",
+      "in_main": true,
+      "in_abstract": false,
+      "paper_claim": "Proposition 5: for every integer sequence, the entry of the square of J_4 in row 3 and column 1 equals 2 a_3 + 3 a_2^2.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_two_mod",
+      "tex_label": "prop:two-mod",
+      "in_main": true,
+      "in_abstract": false,
+      "paper_claim": "Proposition 6: for every integer sequence, the entry of the square of J_4 in row 3 and column 1 is congruent to a_2 modulo 2.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_four_sq_corner_mod_two",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_column",
+      "tex_label": "lem:column",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Lemma 7: if p divides b_2 through b_(n-1) with n at least 2, then J_n(g) is I modulo p and J_(n+1)(g) is I + b_n E_(n,1) modulo p.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.column_one_decides",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_charp",
+      "tex_label": "lem:charp",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Lemma 8: over any commutative F_p-algebra with derivation d, (v d)^p = v^p d^p + (D^(p-1) v) d, with D^(p-1) v = v d^(p-1)(v^(p-1)) / (p-1)!.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.restricted_derivation_general",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_carry",
+      "tex_label": "lem:carry",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Lemma 9: modulo p, divided powers multiply by base-p carries, u^p vanishes for order at least 1, and (v d)^p = H d with H of order at least d.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Hurwitz.hurwitz_carry_all_parts",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_intexp",
+      "tex_label": "lem:intexp",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Lemma 10: for every prime p and p-integral v of order at least 2, every D_d^k / k! and exp(D_d) are p-integral.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.jet_divided_power_pIntegral",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_jet",
+      "tex_label": "lem:jet",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Lemma 11: for every prime p and integer sequence, J_d is exp(D_d) for a p-integral v supported below d.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.substMatrix_eq_exp_pIntegral",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_iso",
+      "tex_label": "lem:iso",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Lemma 12: Hurwitz series modulo p and degree p^2 are ring-isomorphic to F_p[X, Y]/(X^p, Y^p) via e-bar_(t p + r) = X^r Y^t / (r! t!).",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.truncatedHurwitz_ringEquiv",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_weight",
+      "tex_label": "lem:weight",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Lemma 13: the substitution displacement delta and its powers agree with the leading operator E and its powers modulo the weight filtration.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.subst_delta_agree_mod_weight",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_criterion",
+      "tex_label": "lem:criterion",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Lemma 14: for lower unitriangular integer U of size n at least 1 and m at least 0, U^(p^(m+1)) is I modulo p if and only if p^m log U is p-integral.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.unitriangular_pow_eq_one_iff_matrixLog",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_julia",
+      "tex_label": "cor:julia",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Corollary 15: the Julia series has v_m p-integral below d, p v_d congruent to (J^p)(d,1) modulo p, and v_d p-integral exactly when p divides a_2 a_p, else valuation -1.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.juliaSeries_coeff_padic",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_stirling",
+      "tex_label": "cor:stirling",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "Corollary 16: for every prime p and every positive size n, the p-th power of the Stirling block S_n is the identity modulo p if and only if n is at most d.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_pow_prime_eq_one_iff",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_stirling_order",
+      "tex_label": "cor:stirling-order",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Corollary 17: for every prime p and every size n from 3 to d, the multiplicative order of S_n modulo p is exactly p.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_stirling_small",
+      "tex_label": "cor:stirling-small",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Corollary 18: for every prime p and the sizes n = 1 and n = 2, the multiplicative order of S_n modulo p is 1.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.orderOf_stirlingMatrix_of_le_two",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_stirling_corner",
+      "tex_label": "cor:stirling-corner",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Corollary 19: for every odd prime p = 2h + 1, the entry of the p-th power of S_(d+1) in row d and column 1 is congruent to h! (-1/2)^h modulo p, and this residue is nonzero.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_succ_pow_prime_corner_odd",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_stirling_corner_two",
+      "tex_label": "cor:stirling-corner-two",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Corollary 20: the entry of the square of S_4 in row 3 and column 1 is congruent to 1 modulo 2.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirlingMatrix_four_sq_corner_mod_two",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_iterlog",
+      "tex_label": "cor:iterlog",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "Corollary 21: the iterative logarithm of e^x - 1 is unique with v_3 = -1/2 and v_4 = 1/2, and first has p in a denominator at v_d with p-adic valuation -1.",
+      "tier": "lean_kernel",
+      "lean_decl": "EveryIntegerSubstitutionMatrixHasPThPower.stirling_iterativeLog_padic",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel with Mathlib; standard axioms propext, Classical.choice and Quot.sound; the pinned Lean 4 definitions in the Verification Dossier; signed cross-family statement-fidelity audit.",
+      "artifact_ids": []
+    }
+  ]
+}

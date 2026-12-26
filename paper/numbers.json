@@ -1,0 +1,577 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "box_matches_theorem4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stirling_corner_p2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "alternating_corner_p2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "identity_sequence_p2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_pole_p2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stirling_corner_p3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "alternating_corner_p3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "identity_sequence_p3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_pole_p3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stirling_corner_p5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "alternating_corner_p5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "identity_sequence_p5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_pole_p5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stirling_corner_p7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "alternating_corner_p7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "identity_sequence_p7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_pole_p7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stirling_corner_p11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "alternating_corner_p11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "identity_sequence_p11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_pole_p11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stirling_corner_p13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "alternating_corner_p13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "identity_sequence_p13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_pole_p13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stirling_corner_p17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "alternating_corner_p17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "identity_sequence_p17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stirling_corner_p19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "alternating_corner_p19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "identity_sequence_p19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "v2_is_one",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "series_signs",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "series_unit_numerators",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "koszul_pole_at_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pole_profile_p2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pole_profile_p3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pole_profile_p5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pole_profile_p7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "york_coincide_at_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "york_strict_after_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_all_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_all_abstract",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_all_claims",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "fidelity_all_signed",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "fig_m_max",
+      "note": "input_param:Figure 2(a) window",
+      "raw": "25"
+    },
+    {
+      "key": "fig_p_max",
+      "note": "input_param:Figure 2(b) window",
+      "raw": "31"
+    },
+    {
+      "key": "sample_hi",
+      "note": "input_param:archived largest sampled prime",
+      "raw": "47"
+    },
+    {
+      "key": "samples_per_prime",
+      "note": "input_param:archived samples per prime",
+      "raw": "24"
+    },
+    {
+      "key": "sweep_bound",
+      "note": "input_param:archived Stirling sweep bound",
+      "raw": "331"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "replay_rows": "$2$ & $3$ & $1$ & $1$ & $0$ & $3$ \\\\\n$3$ & $5$ & $1$ & $2$ & $0$ & $5$ \\\\\n$5$ & $12$ & $3$ & $3$ & $0$ & $12$ \\\\\n$7$ & $23$ & $1$ & $6$ & $0$ & $23$ \\\\\n$11$ & $57$ & $10$ & $1$ & $0$ & $57$ \\\\\n$13$ & $80$ & $8$ & $8$ & $0$ & $80$ \\\\"
+  },
+  "values": {
+    "box_d": {
+      "auxiliary": false,
+      "key": "box_d",
+      "note": "threshold d at p = 5 (row of the corner)",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "box_n": {
+      "auxiliary": false,
+      "key": "box_n",
+      "note": "size d+1 of the Stirling block in the box",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "census_total": {
+      "auxiliary": false,
+      "key": "census_total",
+      "note": "residue assignments in the archived p = 2, 3, 5 census",
+      "ratio": null,
+      "raw": "78210",
+      "tex": "78{,}210",
+      "word": "seventy-eight thousand two hundred ten"
+    },
+    "fidelity_signed": {
+      "auxiliary": true,
+      "key": "fidelity_signed",
+      "note": "exact verdicts signed by a cross-family auditor",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "fig_d_list": {
+      "auxiliary": false,
+      "key": "fig_d_list",
+      "note": "thresholds d at the first four primes",
+      "ratio": null,
+      "raw": "3,5,12,23",
+      "tex": "3,5,12,23",
+      "word": null
+    },
+    "fig_m_max": {
+      "auxiliary": false,
+      "key": "fig_m_max",
+      "note": "input_param:Figure 2(a) window",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "fig_p_max": {
+      "auxiliary": false,
+      "key": "fig_p_max",
+      "note": "input_param:Figure 2(b) window",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "iterlog_series": {
+      "auxiliary": false,
+      "key": "iterlog_series",
+      "note": "first three terms of itlog(e^x - 1), x^m/m! basis",
+      "ratio": null,
+      "raw": "7/16",
+      "tex": "x^2/2-x^3/12+x^4/48",
+      "word": null
+    },
+    "iterlog_v3": {
+      "auxiliary": false,
+      "key": "iterlog_v3",
+      "note": "v_3",
+      "ratio": null,
+      "raw": "-1/2",
+      "tex": "-1/2",
+      "word": null
+    },
+    "iterlog_v4": {
+      "auxiliary": false,
+      "key": "iterlog_v4",
+      "note": "v_4",
+      "ratio": null,
+      "raw": "1/2",
+      "tex": "1/2",
+      "word": null
+    },
+    "koszul_den": {
+      "auxiliary": false,
+      "key": "koszul_den",
+      "note": "denominator of v_{d(5)}",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "koszul_k1": {
+      "auxiliary": false,
+      "key": "koszul_k1",
+      "note": "K_1 = v_2",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": null
+    },
+    "koszul_k2": {
+      "auxiliary": false,
+      "key": "koszul_k2",
+      "note": "K_2 = v_3",
+      "ratio": null,
+      "raw": "-1/2",
+      "tex": "-1/2",
+      "word": null
+    },
+    "koszul_k3": {
+      "auxiliary": false,
+      "key": "koszul_k3",
+      "note": "K_3 = v_4",
+      "ratio": null,
+      "raw": "1/2",
+      "tex": "1/2",
+      "word": null
+    },
+    "koszul_k_last": {
+      "auxiliary": false,
+      "key": "koszul_k_last",
+      "note": "K at index d(5) - 1, i.e. v_{d(5)}",
+      "ratio": null,
+      "raw": "-12406/15",
+      "tex": "-12406/15",
+      "word": null
+    },
+    "koszul_k_last_index": {
+      "auxiliary": false,
+      "key": "koszul_k_last_index",
+      "note": "K_n = v_{n+1}; n = d(5) - 1",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "large_d1": {
+      "auxiliary": false,
+      "key": "large_d1",
+      "note": "its threshold d",
+      "ratio": null,
+      "raw": "138",
+      "tex": "138",
+      "word": "one hundred thirty-eight"
+    },
+    "large_d2": {
+      "auxiliary": false,
+      "key": "large_d2",
+      "note": "its threshold d",
+      "ratio": null,
+      "raw": "173",
+      "tex": "173",
+      "word": "one hundred seventy-three"
+    },
+    "large_p1": {
+      "auxiliary": false,
+      "key": "large_p1",
+      "note": "first prime replayed beyond Table 1",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "large_p2": {
+      "auxiliary": false,
+      "key": "large_p2",
+      "note": "second prime replayed beyond Table 1",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "lean_abstract": {
+      "auxiliary": false,
+      "key": "lean_abstract",
+      "note": "abstract claims in Lean",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "lean_main": {
+      "auxiliary": false,
+      "key": "lean_main",
+      "note": "main results in pure-kernel Lean",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "lean_total": {
+      "auxiliary": false,
+      "key": "lean_total",
+      "note": "numbered statements in Lean",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "n_sequences": {
+      "auxiliary": false,
+      "key": "n_sequences",
+      "note": "sequences replayed",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "refs_full": {
+      "auxiliary": false,
+      "key": "refs_full",
+      "note": "references read in full text",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "refs_total": {
+      "auxiliary": false,
+      "key": "refs_total",
+      "note": "references in the bibliography",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "refs_unread": {
+      "auxiliary": false,
+      "key": "refs_unread",
+      "note": "historical references consulted via metadata and abstracts only",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "replay_p_max": {
+      "auxiliary": false,
+      "key": "replay_p_max",
+      "note": "largest prime in Table 1",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "sample_hi": {
+      "auxiliary": false,
+      "key": "sample_hi",
+      "note": "input_param:archived largest sampled prime",
+      "ratio": null,
+      "raw": "47",
+      "tex": "47",
+      "word": "forty-seven"
+    },
+    "sampled_total": {
+      "auxiliary": false,
+      "key": "sampled_total",
+      "note": "archived sampled sequences",
+      "ratio": null,
+      "raw": "288",
+      "tex": "288",
+      "word": "two hundred eighty-eight"
+    },
+    "samples_per_prime": {
+      "auxiliary": true,
+      "key": "samples_per_prime",
+      "note": "input_param:archived samples per prime",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "sweep_bound": {
+      "auxiliary": false,
+      "key": "sweep_bound",
+      "note": "input_param:archived Stirling sweep bound",
+      "ratio": null,
+      "raw": "331",
+      "tex": "331",
+      "word": "three hundred thirty-one"
+    },
+    "sweep_primes": {
+      "auxiliary": false,
+      "key": "sweep_primes",
+      "note": "primes up to the sweep bound",
+      "ratio": null,
+      "raw": "67",
+      "tex": "67",
+      "word": "sixty-seven"
+    },
+    "york_d_pmax": {
+      "auxiliary": false,
+      "key": "york_d_pmax",
+      "note": "Hurwitz d at p_max",
+      "ratio": null,
+      "raw": "467",
+      "tex": "467",
+      "word": "four hundred sixty-seven"
+    },
+    "york_z_pmax": {
+      "auxiliary": false,
+      "key": "york_z_pmax",
+      "note": "York z_1 at p_max",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    }
+  }
+}
