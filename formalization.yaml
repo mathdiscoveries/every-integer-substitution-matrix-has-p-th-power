@@ -187,6 +187,87 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Read in full (open-access copy). Exponent of ordinary-basis G_n(R) in odd characteristic p with linear threshold z_1 = p + 2 (Theorems 6-8) and characteristic 2 (Theorems 9-10)."
+  - title: "On the operations of sequences in rings and binomial type sequences"
+    authors:
+      - "Stefano Barbero"
+      - "Umberto Cerruti"
+      - "Nadir Murru"
+    id: "arXiv:1805.11922"
+    type: paper
+    location: "https://arxiv.org/abs/1805.11922"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Elements of Finite Order in the Riordan Group and Their Eigenvectors"
+    authors:
+      - "Marshall M. Cohen"
+    id: "arXiv:1806.06432"
+    type: paper
+    location: "https://arxiv.org/abs/1806.06432"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "An algebraic structure of groups of solutions of the third Aczel-Jabotinsky formal differential equation"
+    authors:
+      - "Wojciech Jablonski"
+      - "Ludwig Reich"
+    id: "arXiv:2304.06791"
+    type: paper
+    location: "https://arxiv.org/abs/2304.06791"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On embeddability of Coxeter groups into the Riordan group"
+    authors:
+      - "Tian-Xiao He"
+      - "Nikolai A. Krylov"
+    id: "arXiv:2405.10470"
+    type: paper
+    location: "https://arxiv.org/abs/2405.10470"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "A formula to construct all elements of finite order in Riordan matrix groups"
+    authors:
+      - "Irina Arévalo"
+      - "Ismael Gómez García"
+      - "Ana Luzón"
+      - "M. M. Martínez-Rico"
+      - "L. F. Prieto-Martínez"
+    id: "arXiv:2611.34651"
+    type: paper
+    location: "https://arxiv.org/abs/2611.34651"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the restricted Lie algebra structure for the Witt Lie algebra in finite characteristic"
+    authors:
+      - "T. Evans"
+      - "D. Fuchs"
+    id: "https://arxiv.org/abs/math/0111271"
+    type: paper
+    location: "preprint (2001), arXiv:math/0111271"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full (arXiv:math/0111271v1). Theorem 2 proves (d f)^(p-1) = -d^(p-1) f^(p-1) (mod p); multiplying by f and using (p-1)! = -1 (mod p) gives the second identity of Lemma 8."
+  - title: "Systems of divided powers in algebras of multivariate Hurwitz series"
+    authors:
+      - "Freya L. Pritchard"
+    id: "doi:10.1142/s0219498824501056"
+    type: paper
+    location: "https://doi.org/10.1142/s0219498824501056"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Some properties of Hurwitz series"
+    authors:
+      - "L. Carlitz"
+    id: "doi:10.1215/s0012-7094-49-01627-0"
+    type: paper
+    location: "https://doi.org/10.1215/s0012-7094-49-01627-0"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 

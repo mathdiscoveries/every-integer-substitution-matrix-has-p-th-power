@@ -31,6 +31,14 @@ lake build
 - **B. E. Sagan**, *"Congruences via abelian groups"* ([doi:10.1016/0022-314X(85)90041-1](https://doi.org/10.1016/0022-314X(85)90041-1), *J. Number Theory* 20 (1985), no. 2, 210–237) — Metadata and abstract only (paywalled; full text not read; no numbered statement cited); background context on congruences for iterated Stirling-type numbers by group actions.
 - **F. Szechtman**, *"A power-commutator presentation for the group of truncated polynomials under substitution"* ([arXiv:2610.01469](https://arxiv.org/abs/2610.01469), 2026) — Read in full; general commutator formula (Proposition 4.1) and power-commutator presentation of the ordinary-basis truncated substitution group $G_{15}(p)$ (Section 9, Theorem 9.3).
 - **I. O. York**, *"The exponent of certain finite $p$-groups"* ([doi:10.1017/S0013091500004880](https://doi.org/10.1017/S0013091500004880), *Proc. Edinburgh Math. Soc.* 33 (1990), no. 3, 483–490) — Read in full (open-access copy); exponent of ordinary-basis $G_n(R)$ in odd characteristic $p$ with linear threshold $z_1 = p + 2$ (Theorems 6–8) and characteristic $2$ (Theorems 9–10).
+- Stefano Barbero, Umberto Cerruti, Nadir Murru, "On the operations of sequences in rings and binomial type sequences" ([arXiv:1805.11922](https://arxiv.org/abs/1805.11922)).
+- Marshall M. Cohen, "Elements of Finite Order in the Riordan Group and Their Eigenvectors" ([arXiv:1806.06432](https://arxiv.org/abs/1806.06432)).
+- Wojciech Jablonski, Ludwig Reich, "An algebraic structure of groups of solutions of the third Aczel-Jabotinsky formal differential equation" ([arXiv:2304.06791](https://arxiv.org/abs/2304.06791)).
+- Tian-Xiao He, Nikolai A. Krylov, "On embeddability of Coxeter groups into the Riordan group" ([arXiv:2405.10470](https://arxiv.org/abs/2405.10470)).
+- Irina Arévalo, Ismael Gómez García, Ana Luzón, M. M. Martínez-Rico, L. F. Prieto-Martínez, "A formula to construct all elements of finite order in Riordan matrix groups" ([arXiv:2611.34651](https://arxiv.org/abs/2611.34651)).
+- **T. Evans and D. Fuchs**, *"On the restricted Lie algebra structure for the Witt Lie algebra in finite characteristic"* ([arXiv:math/0111271](https://arxiv.org/abs/math/0111271), 2001) — Read in full; Theorem 2 proves $(\partial f)^{p-1} \equiv -\partial^{p-1} f^{p-1} \pmod p$, which gives the second identity of Lemma 8 after multiplying by $f$ and using $(p-1)! \equiv -1 \pmod p$.
+- Freya L. Pritchard, "Systems of divided powers in algebras of multivariate Hurwitz series" ([doi:10.1142/s0219498824501056](https://doi.org/10.1142/s0219498824501056)).
+- L. Carlitz, "Some properties of Hurwitz series" ([doi:10.1215/s0012-7094-49-01627-0](https://doi.org/10.1215/s0012-7094-49-01627-0)).
 
 ## Provenance and Review Status
 
