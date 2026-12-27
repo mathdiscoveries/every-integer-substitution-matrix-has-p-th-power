@@ -23,7 +23,7 @@ A program below also reads records of how the paper was made. We do not publish 
 - `compute.py` reads `fidelity-audit.json`, not in this folder
 - `compute.py` reads `references-checked.md`, not in this folder
 
-These files belong to the edition 2026-12-26-v9 of the paper.
+These files belong to the edition 2026-12-27-v10 of the paper.
 
 ## Checksums
 
