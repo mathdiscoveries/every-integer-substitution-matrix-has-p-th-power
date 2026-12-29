@@ -15,10 +15,10 @@
     "require_full_verify_coverage": false,
     "closure_hashes": {
       "EveryIntegerSubstitutionMatrixHasPThPower.lean": "147fa4786059727f0fae342dd0830707cd2f7f0f18bd0614d8f78de42932fafd",
-      "EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean": "7c34f7b3a5a7cf3a50d353befaae905a7e5f2ce1fae20f90fb6665ef4a45583c",
+      "EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean": "0506ba974ab8f7e8b62bf9fb66330ccf48de7178ab195bf7aa72786c9d8a3bd0",
       "EveryIntegerSubstitutionMatrixHasPThPower/Bell.lean": "25a44b0ddb053250c22ca655b3b9d33a85d36d53a86039a5589f66bd11dcde10",
       "EveryIntegerSubstitutionMatrixHasPThPower/BellBoundary.lean": "c0495b008d27a8915f30a03847b77cd365c52dbf2e5c2448073bc1dd61d74bb4",
-      "EveryIntegerSubstitutionMatrixHasPThPower/BellComposition.lean": "708938b33feedaccb29ff56c91b52b7e7724d7d53efacdaef53e3f98ad4772b2",
+      "EveryIntegerSubstitutionMatrixHasPThPower/BellComposition.lean": "164dda6cc01aa2f75486923e13198ecd05152c2d1534dc3a6be98a894bd98cff",
       "EveryIntegerSubstitutionMatrixHasPThPower/BellSeries.lean": "60c4bde23eb8849d1dbae41facb4642185686f42141bf37fc80b8057305d99c3",
       "EveryIntegerSubstitutionMatrixHasPThPower/ColumnCriterion.lean": "16086d5e7c421b085b3b219f4e133e892f4ce04817b40820bb5232fa89149baa",
       "EveryIntegerSubstitutionMatrixHasPThPower/DigitRange.lean": "fc75467908f9ce0bcbe839eef811f4cc197023c929a405d28e96ea4966f2b36f",
@@ -28,35 +28,35 @@
       "EveryIntegerSubstitutionMatrixHasPThPower/HardeningColumn.lean": "2c3cbb3018933c475528bb1c2ddabf932a2c3a117cac786b3a7759a4812392e4",
       "EveryIntegerSubstitutionMatrixHasPThPower/HardeningExpLog.lean": "faf99c1608f6bef006059a254ab57ad0e35476141b284c4e977d08b242539572",
       "EveryIntegerSubstitutionMatrixHasPThPower/HardeningIntegralJet.lean": "7b5e1ac10e2ee7bba87a4539412f112fdc6d83f9b6f7c8186926a9ffa73e5d6d",
-      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningJuliaIterlog.lean": "7d63148b748578b3f712c6bf0357c36e57c112aff5240ba91d1d9a79fb9c768a",
-      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningSanity.lean": "9297e6225be2e4f651bed468d237dfe7881a50c9018eb82c1d4fbf75ba79201b",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningJuliaIterlog.lean": "0514a6102e9057786a06e16ca7bb35598530933f4bf369afa935160ef007b33c",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HardeningSanity.lean": "fdb3814a091a03032ff757009e0fe0e97fc649a8a1918c780f841d559d384c7e",
       "EveryIntegerSubstitutionMatrixHasPThPower/HardeningTruncatedModel.lean": "eca516d3e79ad6e436ea546febd0f51b707039f64d9c0f5d57b16c613e645a66",
       "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCarry.lean": "a8b17d3e9dc083fda30cb0044d7cf2a302528f0eb5d85f581a35eedf8579e378",
-      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCorner.lean": "1d43432a38f4e8fa52420b88367d39393a05b9bda0a7c9e1ea36f7d0e388e517",
+      "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzCorner.lean": "9fd24f8b83f74413cad4071ab5a394c0e66923d80b520d9cdbcef095ddf56549",
       "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzDerivation.lean": "cdd36752723820ac4ffbfa14a3058486f332c8a9c001710cec51d7a6c246a619",
       "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzLinear.lean": "722fd0aca73e3c14f4fb6086f066cb38fcedab3096d8b62daab63c7a008fa3b9",
       "EveryIntegerSubstitutionMatrixHasPThPower/HurwitzWeight.lean": "3086078cd562ff9412ea7ef5d2ad66c9ecf3ef71d8b6413af62d7fa99f4c23fa",
       "EveryIntegerSubstitutionMatrixHasPThPower/IntegralJetPower.lean": "08aa4f7556828d1cb65015978ab4fc416eb55c6d4f5bd1555e552e08c0b4d355",
-      "EveryIntegerSubstitutionMatrixHasPThPower/JetDerivation.lean": "b9d6098707b95f61a5758bce6a7c547513dca79055c4ed954864eb6a3febabf0",
-      "EveryIntegerSubstitutionMatrixHasPThPower/JetExponential.lean": "d8a52d7616bcc6f262fa4ce45867fff979169068e11f0cd7e77443ad246f56ba",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetDerivation.lean": "866b1df9d62592d39d2d96a599e0b6a2d857d324576a8fc33e8f30342437c401",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JetExponential.lean": "e932c7a1d2e319127c192d675c6b8e580a12a4a26721d3a69616796eb68f1b77",
       "EveryIntegerSubstitutionMatrixHasPThPower/JetFlow.lean": "da84d82d4bdbad966e045db06f91522836f7e834381eb19d375d4d860920dd9a",
       "EveryIntegerSubstitutionMatrixHasPThPower/JetInterpolation.lean": "4b262bc6b9e9b7f3f35c6867bb120bbfb409e813c35e975e2912f96e5dd22b57",
       "EveryIntegerSubstitutionMatrixHasPThPower/JetLift.lean": "3bc19e288168697454e2d9081c29308ae01672afbde32711f618bc51175d2771",
-      "EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean": "c084f213a7a1edcd511215fc7b836ad5e1704c5af3f2e394e3aff5ef105ddd52",
-      "EveryIntegerSubstitutionMatrixHasPThPower/JuliaSeries.lean": "7a692ec75e5ab25612e61a82cc1250ed908f455c847de53918c362ca7707c57d",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean": "5d74cf5582229da586dbf9d1fdbb32410601449b0f29e74bc46877ad323039bd",
+      "EveryIntegerSubstitutionMatrixHasPThPower/JuliaSeries.lean": "4667a164b3489fe9c124037f3feeb577dcbaba2649950b3ce97abbd1f0869ab0",
       "EveryIntegerSubstitutionMatrixHasPThPower/LinearRange.lean": "8dbc640c98e4ddda6fdbe8a4e00dd0c2ca96b1735f38e91864fbaae5396fc5ca",
-      "EveryIntegerSubstitutionMatrixHasPThPower/MatrixLog.lean": "3bb8da7f428f2777d45b82209e9bed3a8c3117fc2030b678cb961e61653e9c6e",
-      "EveryIntegerSubstitutionMatrixHasPThPower/NilpotentLog.lean": "78be20107ac927e9065e3800dfb742c7a5054ddb80501307a07f0725bdbff30f",
-      "EveryIntegerSubstitutionMatrixHasPThPower/PIntegral.lean": "a235615ea6c4a8bbd25b385893232f07ed1a512adaf3e882971fad1d8e960efd",
+      "EveryIntegerSubstitutionMatrixHasPThPower/MatrixLog.lean": "f291786dc7339631e8017823c68efaa2e03f615013a5dfeacf6c155a69cc61d9",
+      "EveryIntegerSubstitutionMatrixHasPThPower/NilpotentLog.lean": "7dfda4aa3da54ea7cc8b098eb4a8ea2ba9ef63a1a6d7c938e642f5d208a7b222",
+      "EveryIntegerSubstitutionMatrixHasPThPower/PIntegral.lean": "dc7ee4e880a9d065ab9fa3f052b51a6a470178d5fa5676ecaea897327eda3655",
       "EveryIntegerSubstitutionMatrixHasPThPower/PrimeFive.lean": "c097b51bed41ec7daed7de0f8cbd6c82c3da0eabcab05bd1d36a0189076451e5",
-      "EveryIntegerSubstitutionMatrixHasPThPower/PrimeThree.lean": "387b7319625adfa3b7235dc813a98209998caf7cc01f6f1f39641d49f21fffff",
+      "EveryIntegerSubstitutionMatrixHasPThPower/PrimeThree.lean": "d01ebb25c108c34087171155bd7a0d77a6d27695cefdb9eb98df61b586ffdddc",
       "EveryIntegerSubstitutionMatrixHasPThPower/PrimeTwo.lean": "5f070c27c0f59a65cb3df63d3eb868301da78c4d7c49accfefb077a0ea9b2c64",
       "EveryIntegerSubstitutionMatrixHasPThPower/QuadraticDerivation.lean": "1825f34798a6254caf0d5efa07392ae5df9c90fd81a29cab41d0816833a345c9",
       "EveryIntegerSubstitutionMatrixHasPThPower/RestrictedCoefficient.lean": "2a6a4a8dcd19b74121858768aac7411906e5a8b33c7d2f84c5851aa9a63d9ede",
       "EveryIntegerSubstitutionMatrixHasPThPower/RestrictedDerivation.lean": "ab7f19f6e2ec076de82b3188f719fa33e5c766c2eee1c271e54faf59e8a99e57",
       "EveryIntegerSubstitutionMatrixHasPThPower/StirlingBell.lean": "dafcd4610785ee3ac00e592ae6adcbfac94edafc8673428b93443757793be97c",
       "EveryIntegerSubstitutionMatrixHasPThPower/StirlingCutoff.lean": "54f77773de08fcb2de636e6177c8c36521568cdd8052ecb56be548a91dce9298",
-      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean": "a2b24ace8aceaa084ef5192e222e1927ec17ee06246fd16e1044350d84ed4340",
+      "EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean": "79313f1a1957210e63717ef17e192055c5c239484f659c0d05a88bdb6a9a6dbc",
       "EveryIntegerSubstitutionMatrixHasPThPower/StirlingOrder.lean": "f6189f8d0a554d7424fcd6d6c4e27c9dc8406501bbe03cfe85b7a034b2219459",
       "EveryIntegerSubstitutionMatrixHasPThPower/StirlingSmall.lean": "61fa237b7712bf43ac60fd5370b381752c1618846c2c5e45ac921729b97f3956"
     },
@@ -75,81 +75,81 @@
         "unclosed_string": false
       },
       "EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean": {
-        "code_sha256": "9ec4d110ead7b3952103f272ad5efef7a5e23b2a4f985a1ea8066a74067400d8",
-        "code_lines": 155,
+        "code_sha256": "c16484736b26f508e4f481dbe965a61255affd5b62f201ab24656ccb385abd59",
+        "code_lines": 161,
         "doc_slots": [
           [
-            11,
+            17,
             false,
             "mod_doc"
           ],
           [
-            13,
+            19,
             false,
             "decl_doc"
           ],
           [
-            37,
+            43,
             false,
             "decl_doc"
           ],
           [
-            44,
+            50,
             false,
             "decl_doc"
           ],
           [
-            49,
+            55,
             false,
             "decl_doc"
           ],
           [
-            65,
+            71,
             false,
             "decl_doc"
           ],
           [
-            69,
+            75,
             false,
             "decl_doc"
           ],
           [
-            73,
+            79,
             false,
             "decl_doc"
           ],
           [
-            78,
+            84,
             false,
             "decl_doc"
           ],
           [
-            83,
+            89,
             false,
             "decl_doc"
           ],
           [
-            87,
+            93,
             false,
             "decl_doc"
           ],
           [
-            98,
+            104,
             false,
             "decl_doc"
           ],
           [
-            101,
+            107,
             false,
             "decl_doc"
           ],
           [
-            108,
+            114,
             false,
             "decl_doc"
           ],
           [
-            128,
+            134,
             false,
             "decl_doc"
           ]
@@ -963,92 +963,13 @@
         "unclosed_string": false
       },
       "EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean": {
-        "code_sha256": "cba872b4edde8dd3e7a0721999ab826e9db9430b0b6b9d794840096d24ed2c00",
-        "code_lines": 245,
+        "code_sha256": "e4fdaea0cd0ee2e458e9dc2e860e40f8e67fb6e0db37e5b75da8d69c9bd1c175",
+        "code_lines": 252,
         "doc_slots": [
-          [
-            6,
-            false,
-            "mod_doc"
-          ],
-          [
-            15,
-            false,
-            "decl_doc"
-          ],
-          [
-            26,
-            false,
-            "decl_doc"
-          ],
-          [
-            46,
-            false,
-            "decl_doc"
-          ],
-          [
-            64,
-            false,
-            "decl_doc"
-          ],
-          [
-            101,
-            false,
-            "decl_doc"
-          ],
-          [
-            109,
-            false,
-            "decl_doc"
-          ],
-          [
-            198,
-            false,
-            "decl_doc"
-          ],
-          [
-            220,
-            false,
-            "decl_doc"
-          ]
-        ],
-        "has_guard_msgs": false,
-        "unclosed_comment": false,
-        "unclosed_string": false
-      },
-      "EveryIntegerSubstitutionMatrixHasPThPower/JuliaSeries.lean": {
-        "code_sha256": "0d152834a2e7da7a261a99217c573df20d5f392e67cea4ef38168dba03e6a444",
-        "code_lines": 289,
-        "doc_slots": [
-          [
-            7,
-            false,
-            "mod_doc"
-          ],
-          [
-            9,
-            false,
-            "decl_doc"
-          ],
-          [
-            11,
-            false,
-            "decl_doc"
-          ],
           [
             13,
             false,
-            "decl_doc"
-          ],
-          [
-            15,
-            false,
-            "decl_doc"
-          ],
-          [
-            18,
-            false,
-            "decl_doc"
+            "mod_doc"
           ],
           [
             22,
@@ -1056,22 +977,22 @@
             "decl_doc"
           ],
           [
-            23,
+            33,
             false,
             "decl_doc"
           ],
           [
-            40,
+            53,
             false,
             "decl_doc"
           ],
           [
-            50,
+            71,
             false,
             "decl_doc"
           ],
           [
-            85,
+            108,
             false,
             "decl_doc"
           ],
@@ -1081,42 +1002,121 @@
             "decl_doc"
           ],
           [
-            124,
+            205,
             false,
             "decl_doc"
           ],
           [
-            133,
+            227,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/JuliaSeries.lean": {
+        "code_sha256": "c2c69a14beed1519106f0d9062101ffaf82b882a803161fb5e36ecd479586fa1",
+        "code_lines": 295,
+        "doc_slots": [
+          [
+            13,
+            false,
+            "mod_doc"
+          ],
+          [
+            15,
             false,
             "decl_doc"
           ],
           [
-            150,
+            17,
             false,
             "decl_doc"
           ],
           [
-            212,
+            19,
             false,
             "decl_doc"
           ],
           [
-            257,
+            21,
             false,
             "decl_doc"
           ],
           [
-            261,
+            24,
             false,
             "decl_doc"
           ],
           [
-            271,
+            28,
             false,
             "decl_doc"
           ],
           [
-            283,
+            29,
+            false,
+            "decl_doc"
+          ],
+          [
+            46,
+            false,
+            "decl_doc"
+          ],
+          [
+            56,
+            false,
+            "decl_doc"
+          ],
+          [
+            91,
+            false,
+            "decl_doc"
+          ],
+          [
+            122,
+            false,
+            "decl_doc"
+          ],
+          [
+            130,
+            false,
+            "decl_doc"
+          ],
+          [
+            139,
+            false,
+            "decl_doc"
+          ],
+          [
+            156,
+            false,
+            "decl_doc"
+          ],
+          [
+            218,
+            false,
+            "decl_doc"
+          ],
+          [
+            263,
+            false,
+            "decl_doc"
+          ],
+          [
+            267,
+            false,
+            "decl_doc"
+          ],
+          [
+            277,
+            false,
+            "decl_doc"
+          ],
+          [
+            289,
             false,
             "decl_doc"
           ]
@@ -1150,80 +1150,21 @@
         "unclosed_string": false
       },
       "EveryIntegerSubstitutionMatrixHasPThPower/MatrixLog.lean": {
-        "code_sha256": "0cc718a25b45f2ca231a7009557f127763a252eaa0b3a45f4e1af1cd87041ec8",
-        "code_lines": 155,
+        "code_sha256": "9b7f7301038a977ff1901e365e71b6fac6e22d3d46653682683525c6413ca0d2",
+        "code_lines": 162,
         "doc_slots": [
           [
-            6,
+            13,
             false,
             "mod_doc"
           ],
           [
-            9,
+            16,
             false,
             "decl_doc"
           ],
           [
-            26,
-            false,
-            "decl_doc"
-          ],
-          [
-            41,
-            false,
-            "decl_doc"
-          ],
-          [
-            52,
-            false,
-            "decl_doc"
-          ],
-          [
-            72,
-            false,
-            "decl_doc"
-          ],
-          [
-            95,
-            false,
-            "decl_doc"
-          ]
-        ],
-        "has_guard_msgs": false,
-        "unclosed_comment": false,
-        "unclosed_string": false
-      },
-      "EveryIntegerSubstitutionMatrixHasPThPower/NilpotentLog.lean": {
-        "code_sha256": "5c0d8cc30c516f80beae7ec9142f5518414beb799acb4078057b85d7a9077202",
-        "code_lines": 103,
-        "doc_slots": [
-          [
-            3,
-            false,
-            "mod_doc"
-          ],
-          [
-            7,
-            false,
-            "decl_doc"
-          ],
-          [
-            11,
-            false,
-            "decl_doc"
-          ],
-          [
-            17,
-            false,
-            "decl_doc"
-          ],
-          [
-            40,
-            false,
-            "decl_doc"
-          ],
-          [
-            44,
+            33,
             false,
             "decl_doc"
           ],
@@ -1233,22 +1174,81 @@
             "decl_doc"
           ],
           [
+            59,
+            false,
+            "decl_doc"
+          ],
+          [
+            79,
+            false,
+            "decl_doc"
+          ],
+          [
+            102,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "EveryIntegerSubstitutionMatrixHasPThPower/NilpotentLog.lean": {
+        "code_sha256": "9183a3c6ddede77e618e7aa21be9e876e8073a02058c37d16c711015ab2ced28",
+        "code_lines": 108,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "mod_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            45,
+            false,
+            "decl_doc"
+          ],
+          [
+            49,
+            false,
+            "decl_doc"
+          ],
+          [
             53,
             false,
             "decl_doc"
           ],
           [
-            78,
+            58,
             false,
             "decl_doc"
           ],
           [
-            84,
+            83,
             false,
             "decl_doc"
           ],
           [
-            94,
+            89,
+            false,
+            "decl_doc"
+          ],
+          [
+            99,
             false,
             "decl_doc"
           ]
@@ -1258,18 +1258,13 @@
         "unclosed_string": false
       },
       "EveryIntegerSubstitutionMatrixHasPThPower/PIntegral.lean": {
-        "code_sha256": "cf8c9eb3462a6d8ac08a0619d202a8719cd078826ce76592fe8514754d12f0dc",
-        "code_lines": 154,
+        "code_sha256": "d0999173aad58eedcc382cc140421019bf7a18e3d33141ba44d77c4d6e7e6815",
+        "code_lines": 162,
         "doc_slots": [
           [
-            3,
+            11,
             false,
             "mod_doc"
-          ],
-          [
-            5,
-            false,
-            "decl_doc"
           ],
           [
             13,
@@ -1277,52 +1272,57 @@
             "decl_doc"
           ],
           [
-            15,
+            21,
             false,
             "decl_doc"
           ],
           [
-            52,
+            23,
             false,
             "decl_doc"
           ],
           [
-            62,
+            60,
             false,
             "decl_doc"
           ],
           [
-            82,
+            70,
             false,
             "decl_doc"
           ],
           [
-            84,
+            90,
             false,
             "decl_doc"
           ],
           [
-            98,
+            92,
             false,
             "decl_doc"
           ],
           [
-            110,
+            106,
             false,
             "decl_doc"
           ],
           [
-            133,
+            118,
             false,
             "decl_doc"
           ],
           [
-            138,
+            141,
             false,
             "decl_doc"
           ],
           [
-            144,
+            146,
+            false,
+            "decl_doc"
+          ],
+          [
+            152,
             false,
             "decl_doc"
           ]
@@ -1539,51 +1539,51 @@
         "unclosed_string": false
       },
       "EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean": {
-        "code_sha256": "a01f52e07d4466fbfcd65ca7a674246695f37045f129ae59094f3b114869d031",
-        "code_lines": 272,
+        "code_sha256": "b3d1fceca1ce64ee2d0b97e480f0d183b4eb730fba355428b34a0846f2998292",
+        "code_lines": 283,
         "doc_slots": [
           [
-            8,
+            19,
             false,
             "mod_doc"
           ],
           [
-            12,
+            23,
             false,
             "decl_doc"
           ],
           [
-            68,
+            79,
             false,
             "decl_doc"
           ],
           [
-            81,
+            92,
             false,
             "decl_doc"
           ],
           [
-            132,
+            143,
             false,
             "decl_doc"
           ],
           [
-            193,
+            204,
             false,
             "decl_doc"
           ],
           [
-            211,
+            222,
             false,
             "decl_doc"
           ],
           [
-            252,
+            263,
             false,
             "decl_doc"
           ],
           [
-            260,
+            271,
             false,
             "decl_doc"
           ]
