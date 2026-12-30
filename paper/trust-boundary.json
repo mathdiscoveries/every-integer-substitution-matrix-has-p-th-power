@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "paper_title": "Every integer substitution matrix has $p$-th power $I$ modulo $p$ up to size $\\binom{p}{2}+2$, and one size further exactly when $p$ divides $a_2a_p$",
+  "paper_title": "Size threshold for p-th powers of Bell matrices modulo p",
   "human_referee_status": "pending",
   "lean": {
     "enabled": true,
@@ -1811,7 +1811,7 @@
       "assumptions_plain": "p is prime; a is any function from the naturals to the integers (its values at 0 and 1 are not used).",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_pow_prime_eq_one_nonvacuous"
     },
     {
@@ -1821,7 +1821,7 @@
       "assumptions_plain": "p is prime; a is any integer sequence; the entry (i, j) is not the last row together with column 1.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_off_corner_nonvacuous"
     },
     {
@@ -1831,7 +1831,7 @@
       "assumptions_plain": "p is prime; a is any integer sequence.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_eq_one_iff_nonvacuous"
     },
     {
@@ -1841,7 +1841,7 @@
       "assumptions_plain": "p is prime and p = 2h + 1; a is any integer sequence; j is the column with value 1.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_succ_pow_prime_corner_odd_nonvacuous"
     },
     {
@@ -1851,7 +1851,7 @@
       "assumptions_plain": "a is any integer sequence; j is the column with value 1.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_nonvacuous"
     },
     {
@@ -1861,7 +1861,7 @@
       "assumptions_plain": "a is any integer sequence; j is the column with value 1.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.substMatrix_four_sq_corner_mod_two_nonvacuous"
     },
     {
@@ -1941,7 +1941,7 @@
       "assumptions_plain": "p is prime; n >= 1; m is a natural number; U is a lower unitriangular integer n x n matrix.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.unitriangular_pow_eq_one_iff_matrixLog_nonvacuous"
     },
     {
@@ -1951,7 +1951,7 @@
       "assumptions_plain": "p is prime; a is any integer sequence.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.juliaSeries_coeff_padic_nonvacuous"
     },
     {
@@ -1961,7 +1961,7 @@
       "assumptions_plain": "p is prime; n is a positive natural number.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_pow_prime_eq_one_iff_nonvacuous"
     },
     {
@@ -1971,7 +1971,7 @@
       "assumptions_plain": "p is prime; n lies between 3 and d inclusive.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_nonvacuous"
     },
     {
@@ -1981,7 +1981,7 @@
       "assumptions_plain": "p is prime; n is 1 or 2.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.orderOf_stirlingMatrix_of_le_two_nonvacuous"
     },
     {
@@ -1991,7 +1991,7 @@
       "assumptions_plain": "p is prime and p = 2h + 1; j is the column with value 1.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_succ_pow_prime_corner_odd_nonvacuous"
     },
     {
@@ -2001,7 +2001,7 @@
       "assumptions_plain": "j is the column with value 1.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirlingMatrix_four_sq_corner_mod_two_nonvacuous"
     },
     {
@@ -2011,7 +2011,7 @@
       "assumptions_plain": "p is prime.",
       "carrier_status": "n/a",
       "carrier_witness_decl": "",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "EveryIntegerSubstitutionMatrixHasPThPower.Sanity.stirling_iterativeLog_padic_nonvacuous"
     }
   ],

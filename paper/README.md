@@ -5,16 +5,14 @@ These are the programs of the paper, with the files they read and write. The Lea
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
 | `paper/compute.py` | Hermetic exact computation of every computed number in the manuscript. | Sections 1, 4, 7 | 6 s |
-| `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
-
-## What rests on a program
-
-The paper's list of its claims ties no statement to a program.
+| `paper/ouropen_emit.py` | Record computed values for the paper. | not named in the text | used by `compute.py` |
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output, with the records that are named below. They ended without an error and gave the recorded text files here again byte for byte.
-They need Python 3 and no other package.
+Start Python programs with `python3` from the directory containing the program.
+The timed programs ran in a fresh copy without their recorded output, with the records that are named below. They ended without an error and gave the recorded text files here again byte for byte.
+The timed runs used Python 3.11.2.
+The Python import scan found no third-party imports.
 
 ## Records that are not here as they were
 
@@ -23,12 +21,12 @@ A program below also reads records of how the paper was made. We do not publish 
 - `compute.py` reads `fidelity-audit.json`, not in this folder
 - `compute.py` reads `references-checked.md`, not in this folder
 
-These files belong to the edition 2026-12-28-v12 of the paper.
+These files belong to the edition 2026-12-30-v13 of the paper.
 
 ## Checksums
 
-`SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
+`SHA256SUMS` covers the files in this folder and its subfolders except this `README.md` and `SHA256SUMS` itself. Check them here with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `70e1d83b73f96d1c6c71e82895909cac9293cb16963b09ba23c5d4a611ecbed0`; of this copy: `58bd6c47466748f27f394d750b11167066043ff12c2e71a38d899f3b14d5154f`.
-- `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `941c61859267edf4387ad4a1dba83687dce4241a965b7f071ce4a191ed51f254`.
-- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals. SHA-256 of the original: `b8adb2ae400505e8398392bafff60150b493e1900ecd12ee8f0494b106050a5a`; of this copy: `7966c7ccbb55c80ccecb7037d0a27cb1fc7a677baf39c67519fcc5cbba5592c1`.
+- `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. Also, the description explains local file access. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `e46084afd6a7709245362cf87a8d4a1d521dc233348d2c63a7a5fe151cdf1d5c`.
+- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals; a witness that the Lean receipt of this package lists as checked is marked `verified`; the original has `pending_replay` there. SHA-256 of the original: `e0a6a8b5b0d036572e4c6b38395c2ed0ad556ca5a0a84b9ee298ea8445d08317`; of this copy: `8a6755890332da12b58e9d0c90fccd06605d857187e5c5166069b6e4b47a6f90`.
