@@ -21,7 +21,8 @@ A program below also reads records of how the paper was made. We do not publish 
 - `compute.py` reads `fidelity-audit.json`, not in this folder
 - `compute.py` reads `references-checked.md`, not in this folder
 
-These files belong to the edition 2026-12-30-v13 of the paper.
+These files belong to the edition 2026-12-31-v12 of the paper.
+<!-- edition folder 2026-12-31-v14 -->
 
 ## Checksums
 
@@ -29,4 +30,4 @@ These files belong to the edition 2026-12-30-v13 of the paper.
 
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `70e1d83b73f96d1c6c71e82895909cac9293cb16963b09ba23c5d4a611ecbed0`; of this copy: `58bd6c47466748f27f394d750b11167066043ff12c2e71a38d899f3b14d5154f`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. Also, the description explains local file access. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `e46084afd6a7709245362cf87a8d4a1d521dc233348d2c63a7a5fe151cdf1d5c`.
-- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals; a witness that the Lean receipt of this package lists as checked is marked `verified`; the original has `pending_replay` there. SHA-256 of the original: `e0a6a8b5b0d036572e4c6b38395c2ed0ad556ca5a0a84b9ee298ea8445d08317`; of this copy: `8a6755890332da12b58e9d0c90fccd06605d857187e5c5166069b6e4b47a6f90`.
+- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals; a witness that the Lean receipt of this package lists as checked is marked `verified`; the original has `pending_replay` there. SHA-256 of the original: `56b23d361b0ddbbe46eda0f7cc3b21c7a05e3dced67bcad1cf7b0680433fd0c6`; of this copy: `bae07927fcfef04970c06df7787151f94e72e208ae336457d722bd58e08cddc5`.
